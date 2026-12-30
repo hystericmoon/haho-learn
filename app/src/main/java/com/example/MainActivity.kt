@@ -61,7 +61,9 @@ import com.example.ui.screens.CoPlayScreen
 import com.example.ui.screens.CreateReflectScreen
 import com.example.ui.screens.FlashcardScreen
 import com.example.ui.screens.GradePickerScreen
+import com.example.ui.components.PaperBuddy
 import com.example.ui.screens.HomeScreen
+import com.example.ui.screens.KidStudioScreen
 import com.example.ui.screens.MengajiScreen
 import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.ParentPinGateScreen
@@ -412,6 +414,7 @@ internal fun HahoAppContent(
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
                     onSelectPaperBuddy = viewModel::setActivePaperBuddy,
+                    onOpenKidStudio = viewModel::openKidStudio,
                     onSelectHomeRoom = viewModel::selectHomeRoom
                 )
             }
@@ -672,6 +675,18 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.KID_STUDIO -> {
+                KidStudioScreen(
+                    look = homeState.activeKidLook,
+                    isActiveBuddy = homeState.activePaperBuddy == PaperBuddy.HAHO_KID,
+                    childName = homeState.activeChildName,
+                    onLookChange = viewModel::setKidLook,
+                    onSpeak = viewModel::speakUiText,
+                    onWear = viewModel::wearKid,
+                    onExit = viewModel::exitActivity
+                )
+            }
+
             AppScreen.PARENT_PIN_GATE -> {
                 ParentPinGateScreen(
                     state = parentState,
@@ -697,6 +712,7 @@ internal fun HahoAppContent(
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
                     onSelectPaperBuddy = viewModel::setActivePaperBuddy,
+                    onOpenKidStudio = viewModel::openKidStudio,
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
                     onToggleArabic = viewModel::setArabicEnabled,
                     onToggleBainaYadaik = viewModel::setBainaYadaikEnabled,

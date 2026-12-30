@@ -84,6 +84,7 @@ import com.example.data.model.StudyCard
 import com.example.data.update.ApkDownloadState
 import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
+import com.example.ui.components.HahoKidLook
 import com.example.ui.components.PaperBuddy
 import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.flow.first
@@ -127,6 +128,7 @@ enum class AppScreen {
     DAMDAMAN,
     KELERENG,
     BOLA_BEKEL,
+    KID_STUDIO,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -186,6 +188,7 @@ data class HomeUiState(
     val activeChildName: String = "Anak 1",
     val activeChildAvatarColor: String = "mint",
     val activePaperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
+    val activeKidLook: HahoKidLook = HahoKidLook(),
     val childProfiles: List<ChildProfileEntity> = emptyList(),
     val selectedKelas: Int = 0,
     val activeFase: String = "A",
@@ -564,6 +567,7 @@ class HahoViewModel(
                     currentScreen == AppScreen.DAMDAMAN ||
                     currentScreen == AppScreen.KELERENG ||
                     currentScreen == AppScreen.BOLA_BEKEL ||
+                    currentScreen == AppScreen.KID_STUDIO ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -600,6 +604,7 @@ class HahoViewModel(
                 val kelereng = activeChild?.let { kelerengStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val bolaBekel = activeChild?.let { bolaBekelStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
+                val kidLook = activeChild?.let { kidLookFor(it.cloudKey) } ?: HahoKidLook()
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey, scrapbookScene) } ?: emptyList()
                 val pinnedIds = activeChild?.let { pinnedTopicIdsFor(it.cloudKey) } ?: emptySet()
@@ -628,6 +633,7 @@ class HahoViewModel(
                         activeChildName = activeChild?.name ?: "Anak 1",
                         activeChildAvatarColor = activeChild?.avatarColor ?: "mint",
                         activePaperBuddy = activeBuddy,
+                        activeKidLook = kidLook,
                         childProfiles = snap.children,
                         selectedKelas = kelas,
                         activeFase = fase,
@@ -1133,6 +1139,29 @@ class HahoViewModel(
         _homeState.update { it.copy(activePaperBuddy = buddy) }
     }
 
+    private fun kidLookFor(cloudKey: Long): HahoKidLook =
+        HahoKidLook.decode(audioPrefs.getString("haho_look_$cloudKey", null))
+
+    /** "Dandani Teman": every pick is saved at once, per child, on this device only. */
+    fun setKidLook(look: HahoKidLook) {
+        val state = _homeState.value
+        val activeChild = state.childProfiles.firstOrNull { it.id == state.activeChildId } ?: return
+        audioPrefs.edit().putString("haho_look_${activeChild.cloudKey}", look.encode()).apply()
+        _homeState.update { it.copy(activeKidLook = look) }
+    }
+
+    fun openKidStudio() {
+        speaker.stop()
+        returnToParentAfterActivity = _homeState.value.screen == AppScreen.PARENT_DASHBOARD
+        _homeState.update { it.copy(screen = AppScreen.KID_STUDIO) }
+    }
+
+    /** The boy becomes the learning buddy, then the studio closes. */
+    fun wearKid() {
+        setActivePaperBuddy(PaperBuddy.HAHO_KID)
+        exitActivity()
+    }
+
     private fun isBainaYadaikEnabledFor(cloudKey: Long): Boolean =
         audioPrefs.getBoolean("baina_yadaik_$cloudKey", false)
 
@@ -1553,6 +1582,7 @@ class HahoViewModel(
                         .remove("kelereng_on_$cloudKey")
                         .remove("bola_bekel_on_$cloudKey")
                         .remove("susun_batik_limit_$cloudKey")
+                        .remove("haho_look_$cloudKey")
                         .apply()
                 }
             }
@@ -3211,7 +3241,8 @@ class HahoViewModel(
             screen == AppScreen.MENGAJI ||
             screen == AppScreen.SUSUN_BATIK ||
             screen == AppScreen.CONGKLAK ||
-            screen == AppScreen.ENGKLEK
+            screen == AppScreen.ENGKLEK ||
+            screen == AppScreen.KID_STUDIO
         if (screen == AppScreen.SUSUN_BATIK || screen == AppScreen.CONGKLAK || screen == AppScreen.ENGKLEK) refreshMiniGames()
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false

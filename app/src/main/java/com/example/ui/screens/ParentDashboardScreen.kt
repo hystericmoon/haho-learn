@@ -113,6 +113,7 @@ fun ParentDashboardScreen(
     onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
     onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
+    onOpenKidStudio: (() -> Unit)? = null,
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit = {},
     onToggleBainaYadaik: (Boolean) -> Unit = {},
@@ -200,7 +201,9 @@ fun ParentDashboardScreen(
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild,
-            onSelectPaperBuddy = onSelectPaperBuddy
+            onSelectPaperBuddy = onSelectPaperBuddy,
+            activeKidLook = homeState.activeKidLook,
+            onOpenKidStudio = onOpenKidStudio
         )
     }
 

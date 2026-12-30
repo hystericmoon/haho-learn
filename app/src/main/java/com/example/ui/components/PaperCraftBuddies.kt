@@ -8,6 +8,7 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -25,6 +26,8 @@ import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -45,14 +48,17 @@ import com.example.ui.theme.SurfaceWhite
 import com.example.ui.theme.TerracottaCoral
 
 /**
- * 100%-inanimate folded paper & 3D clay toy buddies for Haho Learn.
- * Hard rule: ZERO eyes, mouths, noses, or facial features anywhere.
+ * Learning buddies for Haho Learn: folded paper & 3D clay toys, plus the Haho boy.
+ * The boy is allowed. Hard rule: no eyes, mouths, noses, or facial features on anyone.
  * IDs ("boat", "plane", "rocket") stay unchanged so saved child profiles keep working seamlessly.
  */
-enum class PaperBuddy(val id: String, val label: String, @DrawableRes val clayRes: Int) {
+enum class PaperBuddy(val id: String, val label: String, @DrawableRes val clayRes: Int?) {
     ORIGAMI_BOAT("boat", "Kapal Komo", R.drawable.clay_buddy_komo),
     PAPER_AIRPLANE("plane", "Bola Kaca", R.drawable.clay_buddy_bola),
-    CRAYON_ROCKET("rocket", "Sedotan Ceria", R.drawable.clay_buddy_sedotan);
+    CRAYON_ROCKET("rocket", "Sedotan Ceria", R.drawable.clay_buddy_sedotan),
+
+    /** The Haho boy, drawn in code from the child's [HahoKidLook]. Keep last. */
+    HAHO_KID("haho", "Teman Haho", clayRes = null);
 
     companion object {
         fun fromId(id: String?): PaperBuddy = entries.firstOrNull { it.id == id } ?: ORIGAMI_BOAT
@@ -75,6 +81,27 @@ internal fun isReducedMotionEnabled(): Boolean {
     }
 }
 
+/** The buddy's picture: the boy in his current look, or the bundled clay toy. */
+@Composable
+fun BuddyImage(
+    buddy: PaperBuddy,
+    look: HahoKidLook,
+    modifier: Modifier = Modifier,
+    contentDescription: String? = buddy.label
+) {
+    val clayRes = buddy.clayRes
+    if (clayRes == null) {
+        HahoKid(look = look, modifier = modifier, crop = KidCrop.FULL, contentDesc = contentDescription)
+    } else {
+        Image(
+            painter = painterResource(id = clayRes),
+            contentDescription = contentDescription,
+            contentScale = ContentScale.Fit,
+            modifier = modifier
+        )
+    }
+}
+
 @Composable
 fun PaperCraftBuddy(
     buddy: PaperBuddy,
@@ -82,8 +109,14 @@ fun PaperCraftBuddy(
     modifier: Modifier = Modifier,
     size: Dp = 120.dp,
     animate: Boolean = false,
-    contentDesc: String = buddy.label
+    contentDesc: String = buddy.label,
+    look: HahoKidLook = HahoKidLook()
 ) {
+    if (buddy == PaperBuddy.HAHO_KID) {
+        HahoKid(look = look, modifier = modifier.size(size), contentDesc = contentDesc)
+        return
+    }
+
     val reducedMotion = isReducedMotionEnabled()
     val bobOffset = if (animate && !reducedMotion) {
         val transition = rememberInfiniteTransition(label = "buddy_bob")
@@ -111,6 +144,7 @@ fun PaperCraftBuddy(
             PaperBuddy.ORIGAMI_BOAT -> drawOrigamiBoat(u, pose, bobOffset)
             PaperBuddy.PAPER_AIRPLANE -> drawPaperAirplane(u, pose, bobOffset)
             PaperBuddy.CRAYON_ROCKET -> drawCrayonRocket(u, pose, bobOffset)
+            PaperBuddy.HAHO_KID -> Unit // handled above
         }
     }
 }

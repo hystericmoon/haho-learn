@@ -140,6 +140,12 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoPose
 import com.example.ui.components.PaperBuddy
+import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
+import com.example.ui.components.kidStageColor
+import com.example.ui.components.KidCrop
+import com.example.ui.components.HahoKidLook
+import com.example.ui.components.HahoKid
+import com.example.ui.components.BuddyImage
 import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.crayonTextureOverlay
@@ -348,12 +354,16 @@ internal fun SchoolbagTopBar(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_ic_boat),
-                        contentDescription = null,
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(30.dp)
-                    )
+                    if (state.activePaperBuddy == PaperBuddy.HAHO_KID) {
+                        HahoKid(look = state.activeKidLook, crop = KidCrop.HEAD, modifier = Modifier.size(30.dp))
+                    } else {
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_ic_boat),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(30.dp)
+                        )
+                    }
                     Text(
                         text = if (compactWidth) {
                             "${state.activeChildName} · K${state.selectedKelas}"
@@ -1450,36 +1460,40 @@ private fun OceanMissionWorldPage(
 
     Box(modifier = Modifier.fillMaxSize()) {
         // Hero 3D sculptural clay ship (larger & high-res) bobbing naturally on the shared animated ocean
-        val boatRes = if (state.activePaperBuddy == PaperBuddy.ORIGAMI_BOAT) {
-            R.drawable.clay_hero_ship
+        val heroModifier = Modifier
+            .align(Alignment.Center)
+            .padding(top = if (isWide) 82.dp else 104.dp)
+            .size(if (isWide) 268.dp else 242.dp)
+            .graphicsLayer {
+                val parallaxScale = hopScale * (1f - pageProgress * 0.08f)
+                alpha = pageVisibility
+                translationX = -pageProgress * 28f * density
+                translationY = (boatBobPx + hopY + pageProgress * 12f) * density
+                rotationZ = boatTiltDeg - pageProgress * 4f
+                scaleX = parallaxScale
+                scaleY = parallaxScale
+            }
+            .clickable(
+                interactionSource = remember { MutableInteractionSource() },
+                indication = null
+            ) {
+                haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                hopTick++
+            }
+        if (state.activePaperBuddy == PaperBuddy.ORIGAMI_BOAT) {
+            Image(
+                painter = painterResource(id = R.drawable.clay_hero_ship),
+                contentDescription = state.activePaperBuddy.label,
+                contentScale = ContentScale.Fit,
+                modifier = heroModifier
+            )
         } else {
-            state.activePaperBuddy.clayRes
+            BuddyImage(
+                buddy = state.activePaperBuddy,
+                look = state.activeKidLook,
+                modifier = heroModifier
+            )
         }
-        Image(
-            painter = painterResource(id = boatRes),
-            contentDescription = state.activePaperBuddy.label,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier
-                .align(Alignment.Center)
-                .padding(top = if (isWide) 82.dp else 104.dp)
-                .size(if (isWide) 268.dp else 242.dp)
-                .graphicsLayer {
-                    val parallaxScale = hopScale * (1f - pageProgress * 0.08f)
-                    alpha = pageVisibility
-                    translationX = -pageProgress * 28f * density
-                    translationY = (boatBobPx + hopY + pageProgress * 12f) * density
-                    rotationZ = boatTiltDeg - pageProgress * 4f
-                    scaleX = parallaxScale
-                    scaleY = parallaxScale
-                }
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null
-                ) {
-                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                    hopTick++
-                }
-        )
 
         // Layer 4: Foreground headline in open sky + chunky CTA above floating dock
         Column(
@@ -3285,7 +3299,8 @@ internal fun MyStuffRoom(
     onOpenScrapbook: () -> Unit,
     onGoToSeniRupa: () -> Unit,
     modifier: Modifier = Modifier,
-    isPhoneLandscape: Boolean = false
+    isPhoneLandscape: Boolean = false,
+    onOpenKidStudio: (() -> Unit)? = null
 ) {
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val unlockedStamps = ScrapbookCatalog.unlockedStamps(state.totalStars).size
@@ -3360,6 +3375,20 @@ internal fun MyStuffRoom(
                     .verticalScroll(rememberScrollState()),
                 contentAlignment = Alignment.TopCenter
             ) {
+              Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 8.dp else 12.dp)
+              ) {
+                if (onOpenKidStudio != null) {
+                    KidStudioCard(
+                        look = state.activeKidLook,
+                        compact = isPhoneLandscape,
+                        onClick = onOpenKidStudio,
+                        modifier = Modifier
+                            .widthIn(max = if (isPhoneLandscape) 820.dp else 680.dp)
+                            .fillMaxWidth()
+                    )
+                }
                 ClayGlassCard(
                     fillColor = ClayGlassWhite,
                     lipColor = ClayCardLip,
@@ -3404,6 +3433,8 @@ internal fun MyStuffRoom(
                     }
 
                     if (isPhoneLandscape) {
+                        // Under the studio card there is only room for a lower board without its blurb.
+                        val underStudioCard = onOpenKidStudio != null
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.spacedBy(16.dp),
@@ -3412,7 +3443,7 @@ internal fun MyStuffRoom(
                             scenePreview(
                                 Modifier
                                     .weight(0.46f)
-                                    .height(168.dp)
+                                    .height(if (underStudioCard) 128.dp else 168.dp)
                             )
                             Column(
                                 modifier = Modifier.weight(0.54f),
@@ -3424,13 +3455,15 @@ internal fun MyStuffRoom(
                                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa
                                 )
-                                Text(
-                                    text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = ClayCocoa.copy(alpha = 0.78f),
-                                    maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis
-                                )
+                                if (!underStudioCard) {
+                                    Text(
+                                        text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = ClayCocoa.copy(alpha = 0.78f),
+                                        maxLines = 2,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
                                 ClayGlassPill(
                                     text = "$unlockedStamps/$totalStamps Stiker Papan Terbuka",
                                     fillColor = ClaySunnyTint,
@@ -3460,7 +3493,14 @@ internal fun MyStuffRoom(
                             scenePreview(
                                 Modifier
                                     .fillMaxWidth()
-                                    .height(if (isWide) 196.dp else 164.dp)
+                                    // Shorter on a tablet under the studio card, so the button stays in view.
+                                    .height(
+                                        when {
+                                            !isWide -> 164.dp
+                                            onOpenKidStudio != null -> 140.dp
+                                            else -> 196.dp
+                                        }
+                                    )
                             )
 
                             Text(
@@ -3496,6 +3536,7 @@ internal fun MyStuffRoom(
                         }
                     }
                 }
+              }
             }
         } else {
             MobileStickerAndPortfolioHub(
@@ -3504,6 +3545,62 @@ internal fun MyStuffRoom(
                 decodeStrokes = decodeStrokes,
                 onGoToSeniRupa = onGoToSeniRupa,
                 modifier = Modifier.weight(1f)
+            )
+        }
+    }
+}
+
+/** The way into "Dandani Teman" from "Karyaku": the whole compact card is one button. */
+@Composable
+private fun KidStudioCard(
+    look: HahoKidLook,
+    compact: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 24.dp,
+        lipHeight = 5.dp,
+        contentPadding = PaddingValues(if (compact) 8.dp else 12.dp),
+        onClick = onClick,
+        modifier = modifier.testTag("open_kid_studio_card")
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(if (compact) 64.dp else 84.dp)
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(kidStageColor(look.stage))
+                    .padding(4.dp)
+            ) {
+                HahoKid(look = look, modifier = Modifier.fillMaxSize())
+            }
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
+            ) {
+                Text(
+                    text = "Dandani Teman Haho",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa
+                )
+                Text(
+                    text = "Ganti baju, syal, dan gayanya!",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = InkMuted
+                )
+            }
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
+                contentDescription = null,
+                tint = ClayCocoa,
+                modifier = Modifier.size(32.dp)
             )
         }
     }
