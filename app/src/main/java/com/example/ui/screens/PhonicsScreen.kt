@@ -1,5 +1,9 @@
 package com.example.ui.screens
 
+import com.example.ui.components.TitleWithCount
+import androidx.compose.ui.text.style.TextOverflow
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.FitText
 import com.example.ui.components.KidPose
 import com.example.ui.components.HahoFriend
 import android.Manifest
@@ -343,23 +347,23 @@ fun PhonicsScreen(
                         modifier = Modifier.testTag("phonics_back_button")
                     )
                     Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Text(
-                                text = "Latihan Eja & Lafal",
-                                style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
-                                    .copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa
-                            )
-                            Text(
-                                text = "${state.currentIndex + 1}/${state.cards.size}",
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = InkMuted
-                            )
-                        }
+                        TitleWithCount(
+                            title = {
+                                Text(
+                                    text = "Latihan Eja & Lafal",
+                                    style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                        .copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
+                                )
+                            },
+                            count = {
+                                Text(
+                                    text = "${state.currentIndex + 1}/${state.cards.size}",
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = InkMuted
+                                )
+                            }
+                        )
                         ClayGlassProgressBar(
                             progress = progress,
                             fillColor = ClayMintGreen,
@@ -392,12 +396,15 @@ fun PhonicsScreen(
                                     .testTag("switch_to_speaking_tab"),
                                 contentAlignment = Alignment.Center
                             ) {
-                                Text(
-                                    text = "Ucap & Rekam",
-                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = ClayCocoa,
-                                    maxLines = 1
-                                )
+                                CappedFontScale {
+                                    FitText(
+                                        text = "Ucap & Rekam",
+                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Clip
+                                    )
+                                }
                             }
                             Box(
                                 modifier = Modifier
@@ -413,12 +420,15 @@ fun PhonicsScreen(
                                     .padding(horizontal = 8.dp, vertical = 8.dp),
                                 contentAlignment = Alignment.Center
                             ) {
-                                Text(
-                                    text = "Eja Suku Kata",
-                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = SurfaceWhite,
-                                    maxLines = 1
-                                )
+                                CappedFontScale {
+                                    FitText(
+                                        text = "Eja Suku Kata",
+                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = SurfaceWhite,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Clip
+                                    )
+                                }
                             }
                         }
                     }
@@ -448,15 +458,18 @@ fun PhonicsScreen(
                                     .heightIn(min = HahoTokens.TouchTargetMin)
                                     .testTag("phonics_mode_${mode.name.lowercase()}")
                             ) {
-                                Text(
-                                    text = mode.label,
-                                    style = (if (phoneLandscape) MaterialTheme.typography.labelMedium else MaterialTheme.typography.labelLarge)
-                                        .copy(fontWeight = FontWeight.ExtraBold),
-                                    color = ClayCocoa,
-                                    textAlign = TextAlign.Center,
-                                    maxLines = 1,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
+                                CappedFontScale {
+                                    FitText(
+                                        text = mode.label,
+                                        style = (if (phoneLandscape) MaterialTheme.typography.labelMedium else MaterialTheme.typography.labelLarge)
+                                            .copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa,
+                                        textAlign = TextAlign.Center,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Clip,
+                                        modifier = Modifier.fillMaxWidth()
+                                    )
+                                }
                             }
                         }
                     }

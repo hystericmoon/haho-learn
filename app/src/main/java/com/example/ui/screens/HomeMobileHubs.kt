@@ -3,8 +3,8 @@ package com.example.ui.screens
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import com.example.ui.components.FiveColorStripe
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.ChartreuseLime
@@ -739,7 +739,7 @@ internal fun ResumeLearningHeroCard(
                 }
 
                 Image(
-                    painter = painterResource(id = R.drawable.ill_home_hero),
+                    painter = rememberPicture(id = R.drawable.ill_home_hero),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1077,7 +1077,7 @@ internal fun MobileStickerAndPortfolioHub(
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
                         Image(
-                            painter = painterResource(id = R.drawable.clay_stikerku),
+                            painter = rememberPicture(id = R.drawable.clay_stikerku),
                             contentDescription = "Album stiker Nusantara",
                             contentScale = ContentScale.Fit,
                             modifier = Modifier.size(62.dp)

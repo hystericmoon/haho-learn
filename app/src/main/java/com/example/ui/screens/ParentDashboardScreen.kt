@@ -1,5 +1,10 @@
 package com.example.ui.screens
 
+import com.example.ui.components.WholeWordText
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.isLargeText
+import com.example.ui.components.isTooTightForText
+import com.example.ui.components.FitText
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -257,39 +262,9 @@ fun ParentDashboardScreen(
                     .background(ClayGlassWhite)
                     .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))
             ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = padH, vertical = 12.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                        contentDescription = "Kembali ke layar anak",
-                        onClick = onExitToChild,
-                        fillColor = ClayCocoa,
-                        iconTint = SurfaceWhite,
-                        modifier = Modifier.testTag("parent_dashboard_back")
-                    )
-
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = "Area Orang Tua",
-                            style = if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge,
-                            color = ClayCocoa,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                        Text(
-                            text = "Kelas ${homeState.selectedKelas} SD · Fase ${homeState.activeFase}",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = InkMuted,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                    }
-
+                BoxWithConstraints(Modifier.fillMaxWidth()) {
+                    val stackChip = isTooTightForText(maxWidth, 370.dp)
+                    val childChip: @Composable () -> Unit = {
                     Row(
                         modifier = Modifier
                             .heightIn(min = HahoTokens.TouchTargetMin)
@@ -313,18 +288,19 @@ fun ParentDashboardScreen(
                                 .background(ClayGlassWhite, CircleShape),
                             contentAlignment = Alignment.Center
                         ) {
-                            Text(
-                                text = homeState.activeChildName.take(1).uppercase(),
-                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa
-                            )
+                            CappedFontScale {
+                                Text(
+                                    text = homeState.activeChildName.take(1).uppercase(),
+                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
+                                )
+                            }
                         }
-                        Text(
+                        FitText(
                             text = homeState.activeChildName,
                             style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
                             color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
+                            maxLines = 1
                         )
                         Icon(
                             imageVector = Icons.Rounded.ExpandMore,
@@ -332,6 +308,47 @@ fun ParentDashboardScreen(
                             tint = ClayCocoa,
                             modifier = Modifier.size(18.dp)
                         )
+                    }
+                    }
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = padH, vertical = 12.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                                contentDescription = "Kembali ke layar anak",
+                                onClick = onExitToChild,
+                                fillColor = ClayCocoa,
+                                iconTint = SurfaceWhite,
+                                modifier = Modifier.testTag("parent_dashboard_back")
+                            )
+
+                            val titleModifier = Modifier.weight(1f)
+                            Column(modifier = titleModifier) {
+                                FitText(
+                                    text = "Area Orang Tua",
+                                    style = if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge,
+                                    color = ClayCocoa,
+                                    maxLines = 2
+                                )
+                                FitText(
+                                    text = "Kelas ${homeState.selectedKelas} SD · Fase ${homeState.activeFase}",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = InkMuted,
+                                    maxLines = 1
+                                )
+                            }
+
+                            if (!stackChip) childChip()
+                        }
+                        if (stackChip) childChip()
                     }
                 }
 
@@ -1172,15 +1189,28 @@ private fun SegmentedTabItem(
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Text(
-            text = label,
-            style = (if (compact) MaterialTheme.typography.labelMedium else MaterialTheme.typography.titleSmall).copy(
-                fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
-            ),
-            color = if (selected) SurfaceWhite else InkMuted,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis
-        )
+        if (isLargeText()) {
+            CappedFontScale {
+                WholeWordText(
+                    text = label,
+                    style = (if (compact) MaterialTheme.typography.labelMedium else MaterialTheme.typography.titleSmall).copy(
+                        fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
+                    ),
+                    color = if (selected) SurfaceWhite else InkMuted,
+                    maxLines = 2
+                )
+            }
+        } else {
+            Text(
+                text = label,
+                style = (if (compact) MaterialTheme.typography.labelMedium else MaterialTheme.typography.titleSmall).copy(
+                    fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
+                ),
+                color = if (selected) SurfaceWhite else InkMuted,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
         if (showDot) {
             Box(
                 modifier = Modifier

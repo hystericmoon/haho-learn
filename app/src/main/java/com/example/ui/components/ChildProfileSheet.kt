@@ -1,5 +1,6 @@
 package com.example.ui.components
 
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.draw.clip
@@ -42,9 +43,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
@@ -186,12 +185,11 @@ fun ChildProfileDialog(
                                 modifier = Modifier.testTag("child_row_haho_${child.id}")
                             )
                             Column(modifier = Modifier.weight(1f)) {
-                                Text(
+                                FitText(
                                     text = child.name,
                                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
+                                    maxLines = 1
                                 )
                                 val schoolTag = if (SchoolType.fromId(child.schoolType) == SchoolType.SWASTA_ISLAM) {
                                     " • SD Swasta/Islam"
@@ -236,12 +234,7 @@ fun ChildProfileDialog(
                             .fillMaxWidth()
                             .testTag("active_child_haho_card")
                     ) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterHorizontally)
-                        ) {
-                            HahoPortrait(look = activeKidLook, size = 96.dp)
+                        val dressButton: @Composable (Modifier) -> Unit = { slot ->
                             if (onOpenKidStudio != null) {
                                 ClayGlassButton(
                                     text = "Ganti Seragam",
@@ -254,34 +247,34 @@ fun ChildProfileDialog(
                                     textColor = ClayCocoa,
                                     contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
                                     height = 64.dp,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("open_kid_studio_from_profile")
+                                    modifier = slot.testTag("open_kid_studio_from_profile")
                                 )
+                            }
+                        }
+                        BoxWithConstraints(Modifier.fillMaxWidth()) {
+                            if (isTooTightForText(maxWidth, 240.dp)) {
+                                Column(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalAlignment = Alignment.CenterHorizontally,
+                                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                                ) {
+                                    HahoPortrait(look = activeKidLook, size = 96.dp)
+                                    dressButton(Modifier.fillMaxWidth())
+                                }
+                            } else {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterHorizontally)
+                                ) {
+                                    HahoPortrait(look = activeKidLook, size = 96.dp)
+                                    dressButton(Modifier.weight(1f))
+                                }
                             }
                         }
                     }
 
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
-                    ) {
-                        if (onChangeGrade != null) {
-                            ClayGlassButton(
-                                text = "Ganti Kelas",
-                                onClick = {
-                                    onDismiss()
-                                    onChangeGrade()
-                                },
-                                fillColor = ClaySkyTint,
-                                lipColor = ClaySkyTintLip,
-                                textColor = ClayCocoa,
-                                height = 48.dp,
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .testTag("change_grade_button")
-                            )
-                        }
+                    val addButton: @Composable (Modifier) -> Unit = { slot ->
                         ClayGlassButton(
                             text = "Tambah",
                             onClick = { showAddForm = true },
@@ -290,10 +283,31 @@ fun ChildProfileDialog(
                             textColor = ClayCocoa,
                             leadingIcon = Icons.Rounded.Add,
                             height = 48.dp,
-                            modifier = Modifier
-                                .weight(1f)
-                                .testTag("open_add_child_form")
+                            modifier = slot.testTag("open_add_child_form")
                         )
+                    }
+                    if (onChangeGrade != null) {
+                        RowOrStack(
+                            needed = 240.dp,
+                            spacing = 10.dp,
+                            first = { slot ->
+                                ClayGlassButton(
+                                    text = "Ganti Kelas",
+                                    onClick = {
+                                        onDismiss()
+                                        onChangeGrade()
+                                    },
+                                    fillColor = ClaySkyTint,
+                                    lipColor = ClaySkyTintLip,
+                                    textColor = ClayCocoa,
+                                    height = 48.dp,
+                                    modifier = slot.testTag("change_grade_button")
+                                )
+                            },
+                            second = addButton
+                        )
+                    } else {
+                        addButton(Modifier.fillMaxWidth())
                     }
 
                     ClayGlassButton(
@@ -377,42 +391,42 @@ fun ChildProfileDialog(
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa
                             )
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                SchoolType.entries.forEach { option ->
-                                    val picked = newSchoolType == option
-                                    ClayGlassCard(
-                                        fillColor = if (picked) {
-                                            if (option == SchoolType.SWASTA_ISLAM) ClayMintTint else ClaySunnyTint
-                                        } else {
-                                            SurfaceWhite
-                                        },
-                                        lipColor = if (picked) {
-                                            if (option == SchoolType.SWASTA_ISLAM) ClayMintTintLip else ClaySunnyTintLip
-                                        } else {
-                                            ClayCardLip
-                                        },
-                                        cornerRadius = 999.dp,
-                                        lipHeight = 3.dp,
-                                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                                        onClick = { newSchoolType = option },
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .heightIn(min = HahoTokens.TouchTargetMin)
-                                            .testTag("new_child_school_${option.id}")
-                                    ) {
-                                        Text(
-                                            text = option.label,
-                                            style = MaterialTheme.typography.labelMedium.copy(
-                                                fontWeight = if (picked) FontWeight.ExtraBold else FontWeight.SemiBold
-                                            ),
-                                            color = ClayCocoa
-                                        )
-                                    }
+                            val schoolChip: @Composable (SchoolType, Modifier) -> Unit = { option, slot ->
+                                val picked = newSchoolType == option
+                                ClayGlassCard(
+                                    fillColor = if (picked) {
+                                        if (option == SchoolType.SWASTA_ISLAM) ClayMintTint else ClaySunnyTint
+                                    } else {
+                                        SurfaceWhite
+                                    },
+                                    lipColor = if (picked) {
+                                        if (option == SchoolType.SWASTA_ISLAM) ClayMintTintLip else ClaySunnyTintLip
+                                    } else {
+                                        ClayCardLip
+                                    },
+                                    cornerRadius = 999.dp,
+                                    lipHeight = 3.dp,
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                    onClick = { newSchoolType = option },
+                                    modifier = slot
+                                        .heightIn(min = HahoTokens.TouchTargetMin)
+                                        .testTag("new_child_school_${option.id}")
+                                ) {
+                                    Text(
+                                        text = option.label,
+                                        style = MaterialTheme.typography.labelMedium.copy(
+                                            fontWeight = if (picked) FontWeight.ExtraBold else FontWeight.SemiBold
+                                        ),
+                                        color = ClayCocoa
+                                    )
                                 }
                             }
+                            RowOrStack(
+                                needed = 240.dp,
+                                spacing = 8.dp,
+                                first = { schoolChip(SchoolType.entries[0], it) },
+                                second = { schoolChip(SchoolType.entries[1], it) }
+                            )
 
                             Text(
                                 text = "Warna Profil",
@@ -451,10 +465,10 @@ fun ChildProfileDialog(
                                 }
                             }
 
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
+                            RowOrStack(
+                                needed = 240.dp,
+                                spacing = 8.dp,
+                                first = { slot ->
                                 ClayGlassButton(
                                     text = "Batal",
                                     onClick = { showAddForm = false },
@@ -462,8 +476,10 @@ fun ChildProfileDialog(
                                     lipColor = ClayCardLip,
                                     textColor = ClayCocoa,
                                     height = 48.dp,
-                                    modifier = Modifier.weight(1f)
+                                    modifier = slot
                                 )
+                                },
+                                second = { slot ->
                                 ClayGlassButton(
                                     text = "Simpan",
                                     onClick = {
@@ -479,11 +495,10 @@ fun ChildProfileDialog(
                                     textColor = ClayCocoa,
                                     leadingIcon = Icons.Rounded.Star,
                                     height = 48.dp,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("save_new_child_button")
+                                    modifier = slot.testTag("save_new_child_button")
                                 )
-                            }
+                                }
+                            )
                         }
                     }
                 }

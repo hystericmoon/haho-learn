@@ -605,8 +605,9 @@ class SusunBatikPlayTest {
         val thumb = large.getOrLoadCloth(cloth, maxEdgePx = 440)!!.asAndroidBitmap()
         assertNull("a thumbnail must not serve a large view", large.peekCloth(cloth.id, 896))
         val full = large.getOrLoadCloth(cloth, maxEdgePx = 896)!!.asAndroidBitmap()
-        assertEquals(512, thumb.width)
-        assertEquals(1024, full.width)
+        // batik_cloth_*.webp are now 2560x1600: maxEdge 440 -> sample 4 (640x400), maxEdge 896 -> sample 2 (1280x800).
+        assertEquals(640, thumb.width)
+        assertEquals(1280, full.width)
         assertEquals(Bitmap.Config.RGB_565, full.config)
     }
 }

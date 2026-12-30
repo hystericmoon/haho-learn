@@ -113,6 +113,26 @@ fun VoicePackCardContent(
     allBytes: Long? = null,
     onSelectScope: (VoicePackScope) -> Unit = {}
 ) {
+    val trailingBelow = isScreenTooTightForText(420.dp)
+    val trailing: @Composable () -> Unit = {
+        val (pillBg, pillLip) = when (state) {
+            is VoicePackState.Ready -> ClayMintTint to ClayMintTintLip
+            is VoicePackState.Downloading -> ClaySkyTint to ClaySkyTintLip
+            else -> ClayCoralTint to ClayCoralTintLip
+        }
+        ClayGlassPill(
+            text = when (state) {
+                is VoicePackState.Ready -> "Siap"
+                is VoicePackState.Downloading -> "${state.percent}%"
+                is VoicePackState.UpdateAvailable -> "Baru"
+                else -> "Belum ada"
+            },
+            fillColor = pillBg,
+            lipColor = pillLip,
+            textColor = ClayCocoa
+        )
+    }
+
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -159,23 +179,9 @@ fun VoicePackCardContent(
                         color = InkMuted,
                         modifier = Modifier.testTag("voice_pack_status")
                     )
+                    if (trailingBelow) trailing()
                 }
-                val (pillBg, pillLip) = when (state) {
-                    is VoicePackState.Ready -> ClayMintTint to ClayMintTintLip
-                    is VoicePackState.Downloading -> ClaySkyTint to ClaySkyTintLip
-                    else -> ClayCoralTint to ClayCoralTintLip
-                }
-                ClayGlassPill(
-                    text = when (state) {
-                        is VoicePackState.Ready -> "Siap"
-                        is VoicePackState.Downloading -> "${state.percent}%"
-                        is VoicePackState.UpdateAvailable -> "Baru"
-                        else -> "Belum ada"
-                    },
-                    fillColor = pillBg,
-                    lipColor = pillLip,
-                    textColor = ClayCocoa
-                )
+                if (!trailingBelow) trailing()
             }
 
             if (hasSplitScopes && state !is VoicePackState.Downloading) {

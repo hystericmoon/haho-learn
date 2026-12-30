@@ -2,7 +2,6 @@ package com.example.games.engklek
 
 import android.content.res.Resources
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas as AndroidCanvas
 import android.graphics.Color as AndroidColor
 import android.graphics.DashPathEffect
@@ -16,6 +15,9 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.core.content.res.ResourcesCompat
 import com.example.R
+import com.example.ui.components.decodePicture
+import com.example.ui.components.decodeScreenPicture
+import kotlin.math.ceil
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -30,10 +32,9 @@ import kotlin.math.roundToInt
  * - Pre-bakes the hand-drawn white chalk court (#FFF8E7, 5dp), soft pastel chalk washes,
  *   Sour Gummy box numbers, and won houses into one capped bitmap (max 1280px edge).
  */
-internal class EngklekArtCache(private val resources: Resources) {
+internal class EngklekArtCache(private val resources: Resources, private val lowRam: Boolean = false) {
 
     private val loadMutex = Mutex()
-    private val boundsCache = ConcurrentHashMap<Int, Int>()
 
     private var background: Pair<Boolean, ImageBitmap>? = null
     private var sandalLeft: ImageBitmap? = null
@@ -64,7 +65,7 @@ internal class EngklekArtCache(private val resources: Resources) {
                 }.getOrNull()
             }
             if (sandalLeft == null) {
-                decodeSampled(R.drawable.egk_sandal, sampleSizeFor(R.drawable.egk_sandal, 256), Bitmap.Config.ARGB_8888)
+                decode(R.drawable.egk_sandal, SANDAL_DP)
                     ?.let { left ->
                         sandalLeft = left.asImageBitmap()
                         val m = Matrix().apply { postScale(-1f, 1f) }
@@ -73,14 +74,14 @@ internal class EngklekArtCache(private val resources: Resources) {
                     }
             }
             if (houseAndroid == null) {
-                decodeSampled(R.drawable.egk_house, sampleSizeFor(R.drawable.egk_house, 256), Bitmap.Config.ARGB_8888)
+                decode(R.drawable.egk_house, HOUSE_DP)
                     ?.let {
                         houseAndroid = it
                         houseCompose = it.asImageBitmap()
                     }
             }
             if (flowerCompose == null) {
-                decodeSampled(R.drawable.egk_flower, sampleSizeFor(R.drawable.egk_flower, 128), Bitmap.Config.ARGB_8888)
+                decode(R.drawable.egk_flower, FLOWER_DP)
                     ?.let { flowerCompose = it.asImageBitmap() }
             }
             loadGacoLocked(activeGaco)
@@ -93,19 +94,18 @@ internal class EngklekArtCache(private val resources: Resources) {
 
     private fun loadGacoLocked(gaco: EngklekGaco) {
         if (gacoBitmaps.containsKey(gaco)) return
-        val res = gacoDrawableRes(gaco)
-        decodeSampled(res, sampleSizeFor(res, 192), Bitmap.Config.ARGB_8888)
+        decode(gacoDrawableRes(gaco), GACO_DP)
             ?.asImageBitmap()
             ?.let { gacoBitmaps[gaco] = it }
     }
 
-    suspend fun loadBackground(isPortrait: Boolean, maxEdgePx: Int = 1280): ImageBitmap? =
+    suspend fun loadBackground(isPortrait: Boolean): ImageBitmap? =
         withContext(Dispatchers.IO) {
             loadMutex.withLock {
                 background?.takeIf { it.first == isPortrait }?.let { return@withLock it.second }
                 background = null
                 val res = if (isPortrait) R.drawable.egk_bg_port else R.drawable.egk_bg_land
-                decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.RGB_565)
+                resources.decodeScreenPicture(res, isPortrait, Bitmap.Config.RGB_565, lowRam)
                     ?.asImageBitmap()
                     ?.also { background = isPortrait to it }
             }
@@ -269,31 +269,18 @@ internal class EngklekArtCache(private val resources: Resources) {
         }
     }
 
-    private fun sampleSizeFor(@DrawableRes resId: Int, maxEdgePx: Int): Int {
-        val longest = boundsCache.getOrPut(resId) {
-            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-            BitmapFactory.decodeResource(resources, resId, bounds)
-            maxOf(bounds.outWidth, bounds.outHeight)
-        }
-        var sample = 1
-        while (longest / (sample * 2) >= maxEdgePx) sample *= 2
-        return sample
-    }
-
-    private fun decodeSampled(
-        @DrawableRes resId: Int,
-        sampleSize: Int,
-        config: Bitmap.Config
-    ): Bitmap? {
-        val opts = BitmapFactory.Options().apply {
-            inSampleSize = sampleSize
-            inPreferredConfig = config
-        }
-        return BitmapFactory.decodeResource(resources, resId, opts)
+    /** The largest the court draws each thing, in dp. */
+    private fun decode(@DrawableRes resId: Int, dp: Int): Bitmap? {
+        val px = ceil(dp * resources.displayMetrics.density).toInt()
+        return resources.decodePicture(resId, px, px)
     }
 
     companion object {
         private const val MAX_COURT_BITMAP_EDGE_PX = 1280
+        private const val SANDAL_DP = 54
+        private const val GACO_DP = 44
+        private const val HOUSE_DP = 44
+        private const val FLOWER_DP = 28
 
         @DrawableRes
         fun gacoDrawableRes(gaco: EngklekGaco): Int = when (gaco) {

@@ -1,5 +1,9 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isScreenTooTightForText
+import com.example.ui.components.IconAndLabel
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.FitText
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.BackHandler
@@ -66,7 +70,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -87,6 +90,7 @@ import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.LocalArabicVoiceMissing
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -709,18 +713,20 @@ private fun MengajiModeSwitcherPills(
                 horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                    painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(if (compact) 20.dp else 22.dp)
                 )
-                Text(
-                    text = "Qaidah",
-                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
+                CappedFontScale {
+                    FitText(
+                        text = "Qaidah",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
             }
         }
 
@@ -743,18 +749,20 @@ private fun MengajiModeSwitcherPills(
                 horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                    painter = rememberPicture(id = R.drawable.clay_juz30_puzzle),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(if (compact) 20.dp else 22.dp)
                 )
-                Text(
-                    text = "Puzzle Juz 30",
-                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
+                CappedFontScale {
+                    FitText(
+                        text = "Puzzle Juz 30",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
             }
         }
     }
@@ -793,14 +801,15 @@ private fun MengajiTopBar(
             modifier = Modifier.testTag("mengaji_back")
         )
 
-        if (isWide && !phoneLandscape) {
+        // With large text on a narrower tablet the lesson pill needs this room; it names the method too.
+        if (isWide && !phoneLandscape && !isScreenTooTightForText(600.dp)) {
             Image(
-                painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.size(32.dp)
             )
-            Text(
+            FitText(
                 text = "Mengaji · ${selectedMethod.label}",
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = ClayCocoa,
@@ -828,17 +837,20 @@ private fun MengajiTopBar(
                     horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                        painter = rememberPicture(id = R.drawable.clay_juz30_puzzle),
                         contentDescription = null,
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(20.dp)
                     )
-                    Text(
-                        text = "Puzzle Juz 30",
-                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = "Puzzle Juz 30",
+                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
             }
         }
@@ -863,7 +875,7 @@ private fun MengajiTopBar(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally)
             ) {
-                Text(
+                FitText(
                     text = "${selectedMethod.shortLabel} · ${selectedMethod.unitShortLabel} $selectedLesson · Hal $pageNumber/$lessonPageCount",
                     style = if (isWide) {
                         MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold)
@@ -920,12 +932,15 @@ private fun MengajiTopBar(
                     modifier = Modifier.size(20.dp)
                 )
                 if (isWide) {
-                    Text(
-                        text = if (showLatin) "Latin: Aktif" else "Latin",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = if (showLatin) "Latin: Aktif" else "Latin",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
             }
         }
@@ -945,11 +960,7 @@ private fun MengajiTopBar(
                 .semantics { contentDescription = playDescription }
                 .testTag("mengaji_quick_play_btn")
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
-                modifier = Modifier.align(Alignment.Center)
-            ) {
+            IconAndLabel(spacing = 6.dp, modifier = Modifier.align(Alignment.Center)) {
                 Icon(
                     imageVector = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
                     contentDescription = null,
@@ -957,12 +968,15 @@ private fun MengajiTopBar(
                     modifier = Modifier.size(22.dp)
                 )
                 if (isWide) {
-                    Text(
-                        text = if (isPlayingAll) "Berhenti" else "Baca",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = if (isPlayingAll) SurfaceWhite else ClayCocoa,
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = if (isPlayingAll) "Berhenti" else "Baca",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = if (isPlayingAll) SurfaceWhite else ClayCocoa,
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
             }
         }
@@ -1008,7 +1022,7 @@ private fun MengajiFullScreenReadingCard(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Text(
+                FitText(
                     text = page.title,
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                     color = ForestTeal,
@@ -1028,11 +1042,12 @@ private fun MengajiFullScreenReadingCard(
                             tint = ForestTeal,
                             modifier = Modifier.size(16.dp)
                         )
-                        Text(
+                        FitText(
                             text = "Lulus ★",
                             style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
                             color = ForestTeal,
-                            maxLines = 1
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
                         )
                     }
                 }
@@ -1059,7 +1074,7 @@ private fun MengajiFullScreenReadingCard(
                             tint = ClayCocoa,
                             modifier = Modifier.size(16.dp)
                         )
-                        Text(
+                        FitText(
                             text = "Suara contoh Arab belum tersedia. Gunakan bantuan Latin atau dampingan guru.",
                             style = MaterialTheme.typography.labelSmall,
                             color = ClayCocoa,
@@ -1162,7 +1177,7 @@ private fun MengajiFullScreenReadingCard(
                                             textAlign = TextAlign.Center
                                         )
                                         if (showLatin) {
-                                            Text(
+                                            FitText(
                                                 text = tile.latin,
                                                 style = MaterialTheme.typography.labelMedium.copy(
                                                     fontWeight = FontWeight.SemiBold,
@@ -1228,11 +1243,7 @@ private fun MengajiBottomBar(
                 .semantics { contentDescription = "Halaman sebelumnya" }
                 .testTag("mengaji_prev_page_btn")
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally),
-                modifier = Modifier.align(Alignment.Center)
-            ) {
+            IconAndLabel(spacing = 2.dp, modifier = Modifier.align(Alignment.Center)) {
                 Icon(
                     imageVector = Icons.Rounded.ChevronLeft,
                     contentDescription = null,
@@ -1240,12 +1251,15 @@ private fun MengajiBottomBar(
                     modifier = Modifier.size(22.dp)
                 )
                 if (showNavLabels) {
-                    Text(
-                        text = "Hal",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = if (hasPrev) ClayCocoa else InkMuted.copy(alpha = 0.5f),
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = "Hal",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = if (hasPrev) ClayCocoa else InkMuted.copy(alpha = 0.5f),
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
             }
         }
@@ -1263,23 +1277,22 @@ private fun MengajiBottomBar(
                 .heightIn(min = HahoTokens.TouchTargetMin)
                 .testTag("mengaji_record_btn")
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(3.dp, Alignment.CenterHorizontally)
-            ) {
+            IconAndLabel(spacing = 3.dp, modifier = Modifier.fillMaxWidth()) {
                 Icon(
                     imageVector = if (isRecording) Icons.Rounded.Stop else Icons.Rounded.Mic,
                     contentDescription = null,
                     tint = if (isRecording) SurfaceWhite else ClayCocoa,
                     modifier = Modifier.size(pillIconSize)
                 )
-                Text(
-                    text = if (isRecording) "Henti" else "Rekam",
-                    style = pillLabelStyle,
-                    color = if (isRecording) SurfaceWhite else ClayCocoa,
-                    maxLines = 1
-                )
+                CappedFontScale {
+                    FitText(
+                        text = if (isRecording) "Henti" else "Rekam",
+                        style = pillLabelStyle,
+                        color = if (isRecording) SurfaceWhite else ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
+                    )
+                }
             }
         }
 
@@ -1296,23 +1309,22 @@ private fun MengajiBottomBar(
                 .heightIn(min = HahoTokens.TouchTargetMin)
                 .testTag("mengaji_pass_btn")
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(3.dp, Alignment.CenterHorizontally)
-            ) {
+            IconAndLabel(spacing = 3.dp, modifier = Modifier.fillMaxWidth()) {
                 Icon(
                     imageVector = if (isPassed) Icons.Rounded.CheckCircle else Icons.Rounded.Star,
                     contentDescription = null,
                     tint = if (isPassed) ForestTeal else ClayCocoa,
                     modifier = Modifier.size(pillIconSize)
                 )
-                Text(
-                    text = if (showNavLabels && isPassed) "Lulus ★" else "Lulus",
-                    style = pillLabelStyle,
-                    color = ClayCocoa,
-                    maxLines = 1
-                )
+                CappedFontScale {
+                    FitText(
+                        text = if (showNavLabels && isPassed) "Lulus ★" else "Lulus",
+                        style = pillLabelStyle,
+                        color = ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
+                    )
+                }
             }
         }
 
@@ -1329,25 +1341,22 @@ private fun MengajiBottomBar(
                 .heightIn(min = HahoTokens.TouchTargetMin)
                 .testTag("mengaji_tools_toggle_btn")
         ) {
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .align(Alignment.Center),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally)
-            ) {
+            IconAndLabel(spacing = 2.dp, modifier = Modifier) {
                 Icon(
                     imageVector = if (isToolsOpen) Icons.Rounded.ExpandMore else Icons.Rounded.ExpandLess,
                     contentDescription = null,
                     tint = if (isToolsOpen) SurfaceWhite else ClayCocoa,
                     modifier = Modifier.size(pillIconSize)
                 )
-                Text(
-                    text = "Alat",
-                    style = pillLabelStyle,
-                    color = if (isToolsOpen) SurfaceWhite else ClayCocoa,
-                    maxLines = 1
-                )
+                CappedFontScale {
+                    FitText(
+                        text = "Alat",
+                        style = pillLabelStyle,
+                        color = if (isToolsOpen) SurfaceWhite else ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
+                    )
+                }
             }
         }
 
@@ -1365,18 +1374,17 @@ private fun MengajiBottomBar(
                 .semantics { contentDescription = "Halaman berikutnya" }
                 .testTag("mengaji_next_page_btn")
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally),
-                modifier = Modifier.align(Alignment.Center)
-            ) {
+            IconAndLabel(spacing = 2.dp, modifier = Modifier.align(Alignment.Center)) {
                 if (showNavLabels) {
-                    Text(
-                        text = "Hal",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = if (hasNext) ClayCocoa else InkMuted.copy(alpha = 0.5f),
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = "Hal",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = if (hasNext) ClayCocoa else InkMuted.copy(alpha = 0.5f),
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
                 Icon(
                     imageVector = Icons.Rounded.ChevronRight,

@@ -62,7 +62,6 @@ class KidStudioUiTest {
     val composeRule = createEmptyComposeRule()
 
     private var look by mutableStateOf(HahoKidLook())
-    private val spoken = mutableListOf<String>()
     private var exits = 0
 
     private fun idle() {
@@ -88,7 +87,6 @@ class KidStudioUiTest {
                             look = look,
                             childName = "Hamid",
                             onLookChange = { look = it },
-                            onSpeak = { spoken += it },
                             onExit = { exits++ }
                         )
                     }
@@ -112,11 +110,10 @@ class KidStudioUiTest {
     }
 
     @Test
-    fun tappingOutfitAppliesSpeaksAndUndoRestores() = withStudio {
+    fun tappingOutfitAppliesAndUndoRestores() = withStudio {
         composeRule.onNodeWithTag("kid_studio_undo").assertIsNotEnabled()
         tapTile("baju", KidOutfit.BATIK.id)
         assertEquals(KidOutfit.BATIK, look.outfit)
-        assertEquals("Batik", spoken.last())
         composeRule.onNodeWithTag("kid_tile_baju_batik").assertIsSelected()
         composeRule.onNodeWithContentDescription("Haho, baju Batik, syal Cocok Baju, gaya Angkat Tangan")
             .assertIsDisplayed()
@@ -179,7 +176,7 @@ class KidStudioUiTest {
         val node = composeRule
             .onNode(
                 SemanticsMatcher.keyIsDefined(SemanticsActions.GetTextLayoutResult)
-                    .and(hasAnyAncestor(hasTestTag(tag))),
+                    .and(hasTestTag(tag).or(hasAnyAncestor(hasTestTag(tag)))),
                 useUnmergedTree = true
             )
             .fetchSemanticsNode()

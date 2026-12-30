@@ -292,8 +292,11 @@ internal fun BolaBekelBoardCanvas(
             BolaBekelCourtGeometry(isLandscape, widthPx, heightPx)
         }
         val bakedCourt = remember(geom) { artCache.bakedCourtBitmap(geom) }
-        val ballBmp = remember(bekelSet.ball) { artCache.ballBitmap(bekelSet.ball) }
-        val seedBmp = remember(bekelSet.seed) { artCache.seedBitmap(bekelSet.seed) }
+        // The ball grows by a little over half at the top of its bounce.
+        val ballPx = (geom.ballRadiusPx() * 2f * 1.56f).roundToInt()
+        val ballBmp = remember(bekelSet.ball, ballPx) { artCache.ballBitmap(bekelSet.ball, ballPx) }
+        val seedPx = (geom.seedRadiusPx() * 2f).roundToInt()
+        val seedBmp = remember(bekelSet.seed, seedPx) { artCache.seedBitmap(bekelSet.seed, seedPx) }
 
         val gestureMod = if (interactive) {
             Modifier.pointerInput(state, geom) {

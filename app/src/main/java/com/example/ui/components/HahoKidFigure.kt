@@ -1,7 +1,8 @@
 package com.example.ui.components
 
-import android.app.ActivityManager
+import android.content.ComponentCallbacks2
 import android.content.Context
+import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
@@ -11,7 +12,9 @@ import android.graphics.Matrix
 import android.graphics.Paint
 import android.util.LruCache
 import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.unit.IntSize
 import kotlin.math.ceil
+import kotlin.math.roundToInt
 
 /*
  * Haho in 3D, put together from loose pieces that were all rendered from the same spot
@@ -22,7 +25,7 @@ import kotlin.math.ceil
  */
 
 /** Px of the rendered pieces for one unit of Haho. Units: feet at y = 0, up is negative, x centred. */
-private const val SHEET_UNIT = 1.242f
+private const val SHEET_UNIT = 2.484f
 private const val DIR = "haho/"
 
 /** One piece: moved by [move] (in units), then coloured with the line called [tint]. */
@@ -137,6 +140,7 @@ internal object KidPieces {
 
     private var sheet: Sheet? = null
     private var opened: LruCache<String, Bitmap>? = null
+    private val sizes = HashMap<String, IntSize>()
 
     private fun sheet(context: Context): Sheet = sheet ?: run {
         val pieces = HashMap<String, Piece>()
@@ -161,12 +165,26 @@ internal object KidPieces {
         Sheet(pieces, tints, feet.first, feet.second).also { sheet = it }
     }
 
-    private fun open(context: Context, name: String, sample: Int): Bitmap {
+    private fun open(context: Context, name: String, needW: Float, needH: Float): Bitmap {
+        val file = sizes.getOrPut(name) {
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            context.assets.open("$DIR$name.webp").use { BitmapFactory.decodeStream(it, null, bounds) }
+            IntSize(bounds.outWidth, bounds.outHeight)
+        }
+        val sample = pictureSample(file.width, file.height, needW.roundToInt(), needH.roundToInt())
         val kept = opened ?: run {
-            val low = (context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager)?.isLowRamDevice == true
-            object : LruCache<String, Bitmap>(if (low) 2 shl 20 else 5 shl 20) {
+            val low = context.isLowRam()
+            object : LruCache<String, Bitmap>(if (low) 2 shl 20 else 12 shl 20) {
                 override fun sizeOf(key: String, value: Bitmap) = value.byteCount
-            }.also { opened = it }
+            }.also { lru ->
+                context.applicationContext.registerComponentCallbacks(object : ComponentCallbacks2 {
+                    override fun onTrimMemory(level: Int) = PictureCache.trim(lru, level)
+                    override fun onConfigurationChanged(newConfig: Configuration) = Unit
+                    @Deprecated("Deprecated in Java")
+                    override fun onLowMemory() = lru.evictAll()
+                })
+                opened = lru
+            }
         }
         val key = "$name/$sample"
         return kept[key] ?: context.assets.open("$DIR$name.webp").use {
@@ -184,13 +202,12 @@ internal object KidPieces {
         val canvas = Canvas(out)
         canvas.scale(fit, fit)
         canvas.translate(-box.left, -box.top)
-        var sample = 1
-        while (SHEET_UNIT / (sample * 2) >= fit) sample *= 2
         val paint = Paint(Paint.FILTER_BITMAP_FLAG or Paint.ANTI_ALIAS_FLAG)
         val place = Matrix()
         for (part in parts) {
             val piece = requireNotNull(sheet.pieces[part.piece]) { part.piece }
-            val bitmap = open(context, part.piece, sample)
+            // The files may hold more pixels than the sheet's units, so the file itself is measured.
+            val bitmap = open(context, part.piece, piece.width * fit / SHEET_UNIT, piece.height * fit / SHEET_UNIT)
             place.setScale(piece.width.toFloat() / bitmap.width, piece.height.toFloat() / bitmap.height)
             place.postTranslate(piece.x - sheet.feetX, piece.y - sheet.feetY)
             place.postScale(1 / SHEET_UNIT, 1 / SHEET_UNIT)

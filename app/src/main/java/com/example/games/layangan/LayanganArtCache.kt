@@ -2,17 +2,20 @@ package com.example.games.layangan
 
 import android.content.Context
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
-import android.os.Build
 import com.example.R
+import com.example.ui.components.decodePicture
+import com.example.ui.components.decodeScreenPicture
+import com.example.ui.components.isLowRam
+import java.util.concurrent.ConcurrentHashMap
+import kotlin.math.min
+import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import kotlin.math.min
 
 /**
  * Decodes Layangan WebP sprites at bounded display sizes off the main thread,
@@ -24,14 +27,14 @@ internal class LayanganArtCache(
     val cloudBitmap: Bitmap?,
     val spoolBitmap: Bitmap?,
     val hoopBitmap: Bitmap?,
-    val pinwheelBitmap: Bitmap?,
-    private val kiteSprites: Map<Pair<LayanganShape, LayanganMotif>, Bitmap>
+    val pinwheelBitmap: Bitmap?
 ) {
-    fun kiteFor(shape: LayanganShape, motif: LayanganMotif): Bitmap? =
-        kiteSprites[shape to motif]
+    private val kiteSprites = ConcurrentHashMap<Pair<LayanganShape, LayanganMotif>, Bitmap>()
+
+    fun kiteFor(shape: LayanganShape, motif: LayanganMotif): Bitmap =
+        kiteSprites.getOrPut(shape to motif) { bakeKiteBitmap(shape, motif, SPRITE_KITE_PX) }
 
     companion object {
-        private const val MAX_BG_DIM = 1280
         private const val SPRITE_KITE_PX = 256
 
         suspend fun load(
@@ -46,45 +49,22 @@ internal class LayanganArtCache(
                 sky == LayanganSky.PANTAI -> R.drawable.lyg_bg_pantai_land
                 else -> R.drawable.lyg_bg_senja_land
             }
-            val bg = decodeBounded(res, bgRes, MAX_BG_DIM)
-            val cloud = decodeBounded(res, R.drawable.lyg_cloud_soft, 280)
-            val spool = decodeBounded(res, R.drawable.lyg_spool, 220)
-            val hoop = decodeBounded(res, R.drawable.lyg_ring_pita, 192)
-            val pinwheel = decodeBounded(res, R.drawable.lyg_pinwheel, 160)
+            val bg = res.decodeScreenPicture(bgRes, isPortrait, Bitmap.Config.RGB_565, context.isLowRam())
+            // The board sizes its things from the screen's short side.
+            val unit = min(res.displayMetrics.widthPixels, res.displayMetrics.heightPixels)
+            fun sprite(id: Int, share: Float, height: Float = 1f): Bitmap? =
+                res.decodePicture(id, (unit * share).roundToInt(), (unit * share * height).roundToInt())
+            val cloud = sprite(R.drawable.lyg_cloud_soft, 0.30f, 0.5f)
+            val spool = sprite(R.drawable.lyg_spool, 0.165f)
+            val hoop = sprite(R.drawable.lyg_ring_pita, 0.26f)
+            val pinwheel = sprite(R.drawable.lyg_pinwheel, 0.15f)
 
-            val sprites = mutableMapOf<Pair<LayanganShape, LayanganMotif>, Bitmap>()
-            for (shape in LayanganShape.entries) {
-                for (motif in LayanganMotif.entries) {
-                    sprites[shape to motif] = bakeKiteBitmap(shape, motif, SPRITE_KITE_PX)
-                }
-            }
-            LayanganArtCache(bg, cloud, spool, hoop, pinwheel, sprites)
+            LayanganArtCache(bg, cloud, spool, hoop, pinwheel)
         }
 
         /** Quick synchronous sprite bake for Collection previews or fallback. */
         fun bakePreview(shape: LayanganShape, motif: LayanganMotif, sizePx: Int = 160): Bitmap =
             bakeKiteBitmap(shape, motif, sizePx)
-
-        private fun decodeBounded(res: android.content.res.Resources, resId: Int, maxDim: Int): Bitmap? {
-            return runCatching {
-                val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-                BitmapFactory.decodeResource(res, resId, bounds)
-                val largest = maxOf(bounds.outWidth, bounds.outHeight)
-                var sample = 1
-                while (largest / (sample * 2) >= maxDim) {
-                    sample *= 2
-                }
-                val opts = BitmapFactory.Options().apply {
-                    inSampleSize = sample
-                    inPreferredConfig = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                        Bitmap.Config.ARGB_8888
-                    } else {
-                        Bitmap.Config.ARGB_8888
-                    }
-                }
-                BitmapFactory.decodeResource(res, resId, opts)
-            }.getOrNull()
-        }
 
         private fun bakeKiteBitmap(
             shape: LayanganShape,

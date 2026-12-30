@@ -19,23 +19,39 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.decodePicture
+import com.example.ui.components.isLowRam
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayGlassWhite
 import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.roundToInt
 import kotlin.math.sin
 
 @DrawableRes
@@ -67,8 +83,8 @@ private val DRIFTING_LEAVES = listOf(
 /**
  * Cozy handmade 3D clay diorama backdrop for Pojok Cerita with ONE gentle ambient
  * animation loop: drifting wind ribbons, swaying leaves, theme-matched shimmer/glow,
- * and a tiny distant faceless camel silhouette walking along the desert horizon.
- * Strictly zero eyes, zero faces, and zero tap-prop UI.
+ * and a dry tumbleweed rolling over the sand in the desert scenes.
+ * No living beings (owner's rule) and no tap-prop UI.
  */
 @Composable
 fun StorySceneCard(
@@ -88,6 +104,18 @@ fun StorySceneCard(
 
     val isDesert = theme == "desert_night" || theme == "oasis_well"
     val isNight = theme == "desert_night" || theme == "lantern_study"
+    val context = LocalContext.current
+    val tumbleweedPx = with(LocalDensity.current) { (15f * density * 2f).roundToInt().coerceAtLeast(1) }
+    val tumbleweed = remember(isDesert, tumbleweedPx) {
+        if (isDesert) {
+            context.resources.decodePicture(
+                R.drawable.clay_tumbleweed,
+                tumbleweedPx,
+                tumbleweedPx,
+                lowRam = context.isLowRam()
+            )?.asImageBitmap()
+        } else null
+    }
 
     Box(
         modifier = modifier
@@ -106,7 +134,7 @@ fun StorySceneCard(
                 .testTag("story_scene_canvas")
         ) {
             Image(
-                painter = painterResource(sceneDrawableFor(theme)),
+                painter = rememberPicture(sceneDrawableFor(theme)),
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize()
@@ -152,22 +180,19 @@ fun StorySceneCard(
                     )
                 }
 
-                // 2. Tiny distant faceless camel silhouette walking slowly across the horizon
-                if (isDesert) {
-                    val walkX = ((phase * 1.18f) - 0.10f) * w
-                    val horizonY = if (theme == "desert_night") h * 0.59f else h * 0.47f
-                    val bob = sin(phase * twoPi * 9f) * 1.6f * density
-                    val camelScale = if (theme == "desert_night") 0.52f * density else 0.44f * density
-                    val silhouetteColor = if (theme == "desert_night") {
-                        Color(0xFF3E2623).copy(alpha = 0.80f)
-                    } else {
-                        Color(0xFF8C5B39).copy(alpha = 0.72f)
-                    }
-                    drawDistantCamelSilhouette(
-                        origin = Offset(walkX, horizonY + bob),
-                        scale = camelScale,
-                        step = sin(phase * twoPi * 9f),
-                        color = silhouetteColor
+                // 2. A dry tumbleweed rolling over the sand with small hops
+                if (isDesert && tumbleweed != null) {
+                    val night = theme == "desert_night"
+                    val radius = (if (night) 15f else 14f) * density
+                    val travel = (phase * 1.18f - 0.09f) * w
+                    val groundY = if (night) h * 0.64f else h * 0.53f
+                    drawTumbleweed(
+                        ground = Offset(travel, groundY),
+                        radius = radius,
+                        hop = abs(sin(phase * twoPi * 6f)) * 7f * density,
+                        turn = Math.toDegrees((travel / radius).toDouble()).toFloat(),
+                        picture = tumbleweed,
+                        shade = if (night) NIGHT_SHADE else null
                     )
                 }
 
@@ -224,43 +249,32 @@ fun StorySceneCard(
     }
 }
 
-/**
- * Pure distant flat silhouette of a camel walking in profile.
- * Strictly inanimate contour ONLY — zero eyes, zero face, zero facial details.
- */
-private fun DrawScope.drawDistantCamelSilhouette(
-    origin: Offset,
-    scale: Float,
-    step: Float,
-    color: Color
+/** At night the twigs take the blue of the sky. */
+private val NIGHT_SHADE = ColorFilter.tint(Color(0xFFA99BB8), BlendMode.Modulate)
+
+/** The ball of dry twigs turns as it rolls, with a soft shadow on the sand. */
+private fun DrawScope.drawTumbleweed(
+    ground: Offset,
+    radius: Float,
+    hop: Float,
+    turn: Float,
+    picture: ImageBitmap,
+    shade: ColorFilter?
 ) {
-    val s = scale
-    val x = origin.x
-    val y = origin.y
-    val legSwing = step * 3.8f * s
-
-    val body = Path().apply {
-        // Back rump up to gentle hump, curving down to neck & small smooth profile head
-        moveTo(x - 16f * s, y)
-        quadraticTo(x - 14f * s, y - 9f * s, x - 6f * s, y - 10f * s)
-        quadraticTo(x - 1f * s, y - 18f * s, x + 5f * s, y - 10f * s)
-        quadraticTo(x + 11f * s, y - 9f * s, x + 15f * s, y - 6f * s)
-        quadraticTo(x + 19f * s, y - 14f * s, x + 22f * s, y - 17f * s)
-        quadraticTo(x + 26f * s, y - 17f * s, x + 27f * s, y - 14f * s)
-        quadraticTo(x + 24f * s, y - 11f * s, x + 20f * s, y - 10f * s)
-        quadraticTo(x + 18f * s, y - 2f * s, x + 12f * s, y + 2f * s)
-        lineTo(x - 13f * s, y + 2f * s)
-        close()
+    val shadow = radius * (1.9f - hop / radius * 0.5f)
+    drawOval(
+        color = Color(0xFF3E2623).copy(alpha = 0.22f),
+        topLeft = Offset(ground.x - shadow / 2f, ground.y - radius * 0.16f),
+        size = Size(shadow, radius * 0.36f)
+    )
+    val center = Offset(ground.x, ground.y - radius - hop)
+    rotate(degrees = turn, pivot = center) {
+        drawImage(
+            image = picture,
+            dstOffset = IntOffset((center.x - radius).roundToInt(), (center.y - radius).roundToInt()),
+            dstSize = IntSize((radius * 2f).roundToInt(), (radius * 2f).roundToInt()),
+            colorFilter = shade,
+            filterQuality = FilterQuality.Medium
+        )
     }
-    drawPath(body, color = color)
-
-    val legStroke = Stroke(width = 2.6f * s, cap = StrokeCap.Round)
-    // Back legs
-    drawLine(color, Offset(x - 11f * s, y + 1f * s), Offset(x - 12f * s - legSwing, y + 15f * s), legStroke.width, StrokeCap.Round)
-    drawLine(color, Offset(x - 7f * s, y + 1f * s), Offset(x - 6f * s + legSwing, y + 15f * s), legStroke.width, StrokeCap.Round)
-    // Front legs
-    drawLine(color, Offset(x + 8f * s, y + 1f * s), Offset(x + 7f * s + legSwing, y + 15f * s), legStroke.width, StrokeCap.Round)
-    drawLine(color, Offset(x + 12f * s, y + 1f * s), Offset(x + 13f * s - legSwing, y + 15f * s), legStroke.width, StrokeCap.Round)
-    // Short tail
-    drawLine(color, Offset(x - 15f * s, y - 2f * s), Offset(x - 19f * s, y + 5f * s), 1.8f * s, StrokeCap.Round)
 }

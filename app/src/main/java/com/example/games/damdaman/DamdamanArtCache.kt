@@ -2,7 +2,6 @@ package com.example.games.damdaman
 
 import android.content.res.Resources
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.LinearGradient
 import android.graphics.Paint
@@ -13,6 +12,9 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import com.example.R
+import com.example.ui.components.SpriteCache
+import com.example.ui.components.decodePicture
+import com.example.ui.components.decodeScreenPicture
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -101,44 +103,35 @@ internal class DamdamanBoardGeometry(
  * - wood board & carved grooves baked once per (size, orientation, canvas dims <= 1280px)
  * - piece sprites decoded once per selected [DamdamanPieceSet]
  */
-internal class DamdamanArtCache(private val resources: Resources) {
+internal class DamdamanArtCache(private val resources: Resources, private val lowRam: Boolean = false) {
 
-    private var cachedBgLand: ImageBitmap? = null
-    private var cachedBgPort: ImageBitmap? = null
+    private var background: Pair<Boolean, ImageBitmap>? = null
     private var cachedWoodTile: Bitmap? = null
 
     private var bakedBoardKey: String = ""
     private var bakedBoard: ImageBitmap? = null
 
-    private val pieceCache = mutableMapOf<Int, ImageBitmap>()
+    private val sprites = SpriteCache(resources)
 
     fun background(isLandscape: Boolean): ImageBitmap? {
-        if (isLandscape) {
-            if (cachedBgLand == null) {
-                cachedBgLand = decodeSampled(R.drawable.dmd_bg_land, 1280, 800)?.asImageBitmap()
-            }
-            return cachedBgLand
-        } else {
-            if (cachedBgPort == null) {
-                cachedBgPort = decodeSampled(R.drawable.dmd_bg_port, 800, 1280)?.asImageBitmap()
-            }
-            return cachedBgPort
-        }
+        background?.takeIf { it.first == isLandscape }?.let { return it.second }
+        background = null
+        val res = if (isLandscape) R.drawable.dmd_bg_land else R.drawable.dmd_bg_port
+        return resources.decodeScreenPicture(res, isPortrait = !isLandscape, config = Bitmap.Config.RGB_565, lowRam = lowRam)
+            ?.asImageBitmap()
+            ?.also { background = isLandscape to it }
     }
 
-    private fun woodTile(): Bitmap? {
-        if (cachedWoodTile == null) {
-            cachedWoodTile = decodeSampled(R.drawable.dmd_wood, 1024, 512)
-        }
-        return cachedWoodTile
+    /** The wood, opened for a board face of [w] x [h] px. Opaque grain, so two bytes a pixel are enough. */
+    private fun woodTile(w: Int, h: Int): Bitmap? {
+        cachedWoodTile?.takeIf { it.width >= w && it.height >= h }?.let { return it }
+        return resources.decodePicture(R.drawable.dmd_wood, w, h, Bitmap.Config.RGB_565)
+            ?.also { cachedWoodTile = it }
     }
 
-    fun pieceBitmapFor(set: DamdamanPieceSet, player: DamdamanPlayer): ImageBitmap? {
-        val resId = pieceResId(set, player)
-        return pieceCache.getOrPut(resId) {
-            decodeSampled(resId, 192, 192)?.asImageBitmap() ?: return null
-        }
-    }
+    /** [px]: the largest the piece is drawn. */
+    fun pieceBitmapFor(set: DamdamanPieceSet, player: DamdamanPlayer, px: Int): ImageBitmap? =
+        sprites.get(pieceResId(set, player), px)
 
     fun bakedBoardBitmap(geom: DamdamanBoardGeometry): ImageBitmap {
         val maxDim = 1280f
@@ -182,7 +175,7 @@ internal class DamdamanArtCache(private val resources: Resources) {
         canvas.save()
         canvas.clipPath(facePath)
 
-        val wood = woodTile()
+        val wood = woodTile((rect.width() * scale).roundToInt(), (rect.height() * scale).roundToInt())
         val facePaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
         if (wood != null) {
             // Draw teak grain stretched seamlessly to boardRect (matches ~2:1 aspect, zero tile seam).
@@ -288,28 +281,12 @@ internal class DamdamanArtCache(private val resources: Resources) {
         canvas.drawPath(bottomWing, tintPaint)
     }
 
-    private fun decodeSampled(resId: Int, reqW: Int, reqH: Int): Bitmap? = runCatching {
-        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        BitmapFactory.decodeResource(resources, resId, bounds)
-        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
-        var sample = 1
-        while (bounds.outWidth / (sample * 2) >= reqW && bounds.outHeight / (sample * 2) >= reqH) {
-            sample *= 2
-        }
-        val opts = BitmapFactory.Options().apply {
-            inSampleSize = sample
-            inPreferredConfig = Bitmap.Config.ARGB_8888
-        }
-        BitmapFactory.decodeResource(resources, resId, opts)
-    }.getOrNull()
-
     fun release() {
-        cachedBgLand = null
-        cachedBgPort = null
+        background = null
         cachedWoodTile = null
         bakedBoard = null
         bakedBoardKey = ""
-        pieceCache.clear()
+        sprites.clear()
     }
 
     companion object {
