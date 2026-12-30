@@ -44,28 +44,13 @@ fun HahoKid(
 /** A ready display list and the part of it to show. Units: feet at y = 0, up is negative, x centred. */
 internal class KidScene(val ops: List<KidOp>, val box: Rect)
 
-/** One box size for every pose, so he never changes size. Tall enough for the sad pose's cloud. */
+/** Every pose stands on the same spot. Only the sad pose needs a taller box, for its cloud. */
 internal const val KID_FULL_WIDTH = 400f
-internal const val KID_FULL_HEIGHT = 540f
-
-/** Top and bottom of each pose with its signs: the full box is centred on this. */
-private fun poseSpan(pose: KidPose): Pair<Float, Float> = when (pose) {
-    KidPose.RAISE, KidPose.REST -> -368f to 0f
-    KidPose.PROUD -> -388f to 0f
-    KidPose.MARCH -> -370f to 0f
-    KidPose.HAPPY -> -412f to 1f
-    KidPose.WOW -> -434f to 0f
-    KidPose.THINK -> -423f to 0f
-    KidPose.SAD -> -528f to 2f
-    KidPose.ANGRY -> -355f to 0f
-}
+internal fun kidFullBox(pose: KidPose) =
+    Rect(-KID_FULL_WIDTH / 2, if (pose == KidPose.SAD) -536f else -442f, KID_FULL_WIDTH / 2, 12f)
 
 internal fun kidScene(look: HahoKidLook, crop: KidCrop): KidScene = when (crop) {
-    KidCrop.FULL -> {
-        val (top, bottom) = poseSpan(look.pose)
-        val y = (top + bottom - KID_FULL_HEIGHT) / 2
-        KidScene(kidFigure(look), Rect(-KID_FULL_WIDTH / 2, y, KID_FULL_WIDTH / 2, y + KID_FULL_HEIGHT))
-    }
+    KidCrop.FULL -> KidScene(kidFigure(look), kidFullBox(look.pose))
     // Close-ups stand still, so a tilted or covered head never spoils a picker tile.
     KidCrop.HEAD -> KidScene(kidFigure(look.copy(pose = KidPose.REST)), Rect(-124f, -382f, 124f, -144f))
     KidCrop.SCARF -> KidScene(kidFigure(look.copy(pose = KidPose.REST)), Rect(-100f, -252f, 100f, -72f))
@@ -91,7 +76,7 @@ internal fun DrawScope.drawKid(scene: KidScene) {
     }
 }
 
-private fun DrawScope.drawKidOps(ops: List<KidOp>) {
+internal fun DrawScope.drawKidOps(ops: List<KidOp>) {
     for (i in ops.indices) {
         when (val op = ops[i]) {
             is KidOp.Fill -> drawPath(op.path, op.color)

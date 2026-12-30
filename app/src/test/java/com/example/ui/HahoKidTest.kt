@@ -21,6 +21,9 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ActivityScenario
 import com.example.ui.components.HahoKid
+import com.example.ui.components.HahoKidShip
+import com.example.ui.components.kidFigure
+import com.example.ui.components.kidFullBox
 import com.example.ui.components.HahoKidLook
 import com.example.ui.components.KidCrop
 import com.example.ui.components.KidItem
@@ -160,6 +163,21 @@ class HahoKidTest {
     }
 
     @Test
+    fun fullCropCutsNothingOffInAnyPose() {
+        for (pose in KidPose.entries) for (item in KidItem.entries) {
+            val look = HahoKidLook(pose = pose, item = item)
+            val box = kidFullBox(pose)
+            val frame = Rect(-260f, -600f, 260f, 60f)
+            val bmp = render(KidScene(kidFigure(look), frame), look.stage, 520, 660)
+            val ground = bmp.getPixel(0, 0)
+            for (y in 0 until 660) for (x in 0 until 520) {
+                val inside = x + frame.left in box.left..box.right && y + frame.top in box.top..box.bottom
+                if (!inside) assertEquals("${pose.id} ${item.id} at $x,$y", ground, bmp.getPixel(x, y))
+            }
+        }
+    }
+
+    @Test
     fun composableDrawsEveryPoseAndCrop() {
         RuntimeEnvironment.setQualifiers("+w1024dp-h696dp-land-mdpi")
         val scenario = ActivityScenario.launch(ComponentActivity::class.java)
@@ -177,6 +195,11 @@ class HahoKidTest {
                                 HahoKid(HahoKidLook(outfit = KidOutfit.BATIK), Modifier.size(200.dp), crop = it)
                             }
                             HahoKid(HahoKidLook(), Modifier.size(0.dp))
+                        }
+                        Row {
+                            listOf(KidPose.RAISE, KidPose.MARCH, KidPose.HAPPY, KidPose.SAD).forEach {
+                                HahoKidShip(HahoKidLook(pose = it), "Kapal", Modifier.size(242.dp))
+                            }
                         }
                     }
                 }
