@@ -8,7 +8,7 @@ Last updated: 2026-12-30
    - Try it on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
    - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
    - Later: redo the remaining clay pictures in the new 3D style.
-1. *(Physical device)* Update to **`v1.35 (build 39)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
+1. *(Physical device)* Update to **`v1.36 (build 40)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
 
@@ -20,8 +20,9 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: Released **`v1.36 (build 40)`** to **`main` (stable)** with the owner's yes: the yellow logo inside the app, nothing else changed. Full suite on this version: 384 tests, 0 failures, 18 skipped (optional runs). Not tried on a real tablet.
 - 2026-12-30: The yellow logo and the low-window name went live on learn.hahostudio.id. The still pictures (first paint, and devices without 3D) had kept the old layout, so on a phone held sideways the name sat behind the buttons there. New `start-low` and `flat-low` pictures for windows up to 620 px high, made by `npm run posters`.
-- 2026-12-30: **The logo is yellow** (owner's choice), not released yet (app version unchanged):
+- 2026-12-30: **The logo is yellow** (owner's choice):
   - **App:** the left bar, login, grade picker and opening use the same satin glass letters in the yellow of the Hari Ini tab (`#FFD54F`, amber edge). Files `logo_haho_glass`, `logo_haho_name`, `logo_haho_boy`; made by `docs/hari-ini/pack.py`. App icon unchanged. Full suite: 384 tests, 0 failures, 18 skipped.
   - **Website:** the 3D letters are `#FFC928`; opening pictures, link preview and tablet picture made again. Plain yellow is 1.3:1 on the pale sky; the owner chose it knowing that.
 - 2026-12-30: **Website: the name stays clear of the top buttons in low windows** (`nameFit` in `website/src/play.js`): smaller below the buttons, or on their left on a phone held sideways, where the name used to be cut off. New test for five sizes.
