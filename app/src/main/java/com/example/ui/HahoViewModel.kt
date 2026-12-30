@@ -2536,6 +2536,11 @@ class HahoViewModel(
         }
     }
 
+    /** "Ulang Soal": missed questions first, then what is due again. */
+    fun startReview() {
+        if (_homeState.value.mistakeCount > 0) startMistakePocketReview() else startSpacedRepetitionReview()
+    }
+
     /**
      * Launches the gentle Mistake Pocket review ("Yuk Coba Lagi") for items the child previously missed.
      */
@@ -2548,7 +2553,11 @@ class HahoViewModel(
                     state.activeFase,
                     limit = DailyMissionEngine.TARGET_SESSION_SIZE
                 )
-                if (mistakes.isEmpty()) return@launch
+                if (mistakes.isEmpty()) {
+                    // Nothing to collect here: review what is due, so the button never leads nowhere.
+                    if (state.dueReviewSkills.isNotEmpty()) startSpacedRepetitionReview()
+                    return@launch
+                }
 
                 val allCurricula = repository.loadAllCurriculaForFase(
                     fase = state.activeFase,
@@ -2577,6 +2586,10 @@ class HahoViewModel(
                     }
                 }
                 if (collected.isEmpty()) {
+                    if (state.dueReviewSkills.isNotEmpty()) {
+                        startSpacedRepetitionReview()
+                        return@launch
+                    }
                     showHomeNotice("Semua catatan latihanmu sudah beres! Masyaallah!")
                     return@launch
                 }
@@ -3140,7 +3153,7 @@ class HahoViewModel(
                 val firstItem = reviewItems.first()
                 val syntheticTopic = CurriculumTopic(
                     id = "spaced-review-${state.activeFase}",
-                    title = "Ulang Pintar (${due.size} Materi)",
+                    title = "Ulang Soal (${due.size} Materi)",
                     kelas = state.selectedKelas.coerceIn(1, 6),
                     order = 0,
                     skills = listOf(
@@ -3156,7 +3169,7 @@ class HahoViewModel(
                     subject = primarySubject,
                     topic = syntheticTopic,
                     elementId = "spaced_review",
-                    elementName = "Ulang Pintar",
+                    elementName = "Ulang Soal",
                     fase = state.activeFase,
                     isSpacedReview = true,
                     itemSubjects = itemSubjects,

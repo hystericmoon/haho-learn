@@ -592,14 +592,14 @@ internal fun UlangPintarBanner(
             ) {
                 Icon(
                     imageVector = Icons.Rounded.HistoryEdu,
-                    contentDescription = "Ulang Pintar",
+                    contentDescription = "Ulang Soal",
                     tint = ClayCocoa,
                     modifier = Modifier.size(20.dp)
                 )
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "Ulang Pintar • $dueCount Materi Siap Diulang",
+                    text = "Ulang Soal • $dueCount Materi Siap Diulang",
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,
                     maxLines = 1,

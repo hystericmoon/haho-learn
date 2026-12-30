@@ -564,7 +564,9 @@ private fun StudioTile(
             HahoKid(
                 look = option.look,
                 crop = option.crop,
-                modifier = Modifier.fillMaxSize().padding(if (option.picked) 0.dp else 5.dp)
+                // The scarf close-up runs to the edge of the tile, everything else stands free.
+                modifier = Modifier.fillMaxSize().padding(if (option.picked || option.crop == KidCrop.SCARF) 0.dp else 5.dp),
+                inTurn = true
             )
             if (option.picked) {
                 Box(

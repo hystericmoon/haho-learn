@@ -100,8 +100,9 @@ class HomeUpdateBannerTest(private val device: String, private val qualifiers: S
             savePng("$name-misi")
             check("$name misi", "Misi Selesai!", problems)
             val cta = composeRule.onNodeWithTag("daily_mission_cta").fetchSemanticsNode().boundsInRoot
-            val sub = textBounds("Hebat! Misi hari ini tuntas.")
-            if (sub.bottom > cta.top) problems += "$name: subtitle runs into the main button"
+            val above = if (greetingShown()) textBounds("Hebat! Misi hari ini tuntas.")
+            else composeRule.onNodeWithTag("home_update_banner").fetchSemanticsNode().boundsInRoot
+            if (above.bottom > cta.top) problems += "$name: text runs into the main button"
         }
         assertTrue("$device:\n" + problems.joinToString("\n"), problems.isEmpty())
     }
@@ -109,10 +110,15 @@ class HomeUpdateBannerTest(private val device: String, private val qualifiers: S
     private fun check(step: String, headline: String, problems: MutableList<String>) {
         val banner = composeRule.onNodeWithTag("home_update_banner").fetchSemanticsNode().boundsInRoot
         val button = composeRule.onNodeWithTag("home_update_button").fetchSemanticsNode().boundsInRoot
-        val title = textBounds(headline)
-        if (banner.bottom > title.top) problems += "$step: banner covers headline by ${(banner.bottom - title.top) / density}dp"
+        // The smallest phone gives the greeting's room to Haho while an update waits.
+        if (greetingShown()) {
+            val title = textBounds(headline)
+            if (banner.bottom > title.top) problems += "$step: banner covers headline by ${(banner.bottom - title.top) / density}dp"
+        }
         if (button.height / density < 47.9f) problems += "$step: button is ${button.height / density}dp tall"
     }
+
+    private fun greetingShown() = device != "phone-small"
 
     private fun textBounds(text: String): Rect =
         composeRule.onNodeWithText(text).fetchSemanticsNode().boundsInRoot

@@ -12,7 +12,7 @@ def img(p,data=True):
     i=bpy.data.images.load(p,check_existing=True)
     if data:i.colorspace_settings.name='Non-Color'
     return i
-def fab(name,col,h=None,tile=(1,1),hs=.5,hd=.02,weave=0,ws=3.,wb=.5,mask=None,col2=None,pic=None,rough=.8,sheen=.35,sss=0,clay=0,spec=.3,ao=.35,glow=0):
+def fab(name,col,h=None,tile=(1,1),hs=.5,hd=.02,weave=0,ws=3.,wb=.5,mask=None,col2=None,pic=None,rough=.8,sheen=.35,sss=0,clay=0,spec=.3,ao=.35,glow=0,attr=None):
     """cloth or clay: colour, optional tiling height map, optional woven linen on top, soft dents"""
     m=bpy.data.materials.new(name);m.use_nodes=True;N,L=m.node_tree.nodes,m.node_tree.links;b=N['Principled BSDF'];b.inputs['Roughness'].default_value=rough;b.inputs['Specular IOR Level'].default_value=spec
     if sheen:b.inputs['Sheen Weight'].default_value=sheen;b.inputs['Sheen Roughness'].default_value=.45;b.inputs['Sheen Tint'].default_value=(*[min(1,c*.6+.4) for c in lin(col)],1)
@@ -30,6 +30,8 @@ def fab(name,col,h=None,tile=(1,1),hs=.5,hd=.02,weave=0,ws=3.,wb=.5,mask=None,co
         c=N.new('ShaderNodeRGB');c.outputs[0].default_value=(*lin(col),1);colr=c.outputs[0]
     if mask:
         mx=N.new('ShaderNodeMix');mx.data_type='RGBA';L.new(tex(mask,tile),mx.inputs[0]);L.new(colr,mx.inputs[6]);mx.inputs[7].default_value=(*lin(col2),1);colr=mx.outputs[2]
+    if attr: # second colour where the mesh says so: attribute 'm' = 1 + signed distance to the edge
+        at=N.new('ShaderNodeAttribute');at.attribute_name='m';rg=N.new('ShaderNodeMapRange');rg.name='MASK';rg.inputs[1].default_value=1-.006;rg.inputs[2].default_value=1+.006;L.new(at.outputs['Fac'],rg.inputs[0]);mx=N.new('ShaderNodeMix');mx.data_type='RGBA';L.new(rg.outputs[0],mx.inputs[0]);L.new(colr,mx.inputs[6]);mx.inputs[7].default_value=(*lin(attr),1);colr=mx.outputs[2]
     tc=N.new('ShaderNodeTexCoord');nz=N.new('ShaderNodeTexNoise');nz.inputs['Scale'].default_value=2.2;nz.inputs['Detail'].default_value=3;L.new(tc.outputs['Object'],nz.inputs[0]);bp=N.new('ShaderNodeBump');bp.inputs['Strength'].default_value=.35;bp.inputs['Distance'].default_value=.10 if clay else .13;L.new(nz.outputs[0],bp.inputs['Height']);nrm=bp.outputs[0]
     if clay:
         for sc,ds in((9,.018*clay),(55,.004*clay)):
@@ -43,8 +45,9 @@ def fab(name,col,h=None,tile=(1,1),hs=.5,hd=.02,weave=0,ws=3.,wb=.5,mask=None,co
 def link(o):bpy.context.scene.collection.objects.link(o);return o
 def empty(name,parent,loc=(0,0,0),rot=(0,0,0)):
     o=link(bpy.data.objects.new(name,None));o.parent=parent;o.location=loc;o.rotation_euler=rot;return o
-def grid(name,P,UV,m,parent,solid=0,bevel=0,off=-1,sub=0):
+def grid(name,P,UV,m,parent,solid=0,bevel=0,off=-1,sub=0,attr=None):
     n,k=P.shape[:2];I=np.arange(n*k).reshape(n,k);f=np.stack([I[:-1,:-1],I[:-1,1:],I[1:,1:],I[1:,:-1]],-1).reshape(-1,4);me=bpy.data.meshes.new(name);me.from_pydata(P.reshape(-1,3).tolist(),[],f.tolist());u=me.uv_layers.new(name='UVMap');li=np.zeros(len(me.loops),int);me.loops.foreach_get('vertex_index',li);u.data.foreach_set('uv',np.asarray(UV).reshape(-1,2)[li].astype(np.float32).ravel());me.polygons.foreach_set('use_smooth',[True]*len(me.polygons));o=link(bpy.data.objects.new(name,me));o.parent=parent;me.materials.append(m)
+    if attr is not None:me.attributes.new('m','FLOAT','POINT').data.foreach_set('value',(1+np.asarray(attr,np.float32)).ravel())
     w=o.modifiers.new('w','WELD');w.merge_threshold=1e-5
     if solid:s=o.modifiers.new('s','SOLIDIFY');s.thickness=solid;s.offset=off;s.use_even_offset=False
     if bevel:b=o.modifiers.new('b','BEVEL');b.width=bevel;b.segments=3;b.limit_method='ANGLE';b.angle_limit=.9
@@ -92,7 +95,7 @@ POSES={
  'marah':dict(L=(-1.24,1.30,-.86,.92,-.1,-.42),R=(1.24,1.30,.86,.92,-.1,-.42),drop=5,nod=5,peciY=8),
  'kaget':dict(L=(-.84,1.22,-1.06,1.40,-.2,-.35),R=(.84,1.22,1.06,1.40,-.2,-.35),drop=-4,peciY=-34,peciT=8,nod=-3),
  'pikir':dict(R=(1.22,1.00,.62,1.62,-.95,-1.16),tilt=-6,peciT=5)}
-def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',pose='angkat',yaw=0,parts=None):
+def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',pose='angkat',yaw=0,parts=None,signs=None):
     """returns the root empty, feet at the origin"""
     c=dict(zip(KEYS,CL[outfit].split()));q=POSES[pose]
     if scarfc!='cocok':c['scarf'],c['scarf2']=SC[scarfc].split()
@@ -104,7 +107,12 @@ def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',po
     trim=fab('trim',c['trim'],weave=.18,ws=2.5,wb=.4);plk=fab('placket',c['placket'],**W);btn=fab('button',c['button'],rough=.28,sheen=0,spec=.5);tro=fab('trousers',c['trousers'],weave=.32,ws=1.9,wb=.6);strp=fab('strap',c['strap'],weave=.35,ws=3,wb=.8,rough=.7);bag=fab('bag',c['bag'],weave=.35,ws=2.2,wb=.8,rough=.7);shoe=fab('shoe',c['shoe'],clay=1,rough=.5,sheen=.1,spec=.45);sole=fab('sole','F0AE4A',clay=.8,rough=.6,sheen=0)
     skin=fab('skin','F2B88A',clay=1,rough=.52,sheen=.12,sss=.22,spec=.35);hair=fab('hair','2B2433',clay=1.6,rough=.5,sheen=.2,spec=.4)
     KN=dict(h=KT+'knit_h.png',hs=.7,hd=.014,ao=.26,rough=.92,sheen=.55)
-    scf=fab('scarf',c['scarf'],tile=(4.6,4.6),**KN);scf2=fab('scarf2',c['scarf2'],tile=(4.6,4.6),**KN)
+    if pattern=='rajut':KN.update(hs=1,hd=.05,ao=.5)
+    two=pattern in('datar','wajik','zigzag');TL=(1.5,1.9) if pattern=='rajut' else(4.6,4.6)
+    scf=fab('scarf',c['scarf'],tile=TL,attr=c['scarf2'] if two else None,**KN)
+    def wajik(u,s,su,sv):
+        # staggered diamonds; u runs around, s runs across
+        row=np.round(s/sv);du=np.abs((u/su+.5*(row%2)+.5)%1-.5)*su;dv=np.abs(s-row*sv);return .055-(du*.055/.066+dv*.055/.074)
     # legs
     def foot(par):
         loft('shoe',.05+np.array([0,.06,.12,.17,.215,.245,.262,.268]),np.array([.285,.29,.285,.268,.235,.18,.10,.01]),np.array([.40,.405,.395,.36,.31,.235,.13,.01]),shoe,par,2.5,cy=np.array([-.09,-.09,-.085,-.06,-.02,.02,.05,.06]));pill('sole',0,.105,.312,.43,sole,par,r=.04,n=2.6,cy=-.09)
@@ -173,10 +181,15 @@ def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',po
     def roll(nm,z0,a,b,r,rz,tilt,nr,ph0):
         t=np.linspace(-np.pi,np.pi,721);k=np.linspace(0,2*np.pi,61);n=2.5;cx,cy=(a-r)*sp(np.sin(t),2/n),-(b-r)*sp(np.cos(t),2/n)
         al=np.concatenate([[0],np.cumsum(np.hypot(np.diff(cx),np.diff(cy)))]);rib=np.abs(np.cos(al/al[-1]*np.pi*nr+ph0))**.55 if pattern=='tegak' else np.ones_like(t);g=1+.26*(rib-1);lump=1+.03*np.sin(3*t+ph0)+.02*np.sin(7*t)
-        dn=np.stack([np.sin(t),-np.cos(t)],-1);P=np.zeros((721,61,3));R=r*g*lump;sag=.03*np.cos(t);ck,sk=sp(np.cos(k),.85),sp(np.sin(k),.85);P[...,0]=cx[:,None]+dn[:,0:1]*R[:,None]*ck[None];P[...,1]=cy[:,None]+dn[:,1:2]*R[:,None]*ck[None];P[...,2]=z0+lf+tilt*np.sin(t)[:,None]+rz*(g*lump)[:,None]*sk[None]-sag[:,None];per=np.concatenate([[0],np.cumsum(np.hypot(np.diff(cx),np.diff(cy)))]);return grid(nm,P,np.stack(np.broadcast_arrays(per[:,None]*1.15,k[None]*(r+rz)/2),-1),scf,hd)
+        dn=np.stack([np.sin(t),-np.cos(t)],-1);P=np.zeros((721,61,3));R=r*g*lump;sag=.03*np.cos(t);ck,sk=sp(np.cos(k),.85),sp(np.sin(k),.85);P[...,0]=cx[:,None]+dn[:,0:1]*R[:,None]*ck[None];P[...,1]=cy[:,None]+dn[:,1:2]*R[:,None]*ck[None];P[...,2]=z0+lf+tilt*np.sin(t)[:,None]+rz*(g*lump)[:,None]*sk[None]-sag[:,None];per=np.concatenate([[0],np.cumsum(np.hypot(np.diff(cx),np.diff(cy)))]);
+        sv=((k+np.pi)%(2*np.pi)-np.pi)[None]*(r+rz)/2;u=per[:,None]-per[360];tot=per[-1];at=None
+        if pattern=='datar':at=np.broadcast_to(.036-np.abs(np.abs(sv+.02)-.125),(721,61))
+        if pattern=='wajik':at=wajik(u,sv,tot/round(tot/.27),.185)
+        if pattern=='zigzag':st=tot/round(tot/.56);lean=1 if nm=='lower' else -1;at=.075-np.abs(((u+lean*.62*sv)/st+.5)%1-.5)*st*.85
+        return grid(nm,P,np.stack(np.broadcast_arrays(per[:,None]*1.15,k[None]*(r+rz)/2),-1),scf,hd,attr=at)
     roll('lower',1.86,.97,.93,.27,.235,-.025,34,.3);roll('upper',2.195,1.0,.985,.285,.235,.03,36,1.1)
     # hanging end
-    x0,x1=.20,.66;N1,N2=60,81;zz=np.linspace(1.70,.98,N1);xx=np.linspace(x0,x1,N2);yf=np.array([min(-.60-(max(a-1.35,0)/.35)**1.5*.09,float(bsurf(phx(np.array([.43]),min(a,1.7)),np.array([min(a,1.7)]),.10)[0][1])) for a in zz]);u=(xx-x0)/(x1-x0);rb=(np.abs(np.sin(u*np.pi*5))**.55 if pattern=='tegak' else np.full(N2,.9));P=np.zeros((N1,N2,3));P[...,0]=xx[None]+.03*(1.8-zz[:,None])*(u[None]-.5);P[...,1]=yf[:,None]+.09*(np.abs(u-.5)*2)[None]**3-.12*rb[None]+.012*np.sin(zz*9)[:,None];P[...,2]=zz[:,None]+lf*.5;grid('tail',P,np.stack(np.broadcast_arrays(xx[None],zz[:,None]),-1),scf,hd,solid=.05,bevel=.015,off=-1)
+    x0,x1=.20,.66;N1,N2=60,81;zz=np.linspace(1.70,.98,N1);xx=np.linspace(x0,x1,N2);yf=np.array([min(-.60-(max(a-1.35,0)/.35)**1.5*.09,float(bsurf(phx(np.array([.43]),min(a,1.7)),np.array([min(a,1.7)]),.10)[0][1])) for a in zz]);u=(xx-x0)/(x1-x0);rb=(np.abs(np.sin(u*np.pi*5))**.55 if pattern=='tegak' else np.full(N2,.9));P=np.zeros((N1,N2,3));P[...,0]=xx[None]+.03*(1.8-zz[:,None])*(u[None]-.5);P[...,1]=yf[:,None]+.09*(np.abs(u-.5)*2)[None]**3-.12*rb[None]+.012*np.sin(zz*9)[:,None];P[...,2]=zz[:,None]+lf*.5;U_,Z_=np.meshgrid(xx-.43,zz);at={'datar':.036-np.abs(np.abs(Z_-1.15)-.075),'zigzag':.06-np.abs(Z_-1.15),'wajik':wajik(U_,Z_-1.34,.23,.185)}.get(pattern);grid('tail',P,np.stack(np.broadcast_arrays(xx[None],zz[:,None]),-1),scf,hd,solid=.05,bevel=.015,off=-1,attr=at)
     for i in range(9):
         fx=x0+(i+.5)*(x1-x0)/9;g=np.linspace(0,1,14);yy=yf[-1]+.09*(abs((i+.5)/9-.5)*2)**3-.05;p=np.stack([fx+.012*np.sin(i*2.1)*g,yy+.02*np.sin(g*3+i),.99+lf*.5-.17*g*(1+.08*math.sin(i*3.3))],-1);tube('fringe',p,np.interp(g,[0,.08,.16,.24,1],[.024,.03,.019,.022,.026]),scf,hd,seg=16,cap=True)
     # peci
@@ -186,4 +199,33 @@ def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',po
     t=np.linspace(-np.pi,np.pi,241);B=[]
     for zz,o in((-.045,-.02),(-.055,.02),(-.035,.045),(.05,.05),(.10,.045),(.118,.02),(.115,-.02)):B.append(np.stack([(1.045+o)*sp(np.sin(t),2/2.6),-(1.045*.965+o)*sp(np.cos(t),2/2.6),np.full(241,zz)],-1))
     grid('band',np.array(B),np.stack([np.stack([t*1.05,np.full(241,v)],-1) for v in(-.07,-.05,-.03,.05,.1,.12,.14)]),pb,pg,sub=1)
+    if signs:sign(pose,root,fab('sign',signs,clay=1,rough=.5,sheen=.1,spec=.45))
     return root
+
+def plate(outline,x,z,m,parent,t=.05,bv=.03):
+    """flat shape with soft edges, facing the viewer"""
+    cu=bpy.data.curves.new('sign','CURVE');cu.dimensions='2D';cu.fill_mode='BOTH';cu.extrude=t;cu.bevel_depth=bv;cu.bevel_resolution=4;sp_=cu.splines.new('POLY');sp_.points.add(len(outline)-1);sp_.points.foreach_set('co',np.concatenate([np.asarray(outline,np.float32),np.zeros((len(outline),1)),np.ones((len(outline),1))],1).astype(np.float32).ravel());sp_.use_cyclic_u=True
+    o=link(bpy.data.objects.new('sign',cu));o.parent=parent;o.location=(x,-.2,z);o.rotation_euler=(math.pi/2,0,0);cu.materials.append(m);dg=bpy.context.evaluated_depsgraph_get();me=bpy.data.meshes.new_from_object(o.evaluated_get(dg));mw=o.location.copy(),o.rotation_euler.copy();bpy.data.objects.remove(o);o=link(bpy.data.objects.new('sign',me));o.parent=parent;o.location,o.rotation_euler=mw;return o
+def star(x,z,r,m,parent):
+    P=[];i=.2*r;q=[(0,r),(r,0),(0,-r),(-r,0)];c=[(i,i),(i,-i),(-i,-i),(-i,i)]
+    for k in range(4):
+        a,b,d=np.array(q[k],float),np.array(c[k],float),np.array(q[(k+1)%4],float)
+        for t in np.linspace(0,1,24)[:-1]:P.append(a*(1-t)**2+2*b*t*(1-t)+d*t*t)
+    plate(P,x,z,m,parent)
+def sign(pose,g,m):
+    """little clay signs that say how he feels, same places as the flat drawing"""
+    S=lambda *p:tube('sign',[(x/100,-.2,-y/100) for x,y in p],.065,m,g,cap=True,seg=28)
+    if pose=='syukur':star(1.46,3.30,.26,m,g);star(1.34,3.78,.16,m,g)
+    if pose=='senang':star(-1.66,3.36,.22,m,g);star(1.66,3.46,.28,m,g)
+    if pose=='sedih':
+        obs=[]
+        for x,z,r in((-.36,4.80,.20),(-.10,4.98,.27),(.24,4.90,.23),(.42,4.76,.17),(.03,4.76,.20),(-.18,4.74,.18)):bpy.ops.mesh.primitive_uv_sphere_add(radius=r,segments=40,ring_count=24,location=(x,-.2,z));obs.append(bpy.context.object)
+        bpy.ops.object.select_all(action='DESELECT');[o.select_set(True) for o in obs];bpy.context.view_layer.objects.active=obs[0];bpy.ops.object.join();o=bpy.context.object;o.name='sign';o.parent=g;r=o.modifiers.new('r','REMESH');r.mode='VOXEL';r.voxel_size=.02;r.use_smooth_shade=True;q=o.modifiers.new('q','SMOOTH');q.factor=.8;q.iterations=8;o.data.materials.append(m)
+        for x in(-.30,.02,.32):tube('sign',[(x,-.2,4.48),(x-.05,-.2,4.33)],.05,m,g,cap=True,seg=24)
+    if pose=='marah':
+        for s in(-1,1):
+            for x,z,r in((1.40,2.92,.15),(1.63,3.05,.21),(1.88,2.99,.13)):ball('sign',(s*x,-.1,z),r,m,g)
+    if pose=='kaget':
+        for s in(-1,1):S((s*134,-392),(s*156,-412));S((s*144,-360),(s*170,-366))
+    if pose=='pikir':
+        an=np.linspace(math.pi,-.9,26);p=[(136+26*math.cos(a),-396-26*math.sin(a)) for a in an]+[(141,-366),(136,-356),(136,-344)];S(*p);ball('sign',(1.36,-.2,3.16),.085,m,g)

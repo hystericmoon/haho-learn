@@ -11,18 +11,14 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.size
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.ImageBitmap
-import androidx.compose.ui.graphics.asAndroidBitmap
-import androidx.compose.ui.graphics.drawscope.CanvasDrawScope
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
-import androidx.compose.ui.unit.Density
-import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ActivityScenario
 import com.example.ui.components.HahoKid
 import com.example.ui.components.HahoKidShip
-import com.example.ui.components.kidFigure
+import com.example.ui.components.KidPieces
+import com.example.ui.components.kidParts
 import com.example.ui.components.kidFullBox
 import com.example.ui.components.HahoKidLook
 import com.example.ui.components.KidCrop
@@ -33,7 +29,6 @@ import com.example.ui.components.KidScarfColor
 import com.example.ui.components.KidScarfPattern
 import com.example.ui.components.KidScene
 import com.example.ui.components.KidStage
-import com.example.ui.components.drawKid
 import com.example.ui.components.kidScene
 import com.example.ui.components.kidStageColor
 import org.junit.Assert.assertEquals
@@ -124,14 +119,16 @@ class HahoKidTest {
             }
     }
 
+    private val context get() = RuntimeEnvironment.getApplication()
+
+    /** The scene in the middle of a [width] by [height] picture on its stage colour. */
     private fun render(scene: KidScene, stage: KidStage, width: Int, height: Int): Bitmap {
-        val image = ImageBitmap(width, height)
-        val canvas = androidx.compose.ui.graphics.Canvas(image)
-        CanvasDrawScope().draw(Density(1f), LayoutDirection.Ltr, canvas, Size(width.toFloat(), height.toFloat())) {
-            drawRect(kidStageColor(stage))
-            drawKid(scene)
-        }
-        return image.asAndroidBitmap()
+        val fit = minOf(width / scene.box.width, height / scene.box.height)
+        val kid = KidPieces.paint(context, scene.parts, scene.box, fit)
+        val out = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+        out.eraseColor(kidStageColor(stage).toArgb())
+        Canvas(out).drawBitmap(kid, (width - kid.width) / 2f, (height - kid.height) / 2f, null)
+        return out
     }
 
     @Test
@@ -141,10 +138,10 @@ class HahoKidTest {
                 render(kidScene(look, crop), look.stage, 40, 60)
                 render(kidScene(look, crop), look.stage, 1, 1)
             }
-            // A fixed frame, the same one the source drawing is compared in.
-            val frame = KidScene(kidScene(look, KidCrop.FULL).ops, Rect(-210f, -545f, 210f, 25f))
+            // A fixed frame, so the pictures can be compared.
+            val frame = KidScene(kidScene(look, KidCrop.FULL).parts, Rect(-210f, -545f, 210f, 25f))
             val bmp = render(frame, look.stage, 630, 855)
-            assertNotEquals(kidStageColor(look.stage).hashCode(), bmp.getPixel(315, 640))
+            assertNotEquals(kidStageColor(look.stage).toArgb(), bmp.getPixel(315, 640))
             save(bmp, name)
         }
         val crops = listOf(
@@ -168,13 +165,28 @@ class HahoKidTest {
             val look = HahoKidLook(pose = pose, item = item)
             val box = kidFullBox(pose)
             val frame = Rect(-260f, -600f, 260f, 60f)
-            val bmp = render(KidScene(kidFigure(look), frame), look.stage, 520, 660)
-            val ground = bmp.getPixel(0, 0)
+            val bmp = KidPieces.paint(context, kidParts(look), frame, 1f)
+            val pixels = IntArray(520 * 660)
+            bmp.getPixels(pixels, 0, 520, 0, 0, 520, 660)
             for (y in 0 until 660) for (x in 0 until 520) {
                 val inside = x + frame.left in box.left..box.right && y + frame.top in box.top..box.bottom
-                if (!inside) assertEquals("${pose.id} ${item.id} at $x,$y", ground, bmp.getPixel(x, y))
+                // Half a pixel of soft edge is fine.
+                if (!inside) assertTrue("${pose.id} ${item.id} at $x,$y", pixels[y * 520 + x] ushr 24 < 40)
             }
         }
+    }
+
+    @Test
+    fun everyPieceAndColourIsInTheApp() {
+        // Every combination a child can choose, so no choice can ever crash the home screen.
+        val looks = KidOutfit.entries.flatMap { outfit ->
+            KidPose.entries.flatMap { pose ->
+                KidScarfPattern.entries.map { HahoKidLook(outfit = outfit, pose = pose, scarfPattern = it) }
+            }
+        } + KidScarfColor.entries.map { HahoKidLook(scarfColor = it, scarfPattern = KidScarfPattern.ZIGZAG) } +
+            KidItem.entries.map { HahoKidLook(item = it) } +
+            KidStage.entries.map { HahoKidLook(stage = it, pose = KidPose.WOW) }
+        for (look in looks) KidPieces.paint(context, kidParts(look), kidFullBox(look.pose), 0.1f)
     }
 
     @Test

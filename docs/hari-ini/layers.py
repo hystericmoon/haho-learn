@@ -1,7 +1,7 @@
 import bpy,math,sys,os,numpy as np,random
 from mathutils import Vector,Matrix
 from bpy_extras.object_utils import world_to_camera_view as w2c
-H=os.path.dirname(os.path.abspath(__file__))+'/';T=H+'tex/'
+H='/tmp/claude-0/s/348607242127/scratchpad/k3/';T=H+'tex/'
 A=dict(a.split('=') for a in sys.argv[sys.argv.index('--')+1:]) if '--' in sys.argv else {}
 SHAPE=A.get('shape','tablet');SPP=int(A.get('spp',24));K=float(A.get('k',1));OUT=A.get('out',H+'out.png')
 bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;S.render.engine='CYCLES';C=S.cycles;C.samples=SPP;C.use_denoising=True;C.denoiser='OPENIMAGEDENOISE';C.max_bounces=6;C.caustics_reflective=C.caustics_refractive=False;C.sample_clamp_indirect=4
@@ -192,4 +192,20 @@ fw=Vector((0,math.cos(EL),-math.sin(EL)));up=Vector((0,math.sin(EL),math.cos(EL)
 
 sys.path.insert(0,H);import kid
 g=kid.build(*[A.get(k,d) for k,d in(('outfit','sekolah'),('scarf','cocok'),('pattern','tegak'),('item','pensil_merah'),('pose','angkat'))],yaw=float(A.get('ang',0)));g.scale=(1.28,)*3;g.location=tgt+Vector((0,0,float(A.get('lift',0))))
-S.render.filepath=OUT;bpy.ops.render.render(write_still=True)
+if 'kid' not in A.get('what','').split(','): g.scale[1]*=.4;g.location.y-=.35 # only his shadow is seen: thin, so the rope and the sail do not run through him
+
+def under(o,r):
+    while o:
+        if o==r:return True
+        o=o.parent
+    return False
+M_=[o for o in S.objects if o.type=='MESH'];KID=[o for o in M_ if under(o,g)];SHP=[o for o in M_ if under(o,SHIP)];CLD=[o for o in M_ if o.data.materials and o.data.materials[0] and o.data.materials[0].name.startswith('cloud')];REST=[o for o in M_ if o not in KID and o not in SHP and o not in CLD]
+def go(name,show,hold=(),trans=True,spp=None):
+    for o in M_:
+        o.visible_camera=o in show or o in hold;o.is_holdout=o in hold
+    S.render.film_transparent=trans;S.cycles.samples=spp or SPP;S.render.image_settings.color_mode='RGBA' if trans else 'RGB';S.render.filepath=OUT+name+'.png';bpy.ops.render.render(write_still=True)
+# a board where he stands: what of it the ship hides is the front rim, wide enough for every pose
+bpy.ops.mesh.primitive_plane_add(size=1,location=tgt+Vector((0,-.1,1.0)),rotation=(math.pi/2,0,0));SL=bpy.context.object;SL.scale=(3.3,2,1);SL.visible_camera=False;SL.visible_shadow=False;SL.visible_diffuse=SL.visible_glossy=SL.visible_transmission=False;M_.append(SL)
+W_=A.get('what','bg,cloud,ship,shiph,slab,slabh').split(',')
+P_={'slab':lambda:go('slab',[SL],spp=4),'slabh':lambda:go('slabh',[SL],SHP,spp=4),'bg':lambda:go('bg',REST,trans=False),'cloud':lambda:go('cloud',CLD,REST),'ship':lambda:go('ship',SHP),'shiph':lambda:go('shiph',SHP,REST,spp=4),'kid':lambda:go('kid',KID),'kidh':lambda:go('kidh',KID,SHP,spp=4)}
+for w in W_:P_[w]()

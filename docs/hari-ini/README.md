@@ -1,30 +1,37 @@
-# Hari Ini: ship, sea and glass logo
+# Hari Ini: Haho, ship, sea and glass logo in 3D
 
-How the pictures behind Haho on "Hari Ini" and the glass logo in the left bar were made. The app only ships the finished WebP files; nothing here runs in the app.
+How the 3D pictures were made. The app only ships the finished WebP files; nothing here runs in the app.
 
 | File | What it does |
 |---|---|
-| `ship.py` | Blender 4.5 (Cycles) scene: ship, sea, islands, clouds. Writes the picture and a `_mask.png` that says which part of the hull is in front of Haho |
+| `kid.py`, `kidtex.py` | Haho himself: every outfit, scarf pattern, pose, thing to hold and little sign; knit, peci and batik textures |
+| `pieces.py` | Renders Haho in loose pieces (legs, body, arms, head, scarf, peci, item, sign), all from one camera |
+| `pack_haho.py` | Crops them into `assets/haho/*.webp` and writes `index.txt`: where each piece goes and how the grey scarf and signs turn into each colour |
+| `layers.py` | Blender 4.5 (Cycles) scene: ship, sea, islands, clouds, in loose layers |
+| `cutlayers.py` | Turns those into `sea_wide_*.webp` and `sea_tall_*.webp`, and prints where each layer goes |
+| `studio.py` | One picture of the whole Haho, to look at a change |
 | `art.py` | Draws the sails and the flag into `tex/` |
-| `glass2d.py`, `letters.json` | Satin glass letters from the locked logo outline |
-| `pack.py` | Turns the renders into `sea_ship_*.webp`, the front rims and `logo_haho_glass.webp` |
+| `glass2d.py`, `letters.json`, `pack.py` | Satin glass logo from the locked logo outline |
 
-Haho himself is **not** in the pictures: `HahoKidShip.kt` draws him in code, so he wears what the child picked. `tex/boy.png` is only there for his shadow on the sail. The camera numbers (feet, scale, rim box) in `ship.py`, `pack.py` and `HahoKidShip.kt` belong together: change one, change all.
+His face stays fully blank and his hands have no fingers.
 
-## Haho in 3D (proposal, not in the app yet)
-`kid.py` models him from the same numbers and colours as `HahoKidFigure.kt`, with every outfit, scarf colour and pose. Scarf patterns other than Garis Tegak and Polos are not modelled yet. `kidtex.py` makes the knit, peci and batik textures, `studio.py` renders him alone and `ship_with_haho.py` on the ship. His face stays fully blank and his hands have no fingers.
-
-```
-python3 studio.py -- outfit=langit pose=jalan out=haho.png
-```
+## How the app uses them
+- `HahoKidFigure.kt` lays the pieces on top of each other and colours the scarf. `kidParts` there holds the small head tilts and lifts of each pose; they come from the poses in `kid.py`. The names of the pieces are the ids in `HahoKidLook.kt`.
+- `HahoKidShip.kt` moves the sea layers. Its numbers (feet, scale, where each layer goes) come from `layers.py` and `cutlayers.py`: change one, change all.
+- A new outfit is 12 new pieces, about 60 KB. A new scarf colour costs nothing: add it to `kid.py`, render `jobs=tint` and pack again.
 
 ## Make them again
 Needs `pip install bpy==4.5.0 numpy pillow scipy` and these free (CC0) files from Poly Haven in `tex/`, 1k size, JPG `diff`, `disp`, `nor_gl`, `rough`: `blue_painted_planks`, `hessian_230`, `raw_plank_wall`, `rough_linen`, `white_planks_clean`; plus the sky `kloofendal_48d_partly_cloudy_puresky_1k.hdr`, saved as `tex/sky.hdr`.
 
 ```
 python3 art.py
-python3 ship.py -- shape=tablet spp=24 k=2 out=wide.png
-python3 ship.py -- shape=phone spp=24 k=2 out=tall.png
+python3 pieces.py -- jobs=n,d,m,k,item,sign,tint,sekolah,langit,taman,lebaran,batik,karang out=pcs/
+python3 pack_haho.py pcs ../../app/src/main/assets/haho
+python3 layers.py -- shape=tablet k=1.6 out=wide/
+python3 layers.py -- shape=phone k=2 out=tall/
+python3 cutlayers.py wide sea wide_ 1.6 574
+python3 cutlayers.py tall sea tall_ 2 668
 python3 glass2d.py k=6 w=900 win=.16 twin=.08 pool=.30 mid=.10 deep=.20 rim=.22 sh=.16 c0=#2070DC c1=#2070DC c2=#2070DC c3=#2070DC out=logo.png
-python3 pack.py wide.png tall.png logo.png ../../app/src/main/res/drawable-nodpi
+python3 pack.py logo.png ../../app/src/main/res/drawable-nodpi
 ```
+All of Haho takes about 45 minutes on four processor cores. `pieces.py` skips what is already there.

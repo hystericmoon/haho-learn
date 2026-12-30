@@ -5,11 +5,16 @@ import android.graphics.Canvas
 import android.os.Looper
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.ui.test.assertContentDescriptionEquals
+import androidx.compose.ui.test.assertHeightIsAtLeast
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertWidthIsAtLeast
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ActivityScenario
 import com.example.data.AdventureChapter
 import com.example.data.AdventureStop
@@ -30,7 +35,7 @@ import com.example.ui.screens.ScrapbookScreen
 import com.example.ui.screens.SpeakingPracticeScreen
 import com.example.ui.screens.TracingScreen
 import com.example.ui.theme.HahoLearnTheme
-import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -184,17 +189,29 @@ class SchoolbagHomeUiTest {
                 }
             }
             idle()
-            // Room 1: Hari Ini: Haho on his ship, one card, two buttons of the same size
+            // Room 1: Hari Ini: Haho on his ship, today's mission and the ways in around him
             composeRule.onNodeWithTag("room_today").assertIsDisplayed()
             composeRule.onNodeWithTag("daily_mission_cta").assertIsDisplayed()
             composeRule.onNodeWithTag("today_continue_btn").assertIsDisplayed()
             composeRule.onNodeWithTag("open_adventure_map_pill").assertIsDisplayed()
             composeRule.onNodeWithTag("open_stickers_pill").assertIsDisplayed()
             composeRule.onNodeWithTag("today_dress_pill").assertIsDisplayed()
-            assertEquals(
-                composeRule.onNodeWithTag("today_dress_pill").fetchSemanticsNode().size,
-                composeRule.onNodeWithTag("open_stickers_pill").fetchSemanticsNode().size
-            )
+            // The hanger is a round button of its own: big enough, named, and on top of nothing.
+            composeRule.onNodeWithTag("today_dress_pill")
+                .assertHeightIsAtLeast(64.dp)
+                .assertWidthIsAtLeast(64.dp)
+                .assertContentDescriptionEquals("Ganti Seragam")
+            val hanger = composeRule.onNodeWithTag("today_dress_pill").fetchSemanticsNode().boundsInRoot
+            listOf("open_stickers_pill", "open_adventure_map_pill", "daily_mission_cta", "today_continue_btn")
+                .forEach { tag ->
+                    val other = composeRule.onNodeWithTag(tag).fetchSemanticsNode().boundsInRoot
+                    assertFalse("hanger overlaps $tag", hanger.overlaps(other))
+                }
+            listOf("today_bubble", "today_sheet").forEach { tag ->
+                composeRule.onAllNodesWithTag(tag).fetchSemanticsNodes().forEach {
+                    assertFalse("hanger overlaps $tag", hanger.overlaps(it.boundsInRoot))
+                }
+            }
             dumpPngIfRequested(scenario, "${prefix}-1-today")
 
             // Room 2: Pelajaran

@@ -2290,7 +2290,7 @@ internal fun CloudSyncAccountCard(
                 )
             } else {
                 Text(
-                    text = "Catatan belajar, bintang, stiker, dan jadwal Ulang Pintar otomatis tersimpan di akun Google ini agar sama di ponsel maupun tablet.",
+                    text = "Catatan belajar, bintang, stiker, dan jadwal Ulang Soal otomatis tersimpan di akun Google ini agar sama di ponsel maupun tablet.",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkMuted
                 )

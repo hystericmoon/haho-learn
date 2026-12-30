@@ -6,7 +6,9 @@ Last updated: 2026-12-30
 0. **Haho, the only friend** (branch `claude/character-customizer`, draft PR 19, not merged, not released). Still to do there:
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
    - **On Beta since 2026-12-30: `v1.34-beta.37`** (branch `beta`; stable stays `v1.33 / build 36`). Owner tries it on a real tablet and phone (watch the sea's rocking on the oldest tablet), then says yes or no to merging. The version bump is only on `beta`, so merging PR 19 alone publishes nothing; the next stable needs build 38 or higher, or Beta testers will not get it.
-   - **Waiting for the owner's yes:** a new phone layout for Hari Ini with a fully 3D Haho and light motion. Shown as a preview only, not in the app. Plan: cut the 3D Haho into pieces (legs, body, arms, head, scarf, peci, item) and colour one grey scarf in code, instead of one picture per outfit and pose.
+   - **Built, waiting for the owner to try it:** the new Hari Ini with the fully 3D Haho and light motion (see History, 2026-12-30). Not on Beta: `v1.34-beta.37` still has the flat Haho. A new Beta needs build 38 and the owner's yes.
+   - To check on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
+   - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
    - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
 1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
@@ -20,6 +22,11 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: **Fully 3D Haho and a new Hari Ini** on `claude/character-customizer` (version unchanged, not merged, not on Beta):
+  - **Haho in 3D** (`HahoKidFigure.kt`): put together from 129 small pre-rendered pieces in `assets/haho/` (563 KB for every outfit, scarf, item and pose). Colours are tinted in code. Face fully blank, no fingers. "Ganti Seragam" tiles are painted one per frame, so old tablets stay quick.
+  - **Hari Ini** (`TodayRoom.kt`): speech bubble, a hanger button beside Haho (spoken as "Ganti Seragam"), Stiker and Peta tiles, then Mulai Misi, Lanjut Belajar and one **Ulang Soal** button instead of Ulang Salah and Ulang Pintar (mistakes first, then spaced review).
+  - **The sea moves** (`HahoKidShip.kt`): layers (clouds, ship, water, glints) on one clock. It rests after 30 seconds, wakes on touch and stays still with reduced motion. Tap Haho and he hops.
+  - How the art was made: `docs/hari-ini/`. New tests: `TodayRoomUiTest`, `ReviewStartViewModelTest`, `SeaMotionTest`.
 - 2026-12-30: **Softer button edges** on `claude/character-customizer` (version unchanged, not merged, not on Beta):
   - Edges are now 1dp in the button's own colour, a little darker (`TAP_EDGE_SOFT` 1.7:1 instead of 3:1; the label or icon names the button). `TAP_EDGE_STRONG` (3:1) stays for paint pots and text fields.
   - Area Orang Tua: section cards, tab bar, switch rows, switches that are off, "1 permainan" and "Hapus" now have an edge. The section header no longer paints over the card's round corners.
