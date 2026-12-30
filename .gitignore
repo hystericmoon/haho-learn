@@ -25,3 +25,4 @@ google-services.json
 # Claude Code agent worktrees
 .claude/worktrees/
 __pycache__/
+docs/hari-ini/ktex/

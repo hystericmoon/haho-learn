@@ -11,6 +11,13 @@ How the pictures behind Haho on "Hari Ini" and the glass logo in the left bar we
 
 Haho himself is **not** in the pictures: `HahoKidShip.kt` draws him in code, so he wears what the child picked. `tex/boy.png` is only there for his shadow on the sail. The camera numbers (feet, scale, rim box) in `ship.py`, `pack.py` and `HahoKidShip.kt` belong together: change one, change all.
 
+## Haho in 3D (proposal, not in the app yet)
+`kid.py` models him from the same numbers and colours as `HahoKidFigure.kt`, with every outfit, scarf colour and pose. Scarf patterns other than Garis Tegak and Polos are not modelled yet. `kidtex.py` makes the knit, peci and batik textures, `studio.py` renders him alone and `ship_with_haho.py` on the ship. His face stays fully blank and his hands have no fingers.
+
+```
+python3 studio.py -- outfit=langit pose=jalan out=haho.png
+```
+
 ## Make them again
 Needs `pip install bpy==4.5.0 numpy pillow scipy` and these free (CC0) files from Poly Haven in `tex/`, 1k size, JPG `diff`, `disp`, `nor_gl`, `rough`: `blue_painted_planks`, `hessian_230`, `raw_plank_wall`, `rough_linen`, `white_planks_clean`; plus the sky `kloofendal_48d_partly_cloudy_puresky_1k.hdr`, saved as `tex/sky.hdr`.
 
