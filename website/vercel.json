@@ -22,7 +22,7 @@
       ]
     },
     {
-      "source": "/(.*)-([A-Z0-9]{8}).(js|css|woff2)",
+      "source": "/(.*)-([A-Z0-9]{8}).(js|css|woff2|bin)",
       "headers": [
         {
           "key": "Cache-Control",

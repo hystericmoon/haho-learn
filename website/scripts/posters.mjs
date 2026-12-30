@@ -6,7 +6,7 @@ import {open} from './browser.mjs';
 const out = import.meta.dirname + '/../src/img/', bare = 'header{visibility:hidden!important}#act,#hot{display:none!important}*{transition:none!important}';
 const shot = async (name, width, height, born, scale = 1) => {
   const b = await open({width, height, deviceScaleFactor: scale}), png = out + name + '.png';
-  await b.page.addStyleTag({content: bare}); if (born) { await b.page.evaluate(() => __haho.birth()); await b.run(70); } else await b.run(2);
+  await b.page.addStyleTag({content: bare}); if (born) { await b.page.waitForFunction(() => __haho.haho); await b.page.evaluate(() => __haho.birth()); await b.run(70); } else await b.run(2);
   await b.snap({path: png}); await b.close();
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', png, ...(name === 'share' ? ['-q:v', '4', out + name + '.jpg'] : ['-quality', '80', out + name + '.webp'])]); await rm(png);
 };
