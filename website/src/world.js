@@ -1,6 +1,6 @@
 // The one clay world that the site and the video share.
 import * as T from 'three';
-import {COL, glass, mesh, bake, ball, box, rod, letter, logoLetters, glyphW, star, beachBall, pencil, extrude, lump, uvBox, play} from './kit.js';
+import {COL, bump, calm, glass, mesh, bake, ball, box, rod, letter, logoLetters, glyphW, star, beachBall, pencil, extrude, lump, uvBox, play} from './kit.js';
 
 export const toys = [];                       // anything a finger can press
 export function toy(g, tap, o = {}) { const t = {g, tap, s: 0, v: 0, hold: 0, base: g.scale.x, snd: 'squish', ...o}; g.userData.toy = t; toys.push(t); return t; }
@@ -86,14 +86,65 @@ export function makeBoat() {
   g.add(mesh(hull(1), 'coral', 0, 0, 0, 1), mesh(hull(.93), '#ffb199', 0, 0, 0, 1));
   const rim = []; for (let i = 0; i <= 24; i++) rim.push(new T.Vector3(X(i / 24), top(i / 24), W(i / 24))); for (let i = 23; i > 0; i--) rim.push(new T.Vector3(X(i / 24), top(i / 24), -W(i / 24)));
   g.add(mesh(uvBox(new T.TubeGeometry(new T.CatmullRomCurve3(rim, true), 64, .115, 8, true)), 'cream'));
-  g.add(rod(.1, 3.7, 'mint', 0, 2.6, 0));
+  const RIG = -.45; // mast and sails sit toward the stern, so Haho has room in front of them
+  g.add(rod(.1, 3.7, 'mint', RIG, 2.6, 0));
   const sail = (pts, col) => { const s = new T.Shape(); s.moveTo(...pts[0]); s.quadraticCurveTo(...pts[1], ...pts[2]); s.lineTo(...pts[3]); s.closePath(); return extrude(s, .06, .07, col, 14); };
-  g.add(sail([[-.2, 4.1], [-1.75, 2.5], [-1.95, 1.35], [-.2, 1.25]], 'cream'), sail([[.2, 3.8], [1.25, 2.6], [1.6, 1.5], [.2, 1.35]], 'sun'));
-  const fl = new T.Shape(); fl.moveTo(0, 0); fl.lineTo(-.95, .28); fl.lineTo(0, .6); fl.closePath(); const f = extrude(fl, .05, .06, 'coral'); f.position.y = 4.15; f.userData.live = 1; g.add(f); g.userData.flag = f;
-  const lamp = makeLantern(.32); lamp.g.position.set(1.75, 1.6, 0); lamp.set(1); lamp.step(9); lamp.g.userData.live = 1; g.add(lamp.g);
+  const main = sail([[-.2, 4.1], [-1.75, 2.5], [-1.95, 1.35], [-.2, 1.25]], 'cream'), jib = sail([[.2, 3.8], [1.25, 2.6], [1.6, 1.5], [.2, 1.35]], 'sun'); main.position.x = jib.position.x = RIG; g.add(main, jib);
+  const fl = new T.Shape(); fl.moveTo(0, 0); fl.lineTo(-.95, .28); fl.lineTo(0, .6); fl.closePath(); const f = extrude(fl, .05, .06, 'coral'); f.position.set(RIG, 4.15, 0); f.userData.live = 1; g.add(f); g.userData.flag = f;
+  const lamp = makeLantern(.32); lamp.g.position.set(2.1, 1.58, 0); lamp.set(1); lamp.step(9); lamp.g.userData.live = 1; g.add(lamp.g);
   // writes depth only: keeps the sea out of the hull
   const plug = new T.Mesh(new T.CircleGeometry(1, 24), new T.MeshBasicMaterial({colorWrite: false})); plug.rotation.x = -Math.PI / 2; plug.scale.set(1.8, .64, 1); plug.position.y = .8; plug.renderOrder = 1; plug.userData.live = 1; plug.raycast = () => {}; g.add(plug);
   return bake(g);
+}
+
+// ---------- Haho, the app's boy: the real model, made light by docs/hari-ini/web_haho.py. His face stays blank.
+// The crown of his peci is drawn here: two staggered rows of diamond holes, as on the app's one.
+function hahoMat(rough, side) {
+  const m = new T.MeshStandardMaterial({vertexColors: true, roughness: rough, envMapIntensity: .7, bumpMap: bump, bumpScale: .5, side}), hole = new T.Color('#d2c3a6');
+  m.onBeforeCompile = s => {
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec3 pk;varying vec3 vPk;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvPk=pk;');
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vPk;').replace('#include <color_fragment>', `#include <color_fragment>
+if(vPk.z>.5){vec2 q=fract(vPk.xy),a=min(q,1.-q),b=abs(q-.5),s=vec2(.29,.21);float d=min(a.x/s.x+a.y/s.y,b.x/s.x+b.y/s.y),e=fwidth(d)+.02;
+diffuseColor.rgb=mix(diffuseColor.rgb*(1.+.08*smoothstep(.3,0.,abs(d-1.22))),vec3(${hole.toArray().map(v => v.toFixed(3))}),(1.-smoothstep(1.-e,1.+e,d))*smoothstep(.0,.35,1.55-vPk.y*.38/.62));}`);
+  };
+  m.customProgramCacheKey = () => 'haho'; return m;
+}
+function hahoMesh(buf) {
+  const n = new DataView(buf).getUint32(0, true), h = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n)));
+  let at = 4 + n; const P = new Int16Array(buf, at, h.verts * 3); at += P.byteLength; const N = new Int8Array(buf, at, h.verts * 3); at += N.length + N.length % 2;
+  const I = new Uint16Array(buf, at, h.indices); at += I.byteLength; const K = new Int16Array(buf, at);
+  const g = new T.Group(), c = new T.Color(); let k = 0;
+  for (const cloth of [true, false]) { // two meshes: rough cloth and smooth clay
+    const pos = [], nor = [], col = [], pk = [], idx = [];
+    for (const p of h.parts) { if (p.cloth !== cloth) continue; const base = pos.length / 3; c.set(p.color).multiplyScalar(.9); // the sea light is bright
+      for (let i = p.v[0]; i < p.v[0] + p.v[1]; i++) { for (let j = 0; j < 3; j++) { pos.push(P[i * 3 + j] / h.scale); nor.push(N[i * 3 + j] / 127); } col.push(c.r, c.g, c.b); if (p.peci) { pk.push(K[k] / 512, K[k + 1] / 512, 1); k += 2; } else pk.push(0, 0, 0); }
+      for (let i = p.i[0]; i < p.i[0] + p.i[1]; i++) idx.push(I[i] + base); }
+    const e = new T.BufferGeometry(); e.setIndex(idx); for (const [name, a] of [['position', pos], ['normal', nor], ['color', col], ['pk', pk]]) e.setAttribute(name, new T.Float32BufferAttribute(a, 3));
+    const o = new T.Mesh(uvBox(e, .15), cloth ? hahoMat(.85, T.DoubleSide) : hahoMat(.6, T.FrontSide)); o.castShadow = o.receiveShadow = true; g.add(o);
+  }
+  g.userData.parts = h.parts.map(p => p.name); return g;
+}
+const SIZE = .75, FLOOR = .45; // peci top at a bit over half the mast, feet down inside the hull
+export async function addHaho(boat, url) {
+  const r = await fetch(url); if (!r.ok) throw new Error(`Haho did not load: ${r.status}`);
+  const body = hahoMesh(await r.arrayBuffer()), place = new T.Group(), lean = new T.Group(), turn = new T.Group();
+  place.userData.live = 1; body.scale.setScalar(SIZE); turn.add(body); lean.add(turn); place.add(lean); place.position.set(.75, FLOOR, .34); turn.rotation.y = .32; boat.add(place);
+  const up = new T.Vector3(), Y = new T.Vector3(0, 1, 0), eye = new T.Vector3(), q = new T.Quaternion(); let hop = 1, side = 1;
+  const wrap = a => Math.atan2(Math.sin(a), Math.cos(a)), clamp = (v, a) => Math.max(-a, Math.min(a, v));
+  return {g: place, turn, body,
+    hop() { if (!calm) hop = 0; },
+    // he stays on the camera's side of the sail and turns to it, three quarters towards the bow
+    step(dt, cam, snap) {
+      boat.updateWorldMatrix(true, false); boat.worldToLocal(eye.copy(cam.position));
+      const a = Math.atan2(eye.x - place.position.x, eye.z - place.position.z), k = snap ? 1 : 1 - Math.exp(-dt * 3);
+      if (Math.abs(Math.cos(a)) > .08) side = Math.sign(Math.cos(a));
+      place.position.x += (.75 + .35 * Math.max(0, Math.sin(a)) - place.position.x) * k; place.position.z += ((.34 + .22 * Math.max(0, -Math.sin(a))) * side - place.position.z) * k; // wider astern, to clear the sail seen edge-on
+      turn.rotation.y += wrap(a + clamp(wrap(Math.PI / 2 - a), .32) - turn.rotation.y) * k;
+      if (calm) return;
+      up.copy(Y).applyQuaternion(q.copy(boat.quaternion).invert()); lean.quaternion.setFromUnitVectors(Y, up.lerp(Y, .3).normalize()); // leans against the roll
+      hop = Math.min(1, hop + dt * 1.6); const w = hop < 1 ? Math.sin(hop * Math.PI * 2) : 0;
+      place.position.y = FLOOR + Math.abs(w) * .4; turn.rotation.z = Math.sin(hop * Math.PI * 4) * .16 * (1 - hop);
+    }};
 }
 
 const PANE = glass('#fff3d0', {base: .1, pool: 0});

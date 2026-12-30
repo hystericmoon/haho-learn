@@ -61,6 +61,39 @@ async function lowWindow() {
   }
   clean('low window', b); await b.close();
 }
+async function haho() {
+  for (const [w, h] of [[1440, 900], [390, 844], [844, 390]]) {
+    const b = await open({width: w, height: h, userAgent: TABLET}), {page: p} = b;
+    await p.waitForFunction(() => __haho.haho, null, {timeout: 30000}); await p.evaluate(() => __haho.birth()); await b.run(70);
+    const r = await p.evaluate(() => { const {haho, cam} = __haho; cam.updateMatrixWorld(); haho.body.updateWorldMatrix(true, false);
+      const pts = [[-1, 1.9], [1, 1.9], [-1, 3.4], [1, 3.4]].map(([x, y]) => { const v = haho.body.localToWorld(cam.position.clone().set(x, y, 0)).project(cam); return [(v.x + 1) / 2 * innerWidth, (1 - v.y) / 2 * innerHeight]; });
+      const xs = pts.map(q => q[0]), ys = pts.map(q => q[1]), box = {l: Math.min(...xs), r: Math.max(...xs), t: Math.min(...ys), b: Math.max(...ys)};
+      const covered = [...document.querySelectorAll('header button,header a,#act button')].filter(e => { const q = e.getBoundingClientRect(); return q.width && q.left < box.r && q.right > box.l && q.top < box.b && q.bottom > box.t; }).map(e => e.id);
+      return {...box, covered}; });
+    check(`Haho's head is on screen and clear of the buttons at ${w}x${h}`, r.l > 0 && r.t > 0 && r.r < w && r.b < h && !r.covered.length, JSON.stringify(r));
+    if (w === 1440) {
+      const m = await p.evaluate(() => { const {haho} = __haho, boat = haho.g.parent, meshes = haho.body.children;
+        return {inBoat: !!boat?.userData.flag && boat.visible, x: haho.g.position.x, z: haho.g.position.z, y: haho.g.position.y, meshes: meshes.length, tris: meshes.reduce((a, o) => a + o.geometry.index.count / 3, 0), names: [...haho.body.userData.parts, ...meshes.flatMap(o => [o.name, o.material.name])], label: document.querySelector('canvas').getAttribute('aria-label')}; });
+      check('Haho stands in the boat, feet below the rim', m.inBoat && Math.abs(m.x) < 1.6 && Math.abs(m.z) < .6 && m.y < .85 && m.y > .2, JSON.stringify(m));
+      check('Haho is two light meshes', m.meshes === 2 && m.tris > 5000 && m.tris < 12000, `${m.meshes} meshes, ${m.tris} triangles`);
+      check('no part of Haho is a face feature', m.names.includes('skin') && !m.names.some(n => /face|eye|pupil|lash|brow|nose|mouth|lip|teeth|tongue|glasses|mata|alis|hidung|mulut/i.test(n)), m.names.join(' '));
+      check('the picture has words for him', m.label.includes('Haho, anak berpeci'), m.label);
+      const hop = await p.evaluate(() => { const {haho, tick} = __haho; haho.hop(); __skip = 1; let top = 0; for (let i = 0; i < 30; i++) { tick(1 / 30); top = Math.max(top, haho.g.position.y); } __skip = 0; return [top, haho.g.position.y]; });
+      check('a press makes him hop and land again', hop[0] > .7 && Math.abs(hop[1] - .45) < .01, JSON.stringify(hop));
+      clean('Haho', b);
+    }
+    await b.close();
+  }
+  const still = await open({width: 760, height: 480, userAgent: TABLET, reducedMotion: 'reduce'});
+  await still.page.waitForFunction(() => __haho.haho); await still.page.evaluate(() => __haho.birth()); await still.run(30);
+  check('with less motion he stays put', await still.page.evaluate(() => { const {haho, tick} = __haho, y = haho.g.position.y; haho.hop(); __skip = 1; tick(.2); __skip = 0; return haho.g.position.y === y && haho.g.children[0].quaternion.w === 1; }));
+  await still.close();
+  const b = await open({width: 760, height: 480, userAgent: TABLET}), {page: p} = b;
+  await p.route('**/*.bin', r => r.abort()); await p.reload(); await p.waitForFunction(() => window.__haho && window.__haho.haho === null, null, {timeout: 60000});
+  await p.evaluate(() => __haho.birth()); await b.run(30);
+  check('if he cannot load, the boat sails empty and the page works', await p.evaluate(() => __haho.state.born && !document.body.classList.contains('flat') && !document.querySelector('canvas').getAttribute('aria-label').includes('anak')));
+  check('empty boat: no script errors', !b.errors.filter(e => !/Failed to load resource/.test(e)).length, b.errors.join('\n')); await b.close();
+}
 async function privacy() {
   const b = await open({width: 390, height: 780, userAgent: TABLET, hasTouch: true, query: 'privasi.html', still: false}), {page: p} = b;
   const info = await p.evaluate(() => ({
@@ -88,4 +121,5 @@ async function live() { const b = await open({width: 480, height: 320, userAgent
 async function no3d() { const b = await open({width: 390, height: 780, userAgent: TABLET, query: '', args: ['--disable-3d-apis']}), {page: p} = b; await p.waitForSelector('body.flat'); check('without 3D: picture and download still work', await p.isVisible('#flat') && !await p.isVisible('#act')); await p.click('#get'); check('without 3D: sheet opens', await p.isVisible('#how .cta')); clean('without 3D', b); await b.close(); }
 
 await Promise.all([world(), phone(), lowWindow(), privacy(), desktop(), live(), no3d()]);
+await haho();
 console.log(failed ? `${failed} failed` : 'All good'); process.exit(failed ? 1 : 0);
