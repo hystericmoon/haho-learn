@@ -12,7 +12,7 @@ How the 3D pictures were made. The app only ships the finished WebP files; nothi
 | `studio.py` | One picture of the whole Haho, to look at a change |
 | `icon.py` | App icon and the logo with Haho beside it, from two pictures of `studio.py` |
 | `art.py` | Draws the sails and the flag into `tex/` |
-| `glass2d.py`, `letters.json`, `pack.py` | Satin glass logo from the locked logo outline |
+| `glass2d.py`, `letters.json`, `pack.py` | Satin glass logo from the locked logo outline, in the yellow of the Hari Ini tab (`ClaySunnyYellow`, edge `ClaySunnyLip`); `pack.py` writes all three app logos |
 
 His face stays fully blank and his hands have no fingers.
 
@@ -37,7 +37,7 @@ python3 layers.py -- shape=tablet k=1.6 out=wide/
 python3 layers.py -- shape=phone k=2 out=tall/
 python3 cutlayers.py wide sea wide_ 1.6 574
 python3 cutlayers.py tall sea tall_ 2 668
-python3 glass2d.py k=6 w=900 win=.16 twin=.08 pool=.30 mid=.10 deep=.20 rim=.22 sh=.16 c0=#2070DC c1=#2070DC c2=#2070DC c3=#2070DC out=logo.png
+python3 glass2d.py k=6 w=1200 win=.35 twin=.2 mid=.10 pool=.45 deep=.75 rim=.9 sh=.30 c0=#FFD54F c1=#FFD54F c2=#FFD54F c3=#FFD54F poolc=#FFF0B0 midc=#FFE588 deepc=#E0AD24 rimc=#C98A10 shc=#7A5200 out=logo.png
 python3 pack.py logo.png ../../app/src/main/res/drawable-nodpi
 ```
 All of Haho takes about 45 minutes on four processor cores. `pieces.py` skips what is already there.

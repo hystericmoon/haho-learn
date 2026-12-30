@@ -22,7 +22,7 @@ private val BoyWideFrom = 280.dp
 private const val NameRatio = 600f / 379f
 
 /**
- * The Haho Learn logo in blue, for light backgrounds: the boy beside the name when there is room,
+ * The Haho Learn logo in the yellow of the Hari Ini tab (ClaySunnyYellow, edge ClaySunnyLip): the boy beside the name when there is room,
  * otherwise the name alone.
  *
  * @param nameHeight height of the logo when the name stands alone.

@@ -20,6 +20,9 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: **The logo is yellow** (owner's choice), not released yet (app version unchanged):
+  - **App:** the left bar, login, grade picker and opening use the same satin glass letters in the yellow of the Hari Ini tab (`#FFD54F`, amber edge). Files `logo_haho_glass`, `logo_haho_name`, `logo_haho_boy`; made by `docs/hari-ini/pack.py`. App icon unchanged. Full suite: 384 tests, 0 failures, 18 skipped.
+  - **Website:** the 3D letters are `#FFC928`; opening pictures, link preview and tablet picture made again. Plain yellow is 1.3:1 on the pale sky; the owner chose it knowing that.
 - 2026-12-30: **Website: the name stays clear of the top buttons in low windows** (`nameFit` in `website/src/play.js`): smaller below the buttons, or on their left on a phone held sideways, where the name used to be cut off. New test for five sizes.
 - 2026-12-30: **Website: new icon, logo and app screen** (`website/`, live):
   - The nine toy letters are now the locked lettering in #2070DC (`src/wordmark.js`, made from `docs/hari-ini/letters.json`): one row on wide screens, two on tall ones. They still spin when pressed.

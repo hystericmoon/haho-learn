@@ -131,7 +131,7 @@ export function makeWorld(screenTex, say) {
   for (let i = 0; i < 5; i++) { const g = new T.Group(); W.add(g); isles.push(g); }
 
   // 0: the name, bobbing on the water
-  const HW = 6.47, LW = 7.25, UP = 2.07, name = W0.name = logoLetters('#2070DC').map(({m, x, w}, i) => { const p = new T.Group(); p.add(m); isles[0].add(p); return toy(p, null, {x, w, second: i > 3, spin: 0, tap: t => { t.spin = 1; play('pop'); }}); });
+  const HW = 6.47, LW = 7.25, UP = 2.07, name = W0.name = logoLetters('#FFC928').map(({m, x, w}, i) => { const p = new T.Group(); p.add(m); isles[0].add(p); return toy(p, null, {x, w, second: i > 3, spin: 0, tap: t => { t.spin = 1; play('pop'); }}); });
 
   // one row on wide screens, two rows of the same width on tall ones, as in the logo
   const gap = 1.04; W0.nameBox = {width: HW + gap + LW, height: UP, y: 5.1};
