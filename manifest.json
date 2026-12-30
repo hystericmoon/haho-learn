@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 40,
-  "latest_version_name": "1.36",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.36/haho-learn-v1.36.apk",
+  "latest_version_code": 41,
+  "latest_version_name": "1.37",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.37/haho-learn-v1.37.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.36: Logo Haho Learn di dalam aplikasi kini berwarna kuning cerah, senada dengan tombol Hari Ini.",
+  "release_notes": "Pembaruan v1.37: Semua gambar, stiker, ikon, dan permainan kini tampil 3D lebih tajam namun tetap ringan untuk tablet lama. Tulisan besar di perangkat tidak terpotong lagi.",
   "content_version": 1,
   "content_files": []
 }
