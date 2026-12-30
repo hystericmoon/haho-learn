@@ -159,14 +159,13 @@ private fun groupsFor(tab: StudioTab, look: HahoKidLook): List<StudioGroup> = wh
 
 /**
  * "Ganti Seragam": a child dresses the Haho boy. Every pick is applied and saved at once, so leaving
- * never needs an "are you sure", and each tile says its name for children who cannot read yet.
+ * never needs an "are you sure". The studio is silent; every tile and tab keeps its name for TalkBack.
  */
 @Composable
 fun KidStudioScreen(
     look: HahoKidLook,
     childName: String,
     onLookChange: (HahoKidLook) -> Unit,
-    onSpeak: (String) -> Unit,
     onExit: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -222,10 +221,7 @@ fun KidStudioScreen(
                 StudioTabs(
                     selected = tab,
                     iconBeside = phoneLandscape,
-                    onSelect = {
-                        tabIndex = it.ordinal
-                        onSpeak(it.label)
-                    }
+                    onSelect = { tabIndex = it.ordinal }
                 )
             }
             val options: @Composable (Modifier) -> Unit = { gridModifier ->
@@ -238,7 +234,6 @@ fun KidStudioScreen(
                         onPick = { option ->
                             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                             apply(option.look)
-                            onSpeak(option.label)
                         },
                         modifier = gridModifier
                     )

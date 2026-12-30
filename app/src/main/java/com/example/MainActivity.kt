@@ -679,7 +679,6 @@ internal fun HahoAppContent(
                     look = homeState.activeKidLook,
                     childName = homeState.activeChildName,
                     onLookChange = viewModel::setKidLook,
-                    onSpeak = viewModel::speakUiText,
                     onExit = viewModel::exitActivity
                 )
             }
