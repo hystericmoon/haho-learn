@@ -76,6 +76,7 @@ class PinPadFitTest {
             if (mode == ParentPinMode.FORGOT_CHALLENGE) {
                 val answer = composeRule.onNodeWithTag("recovery_answer_box").fetchSemanticsNode()
                 assertEquals("answer is cut off", answer.size.height.toFloat(), answer.boundsInRoot.height, 1f)
+                assertLabel("recovery_submit_button")
             }
             assertLabel("pin_key_0")
             assertLabel("pin_key_clear")

@@ -362,7 +362,8 @@ private fun PinNumericPadPane(
             MaterialTheme.typography.headlineSmall.lineHeight.toDp()
         }
         val naturalKey = maxOf(24.dp, lineHeight) + keyVerticalPadding * 2 + PinKeyLip
-        val below = if (forgot) PinSubmitHeight + rowSpacing * 2 else 0.dp
+        val submitLine = with(LocalDensity.current) { MaterialTheme.typography.titleMedium.lineHeight.toDp() }
+        val below = if (forgot) maxOf(PinSubmitHeight, submitLine + PinSubmitPadding) + rowSpacing * 2 else 0.dp
         val room = maxHeight - below
         val squeezed = constraints.hasBoundedHeight && naturalKey * 4 + rowSpacing * 3 > room
         val gap = if (squeezed) {
@@ -484,6 +485,9 @@ private val PinSmallestGap = 4.dp
 
 /** The reset button under the keys, with its spacer. */
 private val PinSubmitHeight = 58.dp
+
+/** What that button puts around its line of text, spacer included. It grows with the device text. */
+private val PinSubmitPadding = 31.dp
 
 /** Four round spots that fill up. The outline keeps the empty ones visible on the cream card. */
 @Composable
