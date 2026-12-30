@@ -10,6 +10,7 @@ How the 3D pictures were made. The app only ships the finished WebP files; nothi
 | `layers.py` | Blender 4.5 (Cycles) scene: ship, sea, islands, clouds, in loose layers |
 | `cutlayers.py` | Turns those into `sea_wide_*.webp` and `sea_tall_*.webp`, and prints where each layer goes |
 | `studio.py` | One picture of the whole Haho, to look at a change |
+| `web_haho.py` | Makes him light for the boat on the website: `website/src/haho.bin` (shapes and colours only, no textures). Run `python3 web_haho.py` after a change to `kid.py` |
 | `icon.py` | App icon and the logo with Haho beside it, from two pictures of `studio.py` |
 | `art.py` | Draws the sails and the flag into `tex/` |
 | `glass2d.py`, `letters.json`, `pack.py` | Satin glass logo from the locked logo outline, in the yellow of the Hari Ini tab (`ClaySunnyYellow`, edge `ClaySunnyLip`); `pack.py` writes all three app logos |

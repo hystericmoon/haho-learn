@@ -9,7 +9,7 @@ const {latest_version_name: version} = JSON.parse(await readFile('../manifest.js
 await rm('dist', {recursive: true, force: true});
 const out = await build({
   entryPoints: ['src/boot.js', 'src/style.css', 'src/privacy.css'], outdir: 'dist', entryNames: '[name]-[hash]', chunkNames: '[name]-[hash]', assetNames: '[name]-[hash]',
-  bundle: true, splitting: true, format: 'esm', minify: true, metafile: true, target: ['chrome90', 'safari15', 'firefox100'], loader: {'.woff2': 'file'}, legalComments: 'linked',
+  bundle: true, splitting: true, format: 'esm', minify: true, metafile: true, target: ['chrome90', 'safari15', 'firefox100'], loader: {'.woff2': 'file', '.bin': 'file'}, legalComments: 'linked',
 });
 const file = src => Object.entries(out.metafile.outputs).find(([, o]) => o.entryPoint === src)[0].replace('dist/', '');
 const font = n => Object.keys(out.metafile.outputs).find(f => f.includes(n)).replace('dist/', '');

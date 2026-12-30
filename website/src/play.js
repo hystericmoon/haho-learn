@@ -4,7 +4,8 @@ import * as T from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {glass, mesh, ball, star, bake, dent, finish, calm, play, wake, mute, sea as seaVol, audio} from './kit.js';
 import {anyOpen, show} from './sheets.js';
-import {toys, toy, makeSea, makeBoat, makeWorld} from './world.js';
+import {toys, toy, makeSea, makeBoat, makeWorld, addHaho} from './world.js';
+import hahoUrl from './haho.bin';
 
 const $ = id => document.getElementById(id), stage = $('stage'), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), lerp = (a, b, k) => a + (b - a) * k, V = (x, y, z) => new T.Vector3(x, y, z);
 const say = s => { $('live').textContent = s; };
@@ -19,7 +20,8 @@ shadow = (texture2DCompare(shadowMap, shadowCoord.xy + px * vec2(-1., -.4), shad
 }
 const ren = new T.WebGLRenderer({antialias: true, powerPreference: 'high-performance'});
 ren.shadowMap.enabled = true; ren.shadowMap.type = T.PCFShadowMap; ren.shadowMap.autoUpdate = false; ren.toneMapping = T.LinearToneMapping; ren.toneMappingExposure = 1;
-stage.prepend(ren.domElement); const cv = ren.domElement; cv.tabIndex = 0; cv.setAttribute('role', 'application'); cv.setAttribute('aria-label', 'Dunia tanah liat Haho Learn. Tombol panah untuk berlayar.');
+stage.prepend(ren.domElement); const cv = ren.domElement; cv.tabIndex = 0; cv.setAttribute('role', 'application'); label(false);
+function label(boy) { cv.setAttribute('aria-label', `Dunia tanah liat Haho Learn.${boy ? ' Haho, anak berpeci putih dan bersyal merah, berdiri di perahunya sambil mengangkat pensil merah.' : ''} Tombol panah untuk berlayar.`); }
 const scene = new T.Scene(), cam = new T.PerspectiveCamera(32, 1, .5, 140);
 scene.environment = new T.PMREMGenerator(ren).fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .42;
 const hemi = new T.HemisphereLight('#ffffff', '#ffcf9a', .75), key = new T.DirectionalLight('#fff0d6', 2.5); scene.add(hemi, key, key.target);
@@ -33,7 +35,8 @@ const DAY = [new T.Color('#45b8ee'), new T.Color('#e4f7fb')], DUSK = [new T.Colo
 // ---------- things
 const tex = await new T.TextureLoader().loadAsync('img/screen.webp'); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8;
 const w = makeWorld(tex, say), sea = makeSea(skyU), boat = makeBoat(), blob = ball(1.25, 'coral'), blobG = new T.Group();
-blobG.add(blob); scene.add(w.W, sea, boat, blobG); const blobToy = toy(blobG, null), boatToy = toy(boat.scale.setScalar(.84) && boat, () => play('splash'));
+blobG.add(blob); scene.add(w.W, sea, boat, blobG); const blobToy = toy(blobG, null), boatToy = toy(boat.scale.setScalar(.84) && boat, () => { play('splash'); haho?.hop(); });
+let haho = null; // comes after the scene: without him the boat sails empty
 w.btn.tap = () => { burst(); how(); };
 
 // ---------- places
@@ -44,7 +47,7 @@ const bp = V(0, 0, 2), bv = V(0, 0, 0), acc = V(0, 0, 0), berth = V(0, 0, 0); le
 const dock = (i, v) => { v.copy(MAP[i]); return i ? v.add(narrow > 1.3 ? tmp.set(-1.6, 0, 10.5) : tmp.set(-5.2, 0, 4.9)) : v.add(tmp.set(0, 0, narrow > 1.3 ? 9.5 : 6)); }, tmp = V(0, 0, 0);
 
 function birth() {
-  if (born) return; born = true; play('squish'); setTimeout(() => play('pop'), 160); boat.scale.setScalar(.01); popIn = 0; boatToy.v = 6; w.name.forEach((l, i) => setTimeout(() => { l.spin = 1; }, 120 + i * 60)); burst(bp.clone().setY(1.6), 10); say('Perahu!'); ui();
+  if (born) return; born = true; play('squish'); setTimeout(() => play('pop'), 160); boat.scale.setScalar(.01); popIn = 0; boatToy.v = 6; w.name.forEach((l, i) => setTimeout(() => { l.spin = 1; }, 120 + i * 60)); burst(bp.clone().setY(1.6), 10); say(haho ? 'Perahu! Haho naik perahu.' : 'Perahu!'); ui();
 }
 let popIn = 1;
 blobToy.tap = () => { presses++; if (presses >= 3) birth(); };
@@ -104,6 +107,7 @@ const spk = on => `<svg width="26" height="26" viewBox="0 0 26 26" fill="none" s
 $('snd').innerHTML = spk(true); $('snd').onclick = () => { wake(); mute(audio.on); $('snd').innerHTML = spk(audio.on); $('snd').setAttribute('aria-pressed', audio.on); };
 
 function ui() {
+  label(born && !!haho);
   const f = mode === 'film'; $('act').hidden = f; $('film').hidden = $('line').hidden = !f; $('get').hidden = $('info').hidden = f;
   $('prev').disabled = stop === 0; $('next').disabled = stop === 4;
   $('go').textContent = docked < 0 ? (got === pick.length ? 'Main lagi' : `Cari bintang ${got}/${pick.length}`) : docked === 0 && born ? 'Putar huruf' : ACT[docked];
@@ -194,6 +198,7 @@ export function tick(dt) {
   boat.visible = born; blobG.visible = !born; if (popIn < 1) { popIn = Math.min(1, popIn + dt * 2.2); boat.scale.multiplyScalar(Math.max(.01, 1 + 2.7 * (popIn - 1) ** 3 + 1.7 * (popIn - 1) ** 2)); boatToy.rest = 0; }
   boat.rotation.set(Math.sin(t * 1.5) * .05, heading, Math.sin(t * 1.9) * .045 + Math.min(.12, speed * .14)); boat.userData.flag.rotation.y = Math.sin(t * 5) * .35;
   boat.position.set(bp.x, sea.userData.h(bp.x, bp.z, t) - .42, bp.z); blobG.position.set(bp.x, sea.userData.h(bp.x, bp.z, t) + .82, bp.z);
+  haho?.step(dt, cam, calm);
   for (const b of bits) if (b.l > 0) { b.l -= dt; b.v.y -= 20 * dt; b.m.position.addScaledVector(b.v, dt); b.m.rotation.x += dt * 6; b.m.rotation.y += dt * 5; b.m.visible = b.l > 0; b.m.scale.setScalar(Math.min(1, b.l * 2.5)); }
 
   w.step(dt, t); 
@@ -235,4 +240,5 @@ const calibrate = () => new Promise(done => { const g = []; let p = 0; requestAn
 let touched = false; addEventListener('pointerdown', () => { if (touched) return; touched = true; if (limited()) setTimeout(() => { native = Math.min(native, ema); }, 1500); }); // some browsers hold an embedded page at 30 until the first touch
 function loop(n) { requestAnimationFrame(loop); const raw = n - last; last = n; if (document.hidden || anyOpen()) return; const t = performance.now(); tick(Math.min(.05, raw / 1000)); cpu = lerp(cpu, performance.now() - t, .1); pace(raw); }
 if (/[?&]test/.test(location.search)) window.__haho = {tick, blobG, setMode, go, doStop, birth, w, cam, bp, pick, get state() { return {mode, stop, docked, born, got, ft, res: +res.toFixed(2), fps, native: +native.toFixed(1), gpu: +gpu.toFixed(1), cpu: +cpu.toFixed(1), chip, calls: ren.info.render.calls, tris: ren.info.render.triangles}; }, sharp(r) { res = r; size(); }, seek(t) { while (ft < t) tick(1 / 30); }};
+addHaho(boat, new URL(hahoUrl, import.meta.url)).then(h => { haho = h; haho.step(0, cam, true); ui(); }).catch(e => console.warn(e)).finally(() => { if (window.__haho) window.__haho.haho = haho; });
 ui(); setMode(location.hash === '#video' ? 'film' : 'sail'); boat.visible = true; await ren.compileAsync(scene, cam); if (!window.__still) { ren.render(scene, cam); await calibrate(); } if (!window.__still) requestAnimationFrame(n => { last = n; loop(n); });
