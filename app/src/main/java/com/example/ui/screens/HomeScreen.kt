@@ -138,7 +138,7 @@ fun HomeScreen(
     onSpeakAdventureStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
     onStartDailyMission: () -> Unit = {},
-    onStartMistakeReview: () -> Unit = {},
+    onStartReview: () -> Unit = {},
     onOpenFlashcards: () -> Unit = {},
     onOpenTracing: () -> Unit = {},
     onOpenSpeaking: () -> Unit = {},
@@ -349,8 +349,7 @@ fun HomeScreen(
                                         isPhoneLandscape = phoneLandscape,
                                         unlockedStickerCount = unlockedStickers.size,
                                         onStartDailyMission = onStartDailyMission,
-                                        onStartMistakeReview = onStartMistakeReview,
-                                        onStartSpacedReview = onStartSpacedReview,
+                                        onStartReview = onStartReview,
                                         onLaunchPinnedTopic = onLaunchPinnedTopic,
                                         onStartAdventureStop = onStartAdventureStop,
                                         onResumeLastTopic = onResumeLastTopic,
@@ -491,7 +490,6 @@ fun HomeScreen(
                                     isWide = isTabletLandscape,
                                     isPhoneLandscape = phoneLandscape,
                                     onOpenScrapbook = onOpenScrapbook,
-                                    onOpenKidStudio = onOpenKidStudio,
                                     onGoToSeniRupa = {
                                         onSelectSubject(SubjectKey.SENI)
                                         updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)

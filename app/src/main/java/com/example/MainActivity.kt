@@ -385,7 +385,7 @@ internal fun HahoAppContent(
                     onSpeakAdventureStory = viewModel::speakAdventureStory,
                     onStartSpacedReview = viewModel::startSpacedRepetitionReview,
                     onStartDailyMission = viewModel::startDailyMission,
-                    onStartMistakeReview = viewModel::startMistakePocketReview,
+                    onStartReview = viewModel::startReview,
                     onOpenFlashcards = viewModel::openFlashcards,
                     onOpenTracing = viewModel::openTracing,
                     onOpenSpeaking = viewModel::openSpeaking,

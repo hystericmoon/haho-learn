@@ -184,7 +184,8 @@ fun AutoUpdateCard(
                         fillColor = ClayCreamCanvas,
                         lipColor = ClayCardLip,
                         cornerRadius = 16.dp,
-                        lipHeight = 2.dp
+                        lipHeight = 2.dp,
+                        tappable = true
                     )
                     .padding(horizontal = 14.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -210,7 +211,7 @@ fun AutoUpdateCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Periksa pembaruan otomatis" }
@@ -379,7 +380,7 @@ fun AutoUpdateCard(
                         placeholder = { Text(com.example.data.update.AppUpdateManager.DEFAULT_MANIFEST_URL) },
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedBorderColor = ClayCocoa,
-                            unfocusedBorderColor = ClayCardLip,
+                            unfocusedBorderColor = tapEdgeColor(SurfaceWhite, ClayCardLip, TAP_EDGE_STRONG) ?: ClayCardLip,
                             focusedContainerColor = ClayGlassWhite,
                             unfocusedContainerColor = ClayGlassWhite,
                             focusedTextColor = ClayCocoa,

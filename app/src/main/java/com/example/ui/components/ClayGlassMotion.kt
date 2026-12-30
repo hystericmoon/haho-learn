@@ -73,7 +73,7 @@ import kotlinx.coroutines.delay
  * and subtle inner specular gloss line.
  *
  * Set [tappable] on anything a child or parent can press: it swaps the white rim, which disappears on
- * cream, for a thin edge from [tapEdgeColor]. Plain cards keep the white rim, so an edge means "tap me".
+ * cream, for a hairline edge from [tapEdgeColor]. Plain cards keep the white rim, so an edge means "tap me".
  */
 fun Modifier.clayGlassSurface(
     fillColor: Color,
@@ -164,9 +164,9 @@ fun Modifier.clayGlassSurface(
         }
     }
 
-    // 5. Thin edge in a darker tone of the button's own colour, or a hairline white glass rim on plain cards
+    // 5. Hairline edge in a darker tone of the button's own colour, or a hairline white glass rim on plain cards
     val edge = if (tappable) tapEdgeColor(fillColor, lipColor) else null
-    val strokePx = (if (edge != null) HahoTokens.OutlineThin else HahoTokens.OutlineHairline).toPx()
+    val strokePx = HahoTokens.OutlineHairline.toPx()
     drawRoundRect(
         color = edge ?: rimColor,
         topLeft = Offset(strokePx / 2f, bodyTop + strokePx / 2f),
@@ -177,23 +177,30 @@ fun Modifier.clayGlassSurface(
 }
 
 /**
- * Edge colour for a tappable surface: its own lip colour, darkened until it reaches 3:1 on the cream
- * page (WCAG 1.4.11). Null for fills that are already that dark, such as the navy main button.
+ * Edge colour for a tappable surface: its own lip colour, darkened just enough to be seen on the cream
+ * page. Null for fills that are already dark, such as the navy main button.
+ *
+ * The edge is soft on purpose: the label or icon inside names the button, so WCAG 1.4.11 does not ask
+ * 3:1 of it. Pass [TAP_EDGE_STRONG] where the edge is all there is to see, such as a white paint pot.
  */
-internal fun tapEdgeColor(fillColor: Color, lipColor: Color): Color? {
+internal fun tapEdgeColor(fillColor: Color, lipColor: Color, minContrast: Float = TAP_EDGE_SOFT): Color? {
     val page = ClayCreamCanvas.luminance() + 0.05f
     if (page / (fillColor.compositeOver(ClayCreamCanvas).luminance() + 0.05f) >= 4.5f) return null
     val base = lipColor.copy(alpha = 1f)
     var step = 0f
     var edge = base
-    while (page / (edge.luminance() + 0.05f) < TAP_EDGE_CONTRAST && step < 1f) {
+    while (page / (edge.luminance() + 0.05f) < minContrast && step < 1f) {
         step += 0.05f
-        edge = lerp(base, ClayCocoa, step)
+        edge = lerp(base, Color.Black, step)
     }
     return edge
 }
 
-private const val TAP_EDGE_CONTRAST = 3f
+internal const val TAP_EDGE_SOFT = 1.7f
+internal const val TAP_EDGE_STRONG = 3f
+
+/** The soft edge on cream or white, for borders that are not drawn by [clayGlassSurface]. */
+internal val SoftTapEdge = tapEdgeColor(ClayCreamCanvas, ClayCardLip) ?: ClayCardLip
 
 /**
  * Staggered spring pop-in entrance when opening a Home room card.

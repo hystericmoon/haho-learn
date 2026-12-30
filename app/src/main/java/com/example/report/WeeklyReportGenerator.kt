@@ -78,7 +78,7 @@ object WeeklyReportGenerator {
 
         val recommendation = when {
             dueSkills.isNotEmpty() ->
-                "Ada ${dueSkills.size} materi yang siap diulang lewat fitur Ulang Pintar agar makin kuat diingat."
+                "Ada ${dueSkills.size} materi yang siap diulang lewat fitur Ulang Soal agar makin kuat diingat."
             playedRecently == 0 ->
                 "Yuk, ajak $childName menuntaskan 1 topik singkat (5 menit) minggu ini agar kebiasaan belajar tetap terjaga!"
             avgMastery >= 80 ->
@@ -118,7 +118,7 @@ object WeeklyReportGenerator {
         sb.appendLine("• Aktivitas 7 Hari Terakhir: ${report.topicsPlayedLast7Days} topik dipelajari")
         sb.appendLine("• Rata-rata Penguasaan Materi: ${report.averageMasteryPercent}%")
         sb.appendLine("• Karya Seni Anak: ${report.portfolioCount} karya")
-        sb.appendLine("• Jadwal Ulang Pintar: ${report.dueReviewCount} materi")
+        sb.appendLine("• Jadwal Ulang Soal: ${report.dueReviewCount} materi")
         if (report.elementSummaries.isNotEmpty()) {
             sb.appendLine()
             sb.appendLine("CAPAIAN PER ELEMEN CP:")
@@ -188,7 +188,7 @@ object WeeklyReportGenerator {
                 <div class="stat"><div class="stat-val">${report.topicsCompletedTotal}</div><div class="stat-lbl">Topik Tuntas</div></div>
                 <div class="stat"><div class="stat-val">${report.topicsPlayedLast7Days}</div><div class="stat-lbl">Aktif 7 Hari</div></div>
                 <div class="stat"><div class="stat-val">${report.averageMasteryPercent}%</div><div class="stat-lbl">Rata-rata Penguasaan</div></div>
-                <div class="stat"><div class="stat-val">${report.dueReviewCount}</div><div class="stat-lbl">Siap Ulang Pintar</div></div>
+                <div class="stat"><div class="stat-val">${report.dueReviewCount}</div><div class="stat-lbl">Siap Ulang Soal</div></div>
               </div>
               <table>
                 <thead>
@@ -492,7 +492,7 @@ object WeeklyReportGenerator {
             report.topicsCompletedTotal.toString() to "Topik Tuntas",
             report.topicsPlayedLast7Days.toString() to "Aktif 7 Hari",
             "${report.averageMasteryPercent}%" to "Penguasaan",
-            report.dueReviewCount.toString() to "Ulang Pintar"
+            report.dueReviewCount.toString() to "Ulang Soal"
         )
         val gap = 8f
         val tileW = (contentWidth - gap * (stats.size - 1)) / stats.size

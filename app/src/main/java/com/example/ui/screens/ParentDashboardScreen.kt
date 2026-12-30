@@ -76,6 +76,7 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.VoicePackCard
 import com.example.ui.components.VoiceSettingsCard
+import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.theme.ClayCardLip
@@ -1098,7 +1099,8 @@ private fun ParentSegmentedTabBar(
                 fillColor = ClayCreamCanvas,
                 lipColor = ClayCardLip,
                 cornerRadius = HahoTokens.RadiusPill,
-                lipHeight = 3.dp
+                lipHeight = 3.dp,
+                rimColor = SoftTapEdge
             )
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp)

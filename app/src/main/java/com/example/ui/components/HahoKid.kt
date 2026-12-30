@@ -1,18 +1,25 @@
 package com.example.ui.components
 
-import androidx.compose.runtime.compositionLocalOf
-import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.drawscope.clipRect
-import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 
 /** Which part of the picture to show. All crops keep their aspect ratio and are centred in the space given. */
 enum class KidCrop { FULL, HEAD, SCARF, HAND }
@@ -38,69 +45,63 @@ fun HahoFriend(pose: KidPose, modifier: Modifier = Modifier, contentDesc: String
     HahoKid(look = LocalHahoLook.current.copy(pose = pose), modifier = modifier, contentDesc = contentDesc)
 }
 
-/** The boy, drawn in code. No background of his own. [contentDesc] null means decorative. */
+/** Whoever holds this may paint in the next frame. */
+private val paintTurn = Mutex()
+
+/**
+ * The boy, put together from his pieces. No background of his own. [contentDesc] null means decorative.
+ * [inTurn] is for pages with many of him: they are painted one per frame, so an old tablet stays quick.
+ */
 @Composable
 fun HahoKid(
     look: HahoKidLook,
     modifier: Modifier = Modifier,
     crop: KidCrop = KidCrop.FULL,
-    contentDesc: String? = null
+    contentDesc: String? = null,
+    inTurn: Boolean = false
 ) {
-    val scene = remember(look, crop) { kidScene(look, crop) }
-    Canvas(
-        modifier = modifier.then(
-            if (contentDesc != null) Modifier.semantics { contentDescription = contentDesc } else Modifier
-        )
-    ) { drawKid(scene) }
+    val context = LocalContext.current
+    // Until his turn comes he keeps his last look, so nothing blinks.
+    var shown by remember { mutableStateOf(look.takeUnless { inTurn }) }
+    if (inTurn) {
+        LaunchedEffect(look) {
+            if (shown != look) paintTurn.withLock { withFrameNanos { shown = look } }
+        }
+    } else {
+        shown = look
+    }
+    val scene = remember(shown, crop) { shown?.let { kidScene(it, crop) } }
+    Spacer(
+        modifier = modifier
+            .then(if (contentDesc != null) Modifier.semantics { contentDescription = contentDesc } else Modifier)
+            .drawWithCache {
+                val box = scene?.box ?: return@drawWithCache onDrawBehind { }
+                val fit = minOf(size.width / box.width, size.height / box.height)
+                if (!(fit > 0f)) return@drawWithCache onDrawBehind { }
+                // Drawn once for this size; nothing is worked out again while he only moves.
+                val picture = KidPieces.paint(context, scene.parts, box, fit).asImageBitmap()
+                val corner = Offset((size.width - picture.width) / 2, (size.height - picture.height) / 2)
+                onDrawBehind { drawImage(picture, corner) }
+            }
+    )
 }
 
-/** A ready display list and the part of it to show. Units: feet at y = 0, up is negative, x centred. */
-internal class KidScene(val ops: List<KidOp>, val box: Rect)
+/** His pieces and the part of them to show. Units: feet at y = 0, up is negative, x centred. */
+internal class KidScene(val parts: List<KidPart>, val box: Rect)
 
 /** Every pose stands on the same spot. Only the sad pose needs a taller box, for its cloud. */
-internal const val KID_FULL_WIDTH = 400f
+internal const val KID_FULL_WIDTH = 430f
 internal fun kidFullBox(pose: KidPose) =
-    Rect(-KID_FULL_WIDTH / 2, if (pose == KidPose.SAD) -536f else -442f, KID_FULL_WIDTH / 2, 12f)
+    Rect(-KID_FULL_WIDTH / 2, if (pose == KidPose.SAD) -536f else -442f, KID_FULL_WIDTH / 2, 14f)
 
 internal fun kidScene(look: HahoKidLook, crop: KidCrop): KidScene = when (crop) {
-    KidCrop.FULL -> KidScene(kidFigure(look), kidFullBox(look.pose))
+    KidCrop.FULL -> KidScene(kidParts(look), kidFullBox(look.pose))
     // Close-ups stand still, so a tilted or covered head never spoils a picker tile.
-    KidCrop.HEAD -> KidScene(kidFigure(look.copy(pose = KidPose.REST)), Rect(-124f, -382f, 124f, -144f))
-    KidCrop.SCARF -> KidScene(kidFigure(look.copy(pose = KidPose.REST)), Rect(-100f, -252f, 100f, -72f))
-    // Only the raised arm. The flag flies to the right, so its box sits further right.
+    KidCrop.HEAD -> KidScene(kidParts(look.copy(pose = KidPose.REST)), Rect(-124f, -382f, 124f, -144f))
+    KidCrop.SCARF -> KidScene(kidParts(look.copy(pose = KidPose.REST)), Rect(-100f, -262f, 100f, -62f))
+    // Only the raised arm. The flag flies to the left, so its box sits further left.
     KidCrop.HAND -> {
-        val left = if (look.item == KidItem.FLAG) -167f else -192f
+        val left = if (look.item == KidItem.FLAG) -219f else -192f
         KidScene(kidRaisedArm(look), Rect(left, -322f, left + 110f, -164f))
-    }
-}
-
-internal fun DrawScope.drawKid(scene: KidScene) {
-    val box = scene.box
-    if (!(size.width > 0f && size.height > 0f)) return
-    val fit = minOf(size.width / box.width, size.height / box.height)
-    withTransform({
-        translate(
-            (size.width - box.width * fit) / 2 - box.left * fit,
-            (size.height - box.height * fit) / 2 - box.top * fit
-        )
-        scale(fit, fit, Offset.Zero)
-    }) {
-        clipRect(box.left, box.top, box.right, box.bottom) { drawKidOps(scene.ops) }
-    }
-}
-
-internal fun DrawScope.drawKidOps(ops: List<KidOp>) {
-    for (i in ops.indices) {
-        when (val op = ops[i]) {
-            is KidOp.Fill -> drawPath(op.path, op.color)
-            is KidOp.Line -> drawPath(op.path, op.color, style = op.stroke)
-            is KidOp.Batik ->
-                if (op.stroke == null) drawPath(op.path, KidBatikBrush)
-                else drawPath(op.path, KidBatikBrush, style = op.stroke)
-            is KidOp.Group -> withTransform({
-                translate(op.dx, op.dy)
-                rotate(op.degrees, op.pivot)
-            }) { drawKidOps(op.ops) }
-        }
     }
 }

@@ -87,7 +87,7 @@ import com.example.ui.components.hahoLayout
 import com.example.ui.components.isPhoneLandscape
 import com.example.ui.components.isReducedMotionEnabled
 import com.example.ui.components.kidStageColor
-import com.example.ui.components.tapEdgeColor
+import com.example.ui.components.SoftTapEdge
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -417,7 +417,7 @@ private fun StudioTabs(selected: StudioTab, iconBeside: Boolean, onSelect: (Stud
                     .heightIn(min = HahoTokens.TouchTargetMin)
                     .clip(shape)
                     .background(if (active) ClayCocoa else SurfaceWhite)
-                    .border(HahoTokens.OutlineThin, if (active) ClayCocoa else tapEdgeColor(SurfaceWhite, ClayCardLip) ?: ClayCardLip, shape)
+                    .border(HahoTokens.OutlineThin, if (active) ClayCocoa else SoftTapEdge, shape)
                     .selectable(selected = active, role = Role.Tab) { onSelect(tab) }
                     .padding(horizontal = 2.dp, vertical = 6.dp)
                     .testTag("kid_tab_${tab.id}")
@@ -549,7 +549,7 @@ private fun StudioTile(
                 .background(kidStageColor(option.look.stage))
                 .border(
                     width = if (option.picked) 5.dp else 2.dp,
-                    color = if (option.picked) ClayCocoa else tapEdgeColor(SurfaceWhite, ClayCardLip) ?: ClayCardLip,
+                    color = if (option.picked) ClayCocoa else SoftTapEdge,
                     shape = shape
                 )
                 // A light line inside the dark ring, so the pick also shows on the night background.
@@ -564,7 +564,9 @@ private fun StudioTile(
             HahoKid(
                 look = option.look,
                 crop = option.crop,
-                modifier = Modifier.fillMaxSize().padding(if (option.picked) 0.dp else 5.dp)
+                // The scarf close-up runs to the edge of the tile, everything else stands free.
+                modifier = Modifier.fillMaxSize().padding(if (option.picked || option.crop == KidCrop.SCARF) 0.dp else 5.dp),
+                inTurn = true
             )
             if (option.picked) {
                 Box(
