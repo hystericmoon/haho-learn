@@ -1,0 +1,9 @@
+# Extra rules for the mini-game pictures (read after BRIEF.md)
+These are parts of playable games: the code draws text, boards, lines and pieces over and around them.
+1. FIRST read how each picture is used: /home/user/wt-3d/app/src/main/java, grep the file name (`R.drawable.<name>`) and the game's `*ArtCache.kt` / canvas file. Note: drawn size in dp, whether it is rotated (balls, marbles, pinwheel, kite parts), tinted, cropped (ContentScale.Crop), tiled or stretched, and what sits on top.
+2. SPRITES (balls, seeds, marbles, pieces, gaco, ring, spool): keep exact canvas size, the same centre and the same outer radius/extent (within 2%), so hits and layout stay right. Camera straight above or as in the old one; sprites that rotate in the game must not have a strong one-sided light or a baked ground shadow. No shadow outside the object unless the old one had one.
+3. SETS (all balls, all marbles, all pieces): same model, light and size; the members must be told apart by COLOUR AND PATTERN/SHAPE (colour-blind children). Each player's pieces differ clearly from each other at 28 px.
+4. BACKGROUNDS (`*_bg_*`): the play area in the middle stays calm, even and low in contrast; details only at edges/corners exactly where the old one has them; same overall lightness as the old one (check mean luminance within ±8%) because text and pieces on top are tuned for it. Real texture (wood grain, linen, woven mat, clay ground, paper) very soft. Not flat colour fills, not muddy grey-beige: warm and clean.
+5. `*_tile` (512 square, menu pictures): the showpieces. A small, rich, clear still life of that game in the new style, main object filling about 75%, opaque background in one strong clean colour or material, nothing important within 6% of the edge (corners are rounded by the app).
+6. Draw flat-looking textures (`*_wood`, cloths) as real 3D material with soft light, seamless-looking, no strong objects.
+7. Families can share one parametrised function in your file.
