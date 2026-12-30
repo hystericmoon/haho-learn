@@ -5,7 +5,7 @@ Last updated: 2026-12-30
 ## Next up
 0. **Haho, the only friend** (branch `claude/character-customizer`, draft PR 19, not merged, not released). Still to do there:
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
-   - Owner tries it on a real tablet and phone (watch the sea's rocking on the oldest tablet), then says yes or no to merging and to a Beta version.
+   - **On Beta since 2026-12-30: `v1.34-beta.37`** (branch `beta`; stable stays `v1.33 / build 36`). Owner tries it on a real tablet and phone (watch the sea's rocking on the oldest tablet), then says yes or no to merging. The version bump is only on `beta`, so merging PR 19 alone publishes nothing; the next stable needs build 38 or higher, or Beta testers will not get it.
    - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
 1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
@@ -19,6 +19,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: Published **`v1.34-beta.37`** to the Beta channel with the owner's yes. Full suite on that version: 367 tests, 0 failures, 16 skipped (optional screenshot runs). Signature matches `v1.33`.
 - 2026-12-30: **New Hari Ini, glass logo, button edges** on `claude/character-customizer` (version unchanged, not merged):
   - **Hari Ini is one page** (`TodayRoom.kt`, moved out of `SchoolbagHome.kt`): Haho is captain on a new 3D ship, one card holds "Mulai Misi", "Lanjut Belajar", the review chips and the "Peta" tile; "Ganti Seragam" and "Stiker" are the same size. The two swipe pages, clouds, planes and old clay ship are gone from the app (the old pictures stay in `res/` for the promo pages; release builds drop them).
   - **The sea** (`HahoKidShip.kt`): one WebP per shape (wide, tall), Haho drawn in code behind the front rim with a shade that is computed once. One slow rocking is the only animation; it stops with reduced motion. Tap Haho and he hops. How the art was made: `docs/hari-ini/`.
