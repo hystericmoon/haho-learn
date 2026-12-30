@@ -21,6 +21,7 @@ Rebuild **EVERY SINGLE SCREEN** — from the Login screen to the Parent Dashboar
 ### 1. HARD NON-NEGOTIABLES (DO NOT BREAK)
 1. **100% INANIMATE / SALAFUS SALEH COMPLIANT (ZERO EXCEPTIONS):**
    - Absolutely **ZERO humans, ZERO animals, ZERO birds, ZERO fish, ZERO dragons/dinosaurs, ZERO musical instruments**, and **ZERO eyes, mouths, or faces drawn on objects**.
+   - **One exception since 2026-12-30 (owner's choice):** the Haho boy, flat, fully blank face, no fingers. See `.claude/rules/ui.md`.
    - Replace the old `KomoMascot` dragon completely with our new 100% inanimate studio brand world: **the yellow wooden/origami paper boat, Montessori wooden stacking rings, geometric craft blocks, open storybooks, botanical plants, and paper-cut stars**.
 2. **Keep All App Logic Intact:** Preserve `HahoViewModel`, Room v8 database, Firebase Auth + Firestore sync, `AppUpdateManager`, `VoicePackManager`, `IndonesianTtsSpeaker`, `network_security_config.xml`, `applicationId`, signing config, `manifest.json`, and all curriculum JSON loaders.
 3. **Ultra-Light & Blazing Fast on Samsung Galaxy Tab S2 (Android 7.0, 1–2 GB RAM, weak GPU):**

@@ -8,6 +8,7 @@ Learning app for Indonesian primary-school kids (SD), following Kurikulum Merdek
 - Offline-first core: curriculum ships as JSON in `app/src/main/assets/content/`. Cloud is optional on top: Firebase Auth + Firestore sync, Gemini TTS via Firebase AI Logic (falls back to device TTS), APK self-update from GitHub Releases.
 - 1–2 GB RAM, weak GPU: static styling, at most one looping animation per screen; raster WebP for illustrations, VectorDrawable only for icons.
 - Hard rule: no living being (human or animal) has eyes or facial features, in any asset, icon, drawn component or generated image. Reject and regenerate, never retouch.
+- The Haho boy (owner's choice, 2026-12) is the only person in the app: flat, drawn in code, fully blank face, no fingers. Feelings by body only, always with a word next to them. Every other picture stays objects and plants.
 - UI copy in Bahasa Indonesia, child-friendly; no jargon such as "APK" in kid- or parent-facing text.
 - Every question traces to a CP element via `cp_ref`; math answers are verified by code, never by the generator alone.
 - Signing key and `applicationId` (`com.aistudio.haholearn.kmdrtx`) stay as they are: changing either breaks in-place updates for installed copies. The Firebase project and Firestore database id were created by AI Studio and are live; keep them.

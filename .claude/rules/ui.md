@@ -10,6 +10,7 @@ paths:
 - Look: thick `InkPurple` outlines, pastel fills, hard offset shadow via `Modifier.ranselStickerSurface`, Fredoka for headings, Nunito for body text.
 - Reuse components in `ui/components/HahoComponents.kt` before writing a new one.
 - Faceless rule applies to anything drawn in code too (`KomoMascot`, scene banners): no eyes, mouths or noses.
+- The Haho boy: always draw him with `HahoKid` (or `HahoKidShip`), never a new picture. Parts live in `HahoKidLook.kt`, the drawing in `HahoKidFigure.kt`. No eyes, nose, mouth, glasses, brows or fingers. On the home sea he stands in the ship, never on the water.
 - One looping animation per screen at most; no blur, no large shadows or gradients (old GPU).
 
 ## Accessibility floor
