@@ -491,7 +491,6 @@ fun HomeScreen(
                                     isWide = isTabletLandscape,
                                     isPhoneLandscape = phoneLandscape,
                                     onOpenScrapbook = onOpenScrapbook,
-                                    onOpenKidStudio = onOpenKidStudio,
                                     onGoToSeniRupa = {
                                         onSelectSubject(SubjectKey.SENI)
                                         updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)

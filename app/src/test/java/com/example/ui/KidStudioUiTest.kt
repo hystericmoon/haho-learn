@@ -308,11 +308,9 @@ class KidStudioUiTest {
             composeRule.onNodeWithContentDescription("Haho di kapal").assertIsDisplayed()
             dump(scenario, "home-$name")
             tap("schoolbag_nav_mystuff")
-            composeRule.onNodeWithTag("open_kid_studio_card").assertIsDisplayed()
+            composeRule.onNodeWithTag("open_kid_studio_card").assertDoesNotExist()
             composeRule.onNodeWithTag("open_scrapbook_cta").assertIsDisplayed()
             dump(scenario, "karyaku-$name")
-            tap("open_kid_studio_card")
-            assertEquals(1, opened)
 
             tap("profile_switcher_pill")
             composeRule.onNodeWithTag("active_child_haho_card").performScrollTo().assertIsDisplayed()
@@ -320,7 +318,7 @@ class KidStudioUiTest {
             dumpDialog("dialog-$name")
             composeRule.onNodeWithTag("open_kid_studio_from_profile").performScrollTo().performClick()
             idle()
-            assertEquals(2, opened)
+            assertEquals(1, opened)
             composeRule.onNodeWithTag("child_profile_dialog").assertDoesNotExist()
         }
     }
