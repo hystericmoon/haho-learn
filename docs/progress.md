@@ -35,7 +35,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Swit
 ```
 
 ## History
-- 2026-12-30: **Everything in 3D, in progress** on `claude/everything-3d` (not merged, version unchanged): 24 stickers, 25 icons, 6 story backgrounds, the home picture and nearly all game pictures made again in the new style at higher resolution. No faces in any of them. The camel is replaced by a tumbleweed. Large-text fixes and the half-finished sharp loader are merged in. Not run as a whole yet.
+- 2026-12-30: **Everything in 3D, in progress** on `claude/everything-3d` (not merged, version unchanged): 24 stickers, 25 icons, 6 story backgrounds, the home picture and nearly all game pictures made again in the new style at higher resolution. No faces in any of them. The camel is replaced by a tumbleweed. Large-text fixes and the half-finished sharp loader are merged in. Full suite: 404 run, 2 failed (both in the unfinished loader, see `docs/ANTIGRAVITY.md`), 21 skipped.
 - 2026-12-30: Released **`v1.36 (build 40)`** to **`main` (stable)** with the owner's yes: the yellow logo inside the app, nothing else changed. Full suite on this version: 384 tests, 0 failures, 18 skipped (optional runs). Not tried on a real tablet.
 - 2026-12-30: The yellow logo and the low-window name went live on learn.hahostudio.id. The still pictures (first paint, and devices without 3D) had kept the old layout, so on a phone held sideways the name sat behind the buttons there. New `start-low` and `flat-low` pictures for windows up to 620 px high, made by `npm run posters`.
 - 2026-12-30: **The logo is yellow** (owner's choice):

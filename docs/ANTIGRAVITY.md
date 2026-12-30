@@ -19,6 +19,12 @@ Paste one block at a time. Each block is one task in its own chat. Start with ta
 - At the end, update `docs/progress.md` or `HANDOVER.md`.
 
 ## Task 1: sharp pictures in the app
+Full test run on 30 December 2026: 404 run, 2 failed, 21 skipped; the Bahasa check is clean. Both failures belong to the unfinished picture loader:
+- `SusunBatikPlayTest.artCache_isBoundedAndKeepsSizesApart`: expected 512, got 640
+- `PictureTest.rememberPicture_keepsTheSize_andDecodesOnlyWhatIsDrawn`: expected 288, got 144
+
+Find out for each one whether the loader or the test is wrong before changing either.
+
 ```
 Repo haho-learn, branch claude/everything-3d. Read AGENTS.md, CLAUDE.md, docs/progress.md, docs/ANTIGRAVITY.md and docs/gambar-3d/brief/LOADER.md. The picture loader (ui/components/Picture.kt) was stopped halfway. First make sure the app compiles. Then check that every raster picture goes through the loader, finish its tests, and make sure an old tablet with 1 GB RAM does not run out of memory. Run the full unit tests and python3 scripts/periksa_bahasa.py. Commit and push to this branch only. Tell me in plain words what works and what does not.
 ```
