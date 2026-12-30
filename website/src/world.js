@@ -1,6 +1,6 @@
 // The one clay world that the site and the video share.
 import * as T from 'three';
-import {COL, glass, mesh, bake, ball, box, rod, letter, glyphW, star, beachBall, pencil, extrude, lump, uvBox, play} from './kit.js';
+import {COL, glass, mesh, bake, ball, box, rod, letter, logoLetters, glyphW, star, beachBall, pencil, extrude, lump, uvBox, play} from './kit.js';
 
 export const toys = [];                       // anything a finger can press
 export function toy(g, tap, o = {}) { const t = {g, tap, s: 0, v: 0, hold: 0, base: g.scale.x, snd: 'squish', ...o}; g.userData.toy = t; toys.push(t); return t; }
@@ -131,14 +131,17 @@ export function makeWorld(screenTex, say) {
   for (let i = 0; i < 5; i++) { const g = new T.Group(); W.add(g); isles.push(g); }
 
   // 0: the name, bobbing on the water
-  const cols = ['coral', 'sun', 'mint', 'blue', 'sun', 'pink', 'tang', 'aqua', 'coral'], name = W0.name = [];
-  [['Haho', 5.05, 2.35], ['Learn', 2.35, 2.35]].forEach(([w, y, size]) => {
-    const tot = [...w].reduce((a, c) => a + glyphW(c) * size, 0); let x = -tot / 2;
-    for (const c of w) { const gw = glyphW(c) * size, l = letter(c, size * (/[a-z]/.test(c) && c !== 'h' ? .86 : 1), cols[name.length], 1.5), p = new T.Group(); l.position.y = /[aeonr]/.test(c) ? -size * .13 : 0; p.add(l); p.position.set(x + gw / 2, y, 0); x += gw; isles[0].add(p); name.push(toy(p, null, {y, x: p.position.x, wx: 0, w: gw, spin: 0, tap: t => { t.spin = 1; play('pop'); }})); }
-  });
+  const HW = 6.47, LW = 7.25, UP = 2.07, name = W0.name = logoLetters('#2070DC').map(({m, x, w}, i) => { const p = new T.Group(); p.add(m); isles[0].add(p); return toy(p, null, {x, w, second: i > 3, spin: 0, tap: t => { t.spin = 1; play('pop'); }}); });
 
-  // one row on wide screens, two on tall ones
-  W0.layout = wide => { const k = wide ? .74 : 1, tot = name.reduce((a, l) => a + l.w * k, 0) + .7; let x = -tot / 2; name.forEach((l, i) => { if (i === 4) x += .6; l.wx = x + l.w * k / 2; x += l.w * k; l.base = k; l.py = wide ? 4.95 : l.y + 2.9; l.g.position.x = wide ? l.wx : l.x; }); };
+  // one row on wide screens, two rows of the same width on tall ones, as in the logo
+  W0.layout = wide => {
+    const k = wide ? 1 : 1.16, gap = 1.04;
+    for (const l of name) {
+      l.base = k * (l.second && !wide ? HW / LW : 1);
+      const left = wide ? (l.second ? HW + gap : 0) - (HW + gap + LW) / 2 : -HW / 2;
+      l.g.position.x = left * k + (l.x + l.w / 2) * l.base; l.py = wide ? 5.1 : l.second ? 5.3 : 5.3 + (UP + .2) * k;
+    }
+  };
 
   // 1: abacus
   const I1 = isles[1]; I1.add(sand(5.6, 3)); const ab = new T.Group(); ab.position.set(.2, TOP, -.3); I1.add(ab);
@@ -199,7 +202,7 @@ export function makeWorld(screenTex, say) {
 
   W0.reset = () => { for (const b of beads) { b.right = 0; b.to = slotL(b.i); b.wait = 0; } blocks.forEach(b => { b.t = 1; b.home = 0; b.p.position.set(start[b.i][0], TOP, start[b.i][1]); b.p.rotation.y = start[b.i][2]; }); bb.up = 0; bb.x = 0; bb.z = -2.6; bb.vx = 0; bb.vz = 0; bb.y = -3; bbSh.visible = false; for (const l of lamps) l.set(0); };
   W0.step = (dt, t, seen) => {
-    name.forEach((l, i) => { const p = l.g; p.position.y = l.py + Math.sin(t * 1.6 + i * .8) * .11; p.rotation.z = Math.sin(t * 1.3 + i * 1.7) * .045; if (l.spin > 0) { l.spin = Math.max(0, l.spin - dt * 1.5); p.rotation.y = (1 - (l.spin) ** 3) * 6.283; } });
+    name.forEach((l, i) => { const p = l.g; p.position.y = l.py + Math.sin(t * 1.6 + i * .5) * .07; p.rotation.z = Math.sin(t * 1.3 + i * 1.7) * .015; if (l.spin > 0) { l.spin = Math.max(0, l.spin - dt * 1.5); p.rotation.y = (1 - (l.spin) ** 3) * 6.283; } });
     for (const b of beads) { if (b.to != null) { if (b.wait > 0) b.wait -= dt; else { const d = b.to - b.x; b.x += Math.sign(d) * Math.min(Math.abs(d), dt * 11); if (Math.abs(b.to - b.x) < .001) { if (Math.abs(d) > .001) play('clack'); b.to = null; } } } b.s.position.x = b.x; b.s.rotation.x = b.x * 2; } count();
     let done = true; for (const b of blocks) { if (b.t < 1) { b.t = Math.min(1, b.t + dt * 2.1); const k = b.t, e = k * k * (3 - 2 * k); b.p.position.lerpVectors(b.from, b.to, e); b.p.position.y += Math.sin(Math.PI * k) * 2.3; b.p.rotation.y = b.r0 + (b.r1 - b.r0) * e + e * 6.283 * (b.home ? 1 : 0); if (k === 1) { b.p.rotation.y = b.r1; b.toy.v = 11; play('thud'); } } if (!b.home || b.t < 1) done = false; }
     if (done && !bb.up) { bb.up = 1; bb.y = TOP + 5.8; bb.v = 4.2; bb.vx = 2.6; bb.vz = 1.6; play('boing'); say('Bola!'); }
