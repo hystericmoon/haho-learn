@@ -46,6 +46,8 @@ h2,.big{font-family:"Sour Gummy",Quicksand,sans-serif;font-weight:800;line-heigh
 
 /* first paint and fallback: a still of the same scene */
 #poster,#flat,#stage picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* the low picture has the name on the left, clear of the buttons: never crop that side */
+@media (min-aspect-ratio:115/100) and (max-height:620px){#stage picture img{object-position:left top}}
 #stage canvas{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .5s}
 .ready #stage canvas{opacity:1}
 .ready #poster{visibility:hidden;transition:visibility 0s .6s}

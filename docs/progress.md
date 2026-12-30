@@ -20,6 +20,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: The yellow logo and the low-window name went live on learn.hahostudio.id. The still pictures (first paint, and devices without 3D) had kept the old layout, so on a phone held sideways the name sat behind the buttons there. New `start-low` and `flat-low` pictures for windows up to 620 px high, made by `npm run posters`.
 - 2026-12-30: **The logo is yellow** (owner's choice), not released yet (app version unchanged):
   - **App:** the left bar, login, grade picker and opening use the same satin glass letters in the yellow of the Hari Ini tab (`#FFD54F`, amber edge). Files `logo_haho_glass`, `logo_haho_name`, `logo_haho_boy`; made by `docs/hari-ini/pack.py`. App icon unchanged. Full suite: 384 tests, 0 failures, 18 skipped.
   - **Website:** the 3D letters are `#FFC928`; opening pictures, link preview and tablet picture made again. Plain yellow is 1.3:1 on the pale sky; the owner chose it knowing that.
