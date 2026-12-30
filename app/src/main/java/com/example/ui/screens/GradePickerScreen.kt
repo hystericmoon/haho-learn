@@ -16,7 +16,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -58,6 +57,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.SchoolType
+import com.example.ui.components.HahoLogo
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
@@ -267,14 +267,10 @@ private fun WelcomeHeroCard(
                 )
             }
 
-            Image(
-                painter = painterResource(id = R.drawable.clay_haho_logo),
-                contentDescription = "Haho Learn",
-                contentScale = ContentScale.Fit,
-                modifier = Modifier
-                    .widthIn(max = if (compact) 168.dp else 210.dp)
-                    .fillMaxWidth()
-                    .heightIn(max = if (compact) 90.dp else 112.dp)
+            // Kept narrow on purpose: Komo's boat sits right below, so the name stands alone here
+            HahoLogo(
+                nameHeight = if (compact) 78.dp else 100.dp,
+                modifier = Modifier.widthIn(max = 210.dp)
             )
 
             Image(

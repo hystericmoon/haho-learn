@@ -18,7 +18,6 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -200,14 +199,9 @@ fun PopUpBookOpeningOverlay(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(14.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_haho_logo),
-                        contentDescription = "Haho Learn",
-                        contentScale = ContentScale.Fit,
+                    HahoLogo(
+                        nameHeight = 104.dp,
                         modifier = Modifier
-                            .widthIn(max = if (isWide) 270.dp else 210.dp)
-                            .fillMaxWidth()
-                            .heightIn(max = if (isWide) 146.dp else 112.dp)
                             .graphicsLayer {
                                 val raw = segment(progress.value, 0.10f, 0.52f)
                                 val pop = easeOutBack(raw)

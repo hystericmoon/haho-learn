@@ -56,6 +56,7 @@ import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
 import com.example.R
+import com.example.ui.components.HahoLogo
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.AquaSeafoam
@@ -427,16 +428,8 @@ fun AuthScreen(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_haho_logo),
-                        contentDescription = "Haho Learn",
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier
-                            .widthIn(max = 224.dp)
-                            .fillMaxWidth()
-                            .heightIn(max = 120.dp)
-                    )
-                    Spacer(modifier = Modifier.height(6.dp))
+                    HahoLogo(nameHeight = 110.dp)
+                    Spacer(modifier = Modifier.height(10.dp))
                     Text(
                         text = "Belajar seru setiap hari",
                         style = MaterialTheme.typography.titleMedium.copy(
@@ -466,7 +459,7 @@ fun AuthScreen(
                     .padding(horizontal = if (isWide) 28.dp else 24.dp, vertical = 14.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                // Centered open-sky hero with the 3D Clay Haho Learn logo + bouncy buttons floating directly over the world
+                // Centered open-sky hero with the Haho Learn logo + bouncy buttons floating directly over the world
                 Column(
                     modifier = Modifier
                         .weight(1f)
@@ -476,17 +469,9 @@ fun AuthScreen(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_haho_logo),
-                        contentDescription = "Haho Learn",
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier
-                            .widthIn(max = if (isWide) 272.dp else 228.dp)
-                            .fillMaxWidth()
-                            .heightIn(max = if (isWide) 146.dp else 122.dp)
-                    )
+                    HahoLogo(nameHeight = 116.dp)
 
-                    Spacer(modifier = Modifier.height(6.dp))
+                    Spacer(modifier = Modifier.height(10.dp))
 
                     Text(
                         text = "Belajar seru setiap hari",

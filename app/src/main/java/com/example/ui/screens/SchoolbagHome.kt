@@ -119,6 +119,7 @@ import com.example.data.MengajiCatalog
 import com.example.data.ScrapbookCatalog
 import com.example.data.SubjectKey
 import com.example.data.SusunBatikPlayState
+import com.example.ui.components.HahoLogo
 import com.example.ui.components.PlayTicketBadge
 import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
@@ -521,15 +522,9 @@ internal fun SchoolbagSideRail(
                 verticalArrangement = Arrangement.spacedBy(if (compactRail) 6.dp else 12.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                // Official 3D Clay Haho Learn logo matching Login, Splash & Grade Picker
-                Image(
-                    painter = painterResource(id = R.drawable.clay_haho_logo),
-                    contentDescription = "Haho Learn",
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 4.dp, vertical = 2.dp)
-                        .height(if (compactRail) 36.dp else 48.dp)
+                HahoLogo(
+                    nameHeight = if (compactRail) 36.dp else 50.dp,
+                    modifier = Modifier.padding(horizontal = 4.dp, vertical = 2.dp)
                 )
                 SchoolbagRoom.entries.forEach { room ->
                     ClayNavTab(

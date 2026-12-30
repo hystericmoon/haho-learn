@@ -4,23 +4,23 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Clean monochrome adaptive icon silhouette (open book + sparkle) for Android 13+ themed icons -->
+    <!-- One-colour icon for Android 13+ themed icons: peci, ears, hair and scarf. The face stays an empty gap. -->
     <group
-        android:pivotX="54"
-        android:pivotY="54"
-        android:scaleX="0.62"
-        android:scaleY="0.62">
-        <!-- Left page -->
+        android:scaleX="0.2688"
+        android:scaleY="0.2688"
+        android:translateX="54"
+        android:translateY="126.48">
         <path
             android:fillColor="#FF000000"
-            android:pathData="M24,38 C24,34 27,31 31,31 L50,31 C52.2,31 53.5,32.4 53.5,34.5 L53.5,73 C53.5,74.8 52,76 50.2,75.5 C44,73.5 34,73.5 27.5,75.2 C25.5,75.7 24,74.3 24,72.2 Z" />
-        <!-- Right page -->
+            android:pathData="M-104 -280C-106 -332 -92 -366 -62 -368H62C92 -366 106 -332 104 -280C70 -270 -70 -270 -104 -280Z" />
         <path
             android:fillColor="#FF000000"
-            android:pathData="M84,38 C84,34 81,31 77,31 L58,31 C55.8,31 54.5,32.4 54.5,34.5 L54.5,73 C54.5,74.8 56,76 57.8,75.5 C64,73.5 74,73.5 80.5,75.2 C82.5,75.7 84,74.3 84,72.2 Z" />
-        <!-- Top 4-point learning sparkle -->
+            android:pathData="M-98 -276H-80V-245H-90C-95 -249 -98 -254 -98 -262ZM98 -276H80V-245H90C95 -249 98 -254 98 -262Z" />
         <path
             android:fillColor="#FF000000"
-            android:pathData="M54,14 L56.8,21.2 L64,24 L56.8,26.8 L54,34 L51.2,26.8 L44,24 L51.2,21.2 Z" />
+            android:pathData="M-101 -279A17 17 0 0 0 -101 -245ZM101 -279A17 17 0 0 1 101 -245Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M-66 -240H66A20 20 0 0 1 66 -200H-66A20 20 0 0 1 -66 -240ZM-62 -194H62A15 15 0 0 1 62 -164H-62A15 15 0 0 1 -62 -194Z" />
     </group>
 </vector>

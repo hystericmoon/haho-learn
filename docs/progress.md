@@ -3,7 +3,7 @@
 Last updated: 2026-12-30
 
 ## Next up
-0. **Dandani Teman** (branch `claude/character-customizer`, not merged, not released): owner tries it, then says yes or no to merging. After that: new app icon (owner picks), and the new flat logo in place of the old one on splash, login and the left rail.
+0. **Dandani Teman** (branch `claude/character-customizer`, not merged, not released): owner tries it, then says yes or no to merging. The new app icon and logo are in the same branch.
 1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
@@ -20,6 +20,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
   - **The Haho boy** is a 4th Teman Belajar (`PaperBuddy.HAHO_KID`, id `haho`), drawn in code from `HahoKidLook` (6 outfits, 7 scarf colours, 6 scarf patterns, 5 things to hold, 9 poses, 6 backgrounds). No new images. The boat stays the default, so nothing changes for children who already have a buddy.
   - **Studio screen** (`KidStudioScreen.kt`, `AppScreen.KID_STUDIO`): 5 tabs, live picture on every tile, each choice is saved at once and read aloud, `Urungkan` and `Acak`. Ways in: profile sheet and a card in Karyaku.
   - **Home:** he sails in `clay_hero_ship` (`HahoKidShip.kt`). For every buddy the hero now sits beside the headline on a phone held sideways and slightly lower on tablets, so it no longer covers the text.
+  - **New app icon and logo:** icon C (the boy's head, close) in every size plus a one-colour version for themed icons. `HahoLogo.kt` shows the boy beside the name from 280dp wide, otherwise the name alone. The old clay logo moved to `docs/promo/`.
   - **Storage:** `audioPrefs` `haho_look_<cloudKey>`, on the device only: not in Room, not in cloud sync.
 - 2026-12-28: Released **`v1.33 (build 36)`** to **`main` (stable)** & `content-growth` (`manifest.json` & `manifest-beta.json` aligned at `36 / "1.33"`, `voice-pack` unchanged at v15): ships Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** + auto-play on **Lanjut** + 2 paragraphs per page, and single-tap dot fixes in Drawing, Menulis, Hijaiyah, and the math scratchpad.
 - 2026-12-28: Polished **Area Orang Tua**, **Pojok Cerita**, and **drawing/tracing canvases** on `content-growth` & `main` (version unchanged at `v1.32 / build 35` — CI builds/tests without publishing a tablet release):
