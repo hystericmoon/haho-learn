@@ -2,7 +2,6 @@ package com.example.games.bolabekel
 
 import android.content.res.Resources
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.DashPathEffect
 import android.graphics.LinearGradient
@@ -13,6 +12,8 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import com.example.R
+import com.example.ui.components.SpriteCache
+import com.example.ui.components.decodeScreenPicture
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
@@ -98,42 +99,33 @@ internal class BolaBekelCourtGeometry(
 /**
  * Memory-safe bitmap cache tuned for 1–2 GB RAM Android 7 tablets:
  * - tegel floor mat baked once per (orientation, canvas dims <= 1280px)
- * - ball & seed WebP sprites decoded once at <= 192px
+ * - ball & seed WebP sprites opened once, at the size the board draws them
  */
-internal class BolaBekelArtCache(private val resources: Resources) {
+internal class BolaBekelArtCache(private val resources: Resources, private val lowRam: Boolean = false) {
     private var cachedBgLand: ImageBitmap? = null
     private var cachedBgPort: ImageBitmap? = null
     private var bakedKey: String = ""
     private var bakedCourt: ImageBitmap? = null
-    private val spriteCache = mutableMapOf<Int, ImageBitmap>()
+    private val sprites = SpriteCache(resources)
 
     fun background(isLandscape: Boolean): ImageBitmap? {
         if (isLandscape) {
             if (cachedBgLand == null) {
-                cachedBgLand = decodeSampled(R.drawable.bkl_bg_land, 1280, 800)?.asImageBitmap()
+                cachedBgLand = resources.decodeScreenPicture(R.drawable.bkl_bg_land, isPortrait = false, lowRam = lowRam)?.asImageBitmap()
             }
             return cachedBgLand
         } else {
             if (cachedBgPort == null) {
-                cachedBgPort = decodeSampled(R.drawable.bkl_bg_port, 800, 1280)?.asImageBitmap()
+                cachedBgPort = resources.decodeScreenPicture(R.drawable.bkl_bg_port, isPortrait = true, lowRam = lowRam)?.asImageBitmap()
             }
             return cachedBgPort
         }
     }
 
-    fun ballBitmap(sprite: BolaBekelBallSprite): ImageBitmap? {
-        val resId = ballResId(sprite)
-        return spriteCache.getOrPut(resId) {
-            decodeSampled(resId, 192, 192)?.asImageBitmap() ?: return null
-        }
-    }
+    /** [px]: the largest the sprite is drawn. */
+    fun ballBitmap(sprite: BolaBekelBallSprite, px: Int): ImageBitmap? = sprites.get(ballResId(sprite), px)
 
-    fun seedBitmap(sprite: BolaBekelSeedSprite): ImageBitmap? {
-        val resId = seedResId(sprite)
-        return spriteCache.getOrPut(resId) {
-            decodeSampled(resId, 160, 160)?.asImageBitmap() ?: return null
-        }
-    }
+    fun seedBitmap(sprite: BolaBekelSeedSprite, px: Int): ImageBitmap? = sprites.get(seedResId(sprite), px)
 
     fun bakedCourtBitmap(geom: BolaBekelCourtGeometry): ImageBitmap {
         val maxDim = 1280f
@@ -274,25 +266,8 @@ internal class BolaBekelArtCache(private val resources: Resources) {
         cachedBgPort = null
         bakedCourt = null
         bakedKey = ""
-        spriteCache.clear()
+        sprites.clear()
     }
-
-    private fun decodeSampled(resId: Int, reqW: Int, reqH: Int): Bitmap? = runCatching {
-        val opts = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        BitmapFactory.decodeResource(resources, resId, opts)
-        var sample = 1
-        while (opts.outHeight / sample > reqH * 2 || opts.outWidth / sample > reqW * 2) {
-            sample *= 2
-        }
-        BitmapFactory.decodeResource(
-            resources,
-            resId,
-            BitmapFactory.Options().apply {
-                inSampleSize = sample
-                inPreferredConfig = Bitmap.Config.ARGB_8888
-            }
-        )
-    }.getOrNull()
 
     companion object {
         fun ballResId(sprite: BolaBekelBallSprite): Int = when (sprite) {

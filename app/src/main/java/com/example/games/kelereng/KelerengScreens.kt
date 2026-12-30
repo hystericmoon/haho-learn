@@ -29,7 +29,6 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -38,6 +37,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 
 /** Compact accessible aim/power bar matching touch & TalkBack users (zero jargon). */
 @Composable
@@ -204,7 +204,7 @@ internal fun KelerengStartOverlay(
                     onClick = { onSelectMode(KelerengMode.LAWAN_HAHO) },
                     leading = {
                         Image(
-                            painter = painterResource(R.drawable.clay_ic_boat),
+                            painter = rememberPicture(R.drawable.clay_ic_boat),
                             contentDescription = null,
                             modifier = Modifier.size(24.dp),
                             contentScale = ContentScale.Fit
@@ -390,12 +390,12 @@ internal fun KelerengFinishedOverlay(
                         .padding(horizontal = 12.dp, vertical = 10.dp)
                 ) {
                     Image(
-                        painter = painterResource(KelerengArtCache.spriteResId(newlyUnlocked.p1Shooter)),
+                        painter = rememberPicture(KelerengArtCache.spriteResId(newlyUnlocked.p1Shooter)),
                         contentDescription = null,
                         modifier = Modifier.size(32.dp)
                     )
                     Image(
-                        painter = painterResource(KelerengArtCache.spriteResId(newlyUnlocked.p2Shooter)),
+                        painter = rememberPicture(KelerengArtCache.spriteResId(newlyUnlocked.p2Shooter)),
                         contentDescription = null,
                         modifier = Modifier.size(32.dp)
                     )
@@ -559,12 +559,12 @@ private fun MarbleSetCard(
             modifier = Modifier.alpha(if (unlocked) 1f else 0.35f)
         ) {
             Image(
-                painter = painterResource(KelerengArtCache.spriteResId(set.p1Shooter)),
+                painter = rememberPicture(KelerengArtCache.spriteResId(set.p1Shooter)),
                 contentDescription = null,
                 modifier = Modifier.size(40.dp)
             )
             Image(
-                painter = painterResource(KelerengArtCache.spriteResId(set.p2Shooter)),
+                painter = rememberPicture(KelerengArtCache.spriteResId(set.p2Shooter)),
                 contentDescription = null,
                 modifier = Modifier.size(40.dp)
             )
@@ -631,7 +631,7 @@ private fun ScoreBox(
             .padding(12.dp)
     ) {
         Image(
-            painter = painterResource(resId),
+            painter = rememberPicture(resId),
             contentDescription = null,
             modifier = Modifier.size(40.dp)
         )

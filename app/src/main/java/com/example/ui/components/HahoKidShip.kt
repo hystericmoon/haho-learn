@@ -1,8 +1,5 @@
 package com.example.ui.components
 
-import android.app.ActivityManager
-import android.content.Context
-import android.graphics.BitmapFactory
 import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
@@ -320,19 +317,16 @@ private fun DrawScope.drawLayer(image: ImageBitmap, layer: SeaLayer) {
     }) { drawImage(image) }
 }
 
-/** Loads at half size where the screen cannot show more, or where memory is scarce. */
+/** Opens a layer as large as it is drawn. */
 @Composable
 private fun rememberLayer(layer: SeaLayer, fit: Float): ImageBitmap {
     val context = LocalContext.current
     val id = layer.image
-    val need = (layer.width * fit).roundToInt()
-    return remember(id, need) {
-        val options = BitmapFactory.Options().apply { inScaled = false; inJustDecodeBounds = true }
-        BitmapFactory.decodeResource(context.resources, id, options)
-        val lowMemory = (context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager)?.isLowRamDevice == true
-        options.inSampleSize = if (lowMemory || options.outWidth >= need * 1.8f) 2 else 1
-        options.inJustDecodeBounds = false
-        BitmapFactory.decodeResource(context.resources, id, options).asImageBitmap()
+    val needW = (layer.width * fit).roundToInt()
+    val needH = (layer.height * fit).roundToInt()
+    return remember(id, needW, needH) {
+        plog(context.resources, id, needW, needH)
+        requireNotNull(context.resources.decodePicture(id, needW, needH, lowRam = context.isLowRam())).asImageBitmap()
     }
 }
 

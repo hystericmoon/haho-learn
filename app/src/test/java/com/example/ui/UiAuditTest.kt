@@ -58,6 +58,9 @@ class UiAuditTest(
         @JvmStatic
         @Parameters(name = "{0}")
         fun devices(): List<Array<Any>> = listOf(
+            arrayOf("s-phone", "w360dp-h800dp-port-xxhdpi", 1f),
+            arrayOf("s-tab2560", "w1280dp-h800dp-land-xhdpi", 1f),
+            arrayOf("s-tab3200", "w1280dp-h854dp-land-400dpi", 1f),
             arrayOf("phone-small", "w360dp-h640dp-port-hdpi", 1f),
             arrayOf("phone", "w411dp-h891dp-port-xxhdpi", 1f),
             arrayOf("phone-land", "w891dp-h411dp-land-xxhdpi", 1f),

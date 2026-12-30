@@ -30,7 +30,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -41,6 +40,8 @@ import androidx.compose.ui.unit.dp
 import com.example.games.common.MiniGameHelpAndSettingsRow
 import com.example.games.common.MiniGameHelpDialog
 import com.example.games.common.MiniGameSettingsDialog
+import com.example.ui.components.isLowRam
+import com.example.ui.components.rememberPicture
 
 private enum class BolaBekelScreen {
     START,
@@ -70,7 +71,7 @@ fun BolaBekelGame(
 ) {
     val context = LocalContext.current
     val haptic = LocalHapticFeedback.current
-    val artCache = remember(context.resources) { BolaBekelArtCache(context.resources) }
+    val artCache = remember(context.resources) { BolaBekelArtCache(context.resources, context.isLowRam()) }
     val controller = remember { BolaBekelMotionController() }
     controller.reducedMotion = reducedMotion
 
@@ -320,7 +321,7 @@ fun BolaBekelGame(
                                 text = turnPillText,
                                 leading = {
                                     Image(
-                                        painter = painterResource(BolaBekelArtCache.ballResId(localSave.selectedSet.ball)),
+                                        painter = rememberPicture(BolaBekelArtCache.ballResId(localSave.selectedSet.ball)),
                                         contentDescription = null,
                                         modifier = Modifier.size(20.dp)
                                     )
@@ -333,7 +334,7 @@ fun BolaBekelGame(
                                 lipColor = BolaBekelPalette.SelectedLip,
                                 leading = {
                                     Image(
-                                        painter = painterResource(BolaBekelArtCache.seedResId(localSave.selectedSet.seed)),
+                                        painter = rememberPicture(BolaBekelArtCache.seedResId(localSave.selectedSet.seed)),
                                         contentDescription = null,
                                         modifier = Modifier.size(18.dp)
                                     )
@@ -355,7 +356,7 @@ fun BolaBekelGame(
                             text = turnPillText,
                             leading = {
                                 Image(
-                                    painter = painterResource(BolaBekelArtCache.ballResId(localSave.selectedSet.ball)),
+                                    painter = rememberPicture(BolaBekelArtCache.ballResId(localSave.selectedSet.ball)),
                                     contentDescription = null,
                                     modifier = Modifier.size(22.dp)
                                 )
@@ -371,7 +372,7 @@ fun BolaBekelGame(
                             lipColor = BolaBekelPalette.SelectedLip,
                             leading = {
                                 Image(
-                                    painter = painterResource(BolaBekelArtCache.seedResId(localSave.selectedSet.seed)),
+                                    painter = rememberPicture(BolaBekelArtCache.seedResId(localSave.selectedSet.seed)),
                                     contentDescription = null,
                                     modifier = Modifier.size(20.dp)
                                 )

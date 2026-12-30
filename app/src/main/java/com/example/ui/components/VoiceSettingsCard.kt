@@ -57,6 +57,21 @@ fun VoiceSettingsCard(
     onPreviewVoice: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val trailingBelow = isScreenTooTightForText(420.dp)
+    val trailing: @Composable () -> Unit = {
+        ClayGlassButton(
+            text = if (isGeminiTtsLoading) "Memuat..." else "Tes Suara",
+            onClick = onPreviewVoice,
+            enabled = !isGeminiTtsLoading,
+            fillColor = ClaySunnyYellow,
+            lipColor = ClaySunnyLip,
+            textColor = ClayCocoa,
+            leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+            modifier = Modifier.testTag("preview_voice_button")
+        )
+    }
+
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -107,19 +122,10 @@ fun VoiceSettingsCard(
                             style = MaterialTheme.typography.labelSmall,
                             color = InkMuted
                         )
+                        if (trailingBelow) trailing()
                     }
                 }
-                ClayGlassButton(
-                    text = if (isGeminiTtsLoading) "Memuat..." else "Tes Suara",
-                    onClick = onPreviewVoice,
-                    enabled = !isGeminiTtsLoading,
-                    fillColor = ClaySunnyYellow,
-                    lipColor = ClaySunnyLip,
-                    textColor = ClayCocoa,
-                    leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
-                    modifier = Modifier.testTag("preview_voice_button")
-                )
+                if (!trailingBelow) trailing()
             }
 
             Row(

@@ -3,11 +3,26 @@
 Last updated: 2026-12-30
 
 ## Next up
+> **Unfinished work is on the branch `claude/everything-3d`, not on `main`.** It holds the large-text fixes (also alone in PR 25), the new 3D pictures and the sharp picture loader. Nothing of it is merged or released.
+
+**A. Finish "every picture in the new 3D style, very sharp"** (owner's request)
+   1. Loader: `ui/components/Picture.kt` loads each picture at the size it is shown. It was stopped halfway: check every raster goes through it, finish the tests, and check memory for an old tablet with 1 GB RAM. Brief: `docs/gambar-3d/brief/LOADER.md`.
+   2. Look at each game (Bola Bekel, Congklak, Dam-daman, Layangan, Kelereng, Engklek, Susun Batik) and the story screen with the new pictures, on phone and tablet. The pictures were only checked by themselves: holes, lines and pieces may not line up with what the code draws.
+   3. Story screen: the camel is gone, a 3D tumbleweed rolls instead (`StorySceneCanvas.kt`). Not seen on a screen yet.
+   4. Make the 7 backgrounds still missing: list and command in `docs/gambar-3d/README.md`.
+   5. Render Haho's pieces and the moving sea at about double size (`docs/hari-ini/`: `pieces.py`, `pack_haho.py`, `SHEET_UNIT` in the app, `cutlayers.py`).
+   6. Pojok Cerita picture (`clay_story_corner`) is a bit pale: judge it on the real screen.
+   7. Measure the app size, run the full suite and `periksa_bahasa.py`, show the owner pictures. A new version (v1.37, build 41), the merge and the release each need the owner's own yes.
+
+**B. PR 25 (large text, silent Ganti Seragam, PIN screen)** is finished: full suite 396 run, 0 failed, 18 skipped; after that one small button fix with only the PIN test run again. It can go live alone if the owner says yes.
+
+**C. hahostudio.id** shows a film of learn.hahostudio.id from before Haho was in the boat. Record it again in the `haho-studio` repo.
+
+Older items:
 0. **Haho, the only friend** (stable since `v1.35 / build 39`). Still to do:
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
    - Try it on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
    - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
-   - Later: redo the remaining clay pictures in the new 3D style.
 1. *(Physical device)* Update to **`v1.36 (build 40)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. **Beta channel:** `manifest-beta.json` on the `beta` branch still offers build 38. Point it at the newest stable version when the owner says yes (the copy on `main` is not read by the app).
@@ -16,10 +31,11 @@ Last updated: 2026-12-30
 Use this in Antigravity or AI Studio:
 
 ```
-Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Start from the newest main. Show me the "Next up" list in plain words and ask which task to do. Do not push to main or publish without my yes. Keep replies short and plain.
+Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Switch to the branch claude/everything-3d: the unfinished work is there. Continue with "Next up" part A, step 1. Do not push to main, raise the version or publish without my yes. Keep replies short and plain, and show me pictures of the real screens.
 ```
 
 ## History
+- 2026-12-30: **Everything in 3D, in progress** on `claude/everything-3d` (not merged, version unchanged): 24 stickers, 25 icons, 6 story backgrounds, the home picture and nearly all game pictures made again in the new style at higher resolution. No faces in any of them. The camel is replaced by a tumbleweed. Large-text fixes and the half-finished sharp loader are merged in. Not run as a whole yet.
 - 2026-12-30: Released **`v1.36 (build 40)`** to **`main` (stable)** with the owner's yes: the yellow logo inside the app, nothing else changed. Full suite on this version: 384 tests, 0 failures, 18 skipped (optional runs). Not tried on a real tablet.
 - 2026-12-30: The yellow logo and the low-window name went live on learn.hahostudio.id. The still pictures (first paint, and devices without 3D) had kept the old layout, so on a phone held sideways the name sat behind the buttons there. New `start-low` and `flat-low` pictures for windows up to 620 px high, made by `npm run posters`.
 - 2026-12-30: **The logo is yellow** (owner's choice):

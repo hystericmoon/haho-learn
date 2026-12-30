@@ -1,5 +1,11 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isScreenTooTightForText
+import com.example.ui.components.FitText
+import com.example.ui.components.WholeWordText
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.isLargeText
+import com.example.ui.components.isTooTightForText
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Spring
@@ -73,7 +79,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.role
@@ -103,6 +108,7 @@ import com.example.ui.components.HahoKid
 import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.isReducedMotionEnabled
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -290,17 +296,18 @@ internal fun SchoolbagTopBar(
                             .background(kidStageColor(state.activeKidLook.stage))
                             .padding(4.dp)
                     )
-                    Text(
-                        text = if (compactWidth) {
-                            "${state.activeChildName} · K${state.selectedKelas}"
-                        } else {
-                            "${state.activeChildName} · Kelas ${state.selectedKelas}"
-                        },
-                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = if (compactWidth) {
+                                "${state.activeChildName} · K${state.selectedKelas}"
+                            } else {
+                                "${state.activeChildName} · Kelas ${state.selectedKelas}"
+                            },
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1
+                        )
+                    }
                 }
             }
 
@@ -335,7 +342,7 @@ internal fun SchoolbagTopBar(
                 horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_ic_star),
+                    painter = rememberPicture(id = R.drawable.clay_ic_star),
                     contentDescription = "Total bintang",
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(24.dp)
@@ -390,7 +397,7 @@ internal fun SchoolbagTopBar(
                     horizontalArrangement = Arrangement.spacedBy(7.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_ic_lock),
+                        painter = rememberPicture(id = R.drawable.clay_ic_lock),
                         contentDescription = "Area Orang Tua",
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(22.dp)
@@ -440,7 +447,7 @@ internal fun SchoolbagSideRail(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Image(
-                    painter = painterResource(R.drawable.logo_haho_glass),
+                    painter = rememberPicture(R.drawable.logo_haho_glass),
                     contentDescription = "Haho Learn",
                     contentScale = ContentScale.FillWidth,
                     modifier = Modifier.width(if (compactRail) 66.dp else 88.dp)
@@ -624,20 +631,31 @@ private fun ClayNavTab(
         verticalArrangement = Arrangement.spacedBy(if (compact) 3.dp else 4.dp)
     ) {
         Image(
-            painter = painterResource(id = room.clayIconRes),
+            painter = rememberPicture(id = room.clayIconRes),
             contentDescription = room.label,
             contentScale = ContentScale.Fit,
-            modifier = Modifier.size(if (compact) 34.dp else 44.dp)
+            // With large text the picture gives way a little, so the whole word can be bigger.
+            modifier = Modifier.size(
+                if (isLargeText()) (if (compact) 30.dp else 40.dp) else (if (compact) 34.dp else 44.dp)
+            )
         )
-        Text(
-            text = room.label,
-            style = MaterialTheme.typography.labelSmall.copy(
-                fontWeight = if (isActive) FontWeight.ExtraBold else FontWeight.Bold
-            ),
-            color = if (isActive) ClayCocoa else InkMuted,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis
+        val labelStyle = MaterialTheme.typography.labelSmall.copy(
+            fontWeight = if (isActive) FontWeight.ExtraBold else FontWeight.Bold
         )
+        val labelColor = if (isActive) ClayCocoa else InkMuted
+        if (isLargeText()) {
+            CappedFontScale {
+                WholeWordText(text = room.label, style = labelStyle, color = labelColor, maxLines = 2)
+            }
+        } else {
+            Text(
+                text = room.label,
+                style = labelStyle,
+                color = labelColor,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
     }
 }
 
@@ -679,39 +697,53 @@ internal fun SubjectsGridRoom(
             .testTag("room_subjects"),
         verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 8.dp else 14.dp)
     ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween
-        ) {
+        val subjectTileCount = availableSubjects.size + if (state.mengajiEnabled) 1 else 0
+        val heading: @Composable (Modifier) -> Unit = { headingModifier ->
             Column(
-                modifier = Modifier.weight(1f),
+                modifier = headingModifier,
                 verticalArrangement = Arrangement.spacedBy(2.dp)
             ) {
-                Text(
+                FitText(
                     text = "Pelajaran",
                     style = (if (isPhoneLandscape) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineSmall)
                         .copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa
                 )
                 if (!isPhoneLandscape) {
-                    Text(
+                    FitText(
                         text = if (isWide) "Pilih pelajaran yang mau dipelajari" else "Pilih pelajaranmu",
                         style = MaterialTheme.typography.bodySmall,
                         color = ClayCocoa.copy(alpha = 0.72f),
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
+                        maxLines = 2
                     )
                 }
             }
-            Spacer(Modifier.width(8.dp))
-            val subjectTileCount = availableSubjects.size + if (state.mengajiEnabled) 1 else 0
+        }
+        val countPill: @Composable () -> Unit = {
             ClayGlassPill(
                 text = "Kelas ${state.selectedKelas} · $subjectTileCount Pelajaran",
                 fillColor = ClaySunnyTint,
                 lipColor = ClaySunnyTintLip,
                 textColor = ClayCocoa
             )
+        }
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            if (isTooTightForText(maxWidth, 340.dp)) {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    heading(Modifier.fillMaxWidth())
+                    countPill()
+                }
+            } else {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    heading(Modifier.weight(1f))
+                    Spacer(Modifier.width(8.dp))
+                    countPill()
+                }
+            }
         }
 
         LazyVerticalGrid(
@@ -746,20 +778,19 @@ internal fun SubjectsGridRoom(
                             verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 5.dp else 8.dp)
                         ) {
                             Image(
-                                painter = painterResource(id = subjectClayIconRes(subject)),
+                                painter = rememberPicture(id = subjectClayIconRes(subject)),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(tileIconSize)
                             )
 
-                            Text(
+                            FitText(
                                 text = subject.displayLabelFor(state.activeFase),
                                 style = (if (isPhoneLandscape) MaterialTheme.typography.titleSmall else MaterialTheme.typography.titleMedium)
                                     .copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
                                 textAlign = TextAlign.Center,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
+                                maxLines = 1
                             )
 
                             Row(
@@ -815,20 +846,19 @@ internal fun SubjectsGridRoom(
                                 verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 5.dp else 8.dp)
                             ) {
                                 Image(
-                                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                                    painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                                     contentDescription = null,
                                     contentScale = ContentScale.Fit,
                                     modifier = Modifier.size(tileIconSize)
                                 )
 
-                                Text(
+                                FitText(
                                     text = "Belajar Mengaji",
                                     style = (if (isPhoneLandscape) MaterialTheme.typography.titleSmall else MaterialTheme.typography.titleMedium)
                                         .copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa,
                                     textAlign = TextAlign.Center,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
+                                    maxLines = 1
                                 )
 
                                 Row(
@@ -1016,13 +1046,12 @@ internal fun StudioRoom(
                         modifier = Modifier.weight(1f),
                         verticalArrangement = Arrangement.spacedBy(1.dp)
                     ) {
-                        Text(
+                        FitText(
                             text = "Permainan Tradisional",
                             style = (if (isPhoneLandscape) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineSmall)
                                 .copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
+                            maxLines = 1
                         )
                         if (!isPhoneLandscape) {
                             Text(
@@ -1489,7 +1518,7 @@ internal fun StudioRoom(
                                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                                         previewIcons.getOrNull(0)?.let { res ->
                                             Image(
-                                                painter = painterResource(res),
+                                                painter = rememberPicture(res),
                                                 contentDescription = null,
                                                 contentScale = ContentScale.Crop,
                                                 modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1497,7 +1526,7 @@ internal fun StudioRoom(
                                         }
                                         previewIcons.getOrNull(1)?.let { res ->
                                             Image(
-                                                painter = painterResource(res),
+                                                painter = rememberPicture(res),
                                                 contentDescription = null,
                                                 contentScale = ContentScale.Crop,
                                                 modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1508,7 +1537,7 @@ internal fun StudioRoom(
                                         Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                                             previewIcons.getOrNull(2)?.let { res ->
                                                 Image(
-                                                    painter = painterResource(res),
+                                                    painter = rememberPicture(res),
                                                     contentDescription = null,
                                                     contentScale = ContentScale.Crop,
                                                     modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1516,7 +1545,7 @@ internal fun StudioRoom(
                                             }
                                             previewIcons.getOrNull(3)?.let { res ->
                                                 Image(
-                                                    painter = painterResource(res),
+                                                    painter = rememberPicture(res),
                                                     contentDescription = null,
                                                     contentScale = ContentScale.Crop,
                                                     modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1535,14 +1564,14 @@ internal fun StudioRoom(
                                         .border(1.dp, ClaySunnyTintLip, RoundedCornerShape(999.dp))
                                         .padding(horizontal = 14.dp, vertical = 8.dp)
                                 ) {
-                                    Text(
+                                    FitText(
                                         text = "Buka",
                                         style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                         color = ClayCocoa
                                     )
                                 }
                             }
-                            if (!isWide && !isPhoneLandscape) {
+                            if ((!isWide && !isPhoneLandscape) || isScreenTooTightForText(420.dp)) {
                                 Column(
                                     modifier = Modifier.fillMaxWidth(),
                                     verticalArrangement = Arrangement.spacedBy(10.dp)
@@ -1557,31 +1586,34 @@ internal fun StudioRoom(
                                             modifier = Modifier.weight(1f),
                                             verticalArrangement = Arrangement.spacedBy(2.dp)
                                         ) {
-                                            Text(
+                                            FitText(
                                                 text = "Permainan Tradisional",
                                                 style = MaterialTheme.typography.titleMedium.copy(
                                                     fontWeight = FontWeight.ExtraBold
                                                 ),
                                                 color = ClayCocoa,
-                                                maxLines = 2,
-                                                overflow = TextOverflow.Ellipsis
+                                                maxLines = 2
                                             )
-                                            Text(
+                                            FitText(
                                                 text = "$enabledGamesCount permainan seru",
                                                 style = MaterialTheme.typography.bodySmall,
                                                 color = ClayCocoa.copy(alpha = 0.78f),
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
+                                                maxLines = 1
                                             )
                                         }
                                     }
-                                    Row(
-                                        modifier = Modifier.fillMaxWidth(),
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        horizontalArrangement = Arrangement.SpaceBetween
-                                    ) {
+                                    if (isScreenTooTightForText(300.dp)) {
                                         PlayTicketBadge(folderBadgeState, tag = "games_folder_badge")
                                         renderOpenPill()
+                                    } else {
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            verticalAlignment = Alignment.CenterVertically,
+                                            horizontalArrangement = Arrangement.SpaceBetween
+                                        ) {
+                                            PlayTicketBadge(folderBadgeState, tag = "games_folder_badge")
+                                            renderOpenPill()
+                                        }
                                     }
                                 }
                             } else {
@@ -1595,20 +1627,18 @@ internal fun StudioRoom(
                                         modifier = Modifier.weight(1f),
                                         verticalArrangement = Arrangement.spacedBy(4.dp)
                                     ) {
-                                        Text(
+                                        FitText(
                                             text = "Permainan Tradisional",
                                             style = (if (isPhoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
                                                 .copy(fontWeight = FontWeight.ExtraBold),
                                             color = ClayCocoa,
-                                            maxLines = 2,
-                                            overflow = TextOverflow.Ellipsis
+                                            maxLines = 2
                                         )
-                                        Text(
+                                        FitText(
                                             text = "$enabledGamesCount permainan seru",
                                             style = MaterialTheme.typography.bodySmall,
                                             color = ClayCocoa.copy(alpha = 0.78f),
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
+                                            maxLines = 1
                                         )
                                         PlayTicketBadge(folderBadgeState, tag = "games_folder_badge")
                                     }
@@ -1671,7 +1701,7 @@ private fun StudioBigTile(
         ) {
             val artShape = RoundedCornerShape(if (compact) 16.dp else 22.dp)
             Image(
-                painter = painterResource(id = artworkRes),
+                painter = rememberPicture(id = artworkRes),
                 contentDescription = null,
                 contentScale = if (roundedArtwork) ContentScale.Crop else ContentScale.Fit,
                 modifier = Modifier
@@ -1692,7 +1722,7 @@ private fun StudioBigTile(
                         }
                     )
             )
-            Text(
+            FitText(
                 text = title,
                 style = (when {
                     compact -> MaterialTheme.typography.titleSmall
@@ -1703,16 +1733,14 @@ private fun StudioBigTile(
                 ),
                 color = ClayCocoa,
                 textAlign = TextAlign.Center,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis
+                maxLines = 2
             )
-            Text(
+            FitText(
                 text = description,
                 style = MaterialTheme.typography.bodySmall,
                 color = ClayCocoa.copy(alpha = 0.78f),
                 textAlign = TextAlign.Center,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis
+                maxLines = 2
             )
             if (badge != null) {
                 Spacer(Modifier.weight(1f))
@@ -1792,12 +1820,16 @@ internal fun MyStuffRoom(
                         .padding(vertical = 10.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    Text(
-                        text = label,
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = if (active) SurfaceWhite else ClayCocoa,
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = label,
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = if (active) SurfaceWhite else ClayCocoa,
+                            maxLines = 1,
+                            // Left unset at normal size, so those labels draw exactly as before.
+                            textAlign = if (isLargeText()) TextAlign.Center else null
+                        )
+                    }
                 }
             }
         }
@@ -1831,13 +1863,13 @@ internal fun MyStuffRoom(
                                 .border(2.dp, ClayGlassRim, RoundedCornerShape(20.dp))
                         ) {
                             Image(
-                                painter = painterResource(id = R.drawable.ill_scene_sawah),
+                                painter = rememberPicture(id = R.drawable.ill_scene_sawah),
                                 contentDescription = null,
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier.fillMaxSize()
                             )
                             Image(
-                                painter = painterResource(id = R.drawable.st_pinisi),
+                                painter = rememberPicture(id = R.drawable.st_pinisi),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier
@@ -1846,7 +1878,7 @@ internal fun MyStuffRoom(
                                     .size(if (isPhoneLandscape) 52.dp else 66.dp)
                             )
                             Image(
-                                painter = painterResource(id = R.drawable.st_lentera),
+                                painter = rememberPicture(id = R.drawable.st_lentera),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier
@@ -1878,12 +1910,11 @@ internal fun MyStuffRoom(
                                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa
                                 )
-                                Text(
+                                FitText(
                                     text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = ClayCocoa.copy(alpha = 0.78f),
-                                    maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis
+                                    maxLines = 2
                                 )
                                 ClayGlassPill(
                                     text = "$unlockedStamps/$totalStamps Stiker Papan Terbuka",
@@ -2003,18 +2034,17 @@ internal fun SubjectTopicDetailHeader(
         ) {
             if (clayIconRes != null) {
                 Image(
-                    painter = painterResource(id = clayIconRes),
+                    painter = rememberPicture(id = clayIconRes),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(26.dp)
                 )
             }
-            Text(
+            FitText(
                 text = subjectTitle,
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = onAccentColor,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                maxLines = 1
             )
         }
     }

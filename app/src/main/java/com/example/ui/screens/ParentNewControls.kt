@@ -1,5 +1,6 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isScreenTooTightForText
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -207,6 +208,8 @@ internal fun ContentPacksSettingsCard(
         ContentPackCatalog.inspectStatuses(context, prefs, childCloudKey)
     }
 
+    val trailingBelow = isScreenTooTightForText(420.dp)
+
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -259,28 +262,7 @@ internal fun ContentPacksSettingsCard(
                 if (idx > 0) {
                     HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.45f))
                 }
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text(
-                            text = item.spec.title,
-                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                            color = ClayCocoa
-                        )
-                        val sizeNote = if (item.localBytes > 0L) {
-                            "Tersimpan: ${ContentPackCatalog.formatBytes(item.localBytes)}"
-                        } else {
-                            "Perkiraan ukuran: ${item.spec.approxSizeLabel}"
-                        }
-                        Text(
-                            text = sizeNote,
-                            style = MaterialTheme.typography.bodySmall,
-                            color = InkMuted
-                        )
-                    }
+                val trailing: @Composable () -> Unit = {
                     when {
                         item.spec.id == ContentPackId.QURAN_JUZ30_AUDIO && item.localBytes > 0L -> {
                             Row(
@@ -328,6 +310,31 @@ internal fun ContentPacksSettingsCard(
                             )
                         }
                     }
+                }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(
+                            text = item.spec.title,
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                            color = ClayCocoa
+                        )
+                        val sizeNote = if (item.localBytes > 0L) {
+                            "Tersimpan: ${ContentPackCatalog.formatBytes(item.localBytes)}"
+                        } else {
+                            "Perkiraan ukuran: ${item.spec.approxSizeLabel}"
+                        }
+                        Text(
+                            text = sizeNote,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = InkMuted
+                        )
+                        if (trailingBelow) trailing()
+                    }
+                    if (!trailingBelow) trailing()
                 }
             }
         }

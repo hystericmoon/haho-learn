@@ -10,7 +10,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.R
@@ -33,7 +32,7 @@ fun HahoLogo(nameHeight: Dp, modifier: Modifier = Modifier, allowBoy: Boolean = 
     BoxWithConstraints(modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
         val withBoy = allowBoy && maxWidth >= BoyWideFrom
         Image(
-            painter = painterResource(if (withBoy) R.drawable.logo_haho_boy else R.drawable.logo_haho_name),
+            painter = rememberPicture(if (withBoy) R.drawable.logo_haho_boy else R.drawable.logo_haho_name),
             contentDescription = "Haho Learn",
             contentScale = ContentScale.Fit,
             modifier = if (withBoy) {

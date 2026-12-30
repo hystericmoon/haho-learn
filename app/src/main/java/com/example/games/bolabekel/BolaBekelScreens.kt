@@ -27,7 +27,6 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -35,6 +34,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 
 @Composable
 internal fun BolaBekelControlsBar(
@@ -142,7 +142,7 @@ internal fun BolaBekelStartOverlay(
             ) {
                 BklBackButton(onClick = onExit)
                 Image(
-                    painter = painterResource(R.drawable.bkl_tile),
+                    painter = rememberPicture(R.drawable.bkl_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -330,12 +330,12 @@ internal fun BolaBekelFinishedOverlay(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(BolaBekelArtCache.ballResId((newlyUnlocked ?: bekelSet).ball)),
+                    painter = rememberPicture(BolaBekelArtCache.ballResId((newlyUnlocked ?: bekelSet).ball)),
                     contentDescription = null,
                     modifier = Modifier.size(52.dp)
                 )
                 Image(
-                    painter = painterResource(BolaBekelArtCache.seedResId((newlyUnlocked ?: bekelSet).seed)),
+                    painter = rememberPicture(BolaBekelArtCache.seedResId((newlyUnlocked ?: bekelSet).seed)),
                     contentDescription = null,
                     modifier = Modifier.size(44.dp)
                 )
@@ -501,12 +501,12 @@ internal fun BolaBekelCollectionScreen(
                                 modifier = Modifier.alpha(if (unlocked) 1f else 0.4f)
                             ) {
                                 Image(
-                                    painter = painterResource(BolaBekelArtCache.ballResId(set.ball)),
+                                    painter = rememberPicture(BolaBekelArtCache.ballResId(set.ball)),
                                     contentDescription = null,
                                     modifier = Modifier.size(44.dp)
                                 )
                                 Image(
-                                    painter = painterResource(BolaBekelArtCache.seedResId(set.seed)),
+                                    painter = rememberPicture(BolaBekelArtCache.seedResId(set.seed)),
                                     contentDescription = null,
                                     modifier = Modifier.size(38.dp)
                                 )

@@ -98,14 +98,17 @@ fun MathVisualCard(
                     scale = scale
                 )
             }
-            "number_line" -> NumberLineVisual(
-                start = visual.start ?: 0,
-                end = visual.end ?: 10,
-                mark = visual.mark ?: 0,
-                jump = visual.jump,
-                revealJump = revealAnswer,
-                scale = scale
-            )
+            // Tick labels share one fixed line, so they stop growing before they run together.
+            "number_line" -> CappedFontScale {
+                NumberLineVisual(
+                    start = visual.start ?: 0,
+                    end = visual.end ?: 10,
+                    mark = visual.mark ?: 0,
+                    jump = visual.jump,
+                    revealJump = revealAnswer,
+                    scale = scale
+                )
+            }
             "clock" -> if (visual.interactive) {
                 InteractiveClockVisual(
                     initialHour = visual.hour ?: 12,
@@ -221,7 +224,7 @@ fun BaseTenBlocksVisual(
             }
         }
 
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             if (hundreds > 0) LegendChip(color = PastelLilac, label = if (revealCounts) "$hundreds ratusan" else "ratusan", scale = scale)
             if (tens > 0) LegendChip(color = PastelSky, label = if (revealCounts) "$tens puluhan" else "puluhan", scale = scale)
             if (ones > 0) LegendChip(color = PastelPeach, label = if (revealCounts) "$ones satuan" else "satuan", scale = scale)

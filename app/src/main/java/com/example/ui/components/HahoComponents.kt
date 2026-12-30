@@ -797,11 +797,13 @@ fun HahoAnswerOption(
                     ),
                 contentAlignment = Alignment.Center
             ) {
-                Text(
-                    text = letter,
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa
-                )
+                CappedFontScale {
+                    Text(
+                        text = letter,
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                }
             }
             ScriptText(
                 text = text,

@@ -1,5 +1,6 @@
 package com.example.ui.screens
 
+import com.example.ui.components.WholeWordText
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
@@ -56,15 +57,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -159,14 +157,13 @@ private fun groupsFor(tab: StudioTab, look: HahoKidLook): List<StudioGroup> = wh
 
 /**
  * "Ganti Seragam": a child dresses the Haho boy. Every pick is applied and saved at once, so leaving
- * never needs an "are you sure", and each tile says its name for children who cannot read yet.
+ * never needs an "are you sure". The studio is silent; every tile and tab keeps its name for TalkBack.
  */
 @Composable
 fun KidStudioScreen(
     look: HahoKidLook,
     childName: String,
     onLookChange: (HahoKidLook) -> Unit,
-    onSpeak: (String) -> Unit,
     onExit: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -222,10 +219,7 @@ fun KidStudioScreen(
                 StudioTabs(
                     selected = tab,
                     iconBeside = phoneLandscape,
-                    onSelect = {
-                        tabIndex = it.ordinal
-                        onSpeak(it.label)
-                    }
+                    onSelect = { tabIndex = it.ordinal }
                 )
             }
             val options: @Composable (Modifier) -> Unit = { gridModifier ->
@@ -238,7 +232,6 @@ fun KidStudioScreen(
                         onPick = { option ->
                             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                             apply(option.look)
-                            onSpeak(option.label)
                         },
                         modifier = gridModifier
                     )
@@ -429,7 +422,8 @@ private fun StudioTabs(selected: StudioTab, iconBeside: Boolean, onSelect: (Stud
                             letterSpacing = 0.sp
                         ),
                         color = content,
-                        modifier = labelModifier
+                        modifier = labelModifier,
+                        maxLines = 1
                     )
                 }
                 val icon: @Composable () -> Unit = {
@@ -593,34 +587,5 @@ private fun StudioTile(
             maxLines = 2,
             modifier = Modifier.fillMaxWidth().testTag("kid_label_${groupId}_${option.id}")
         )
-    }
-}
-
-/**
- * A short label that never cuts a word in half: when its longest word is wider than the space
- * (narrow phone with large text), the type shrinks just enough for that word to fit.
- */
-@Composable
-private fun WholeWordText(
-    text: String,
-    style: TextStyle,
-    color: androidx.compose.ui.graphics.Color,
-    modifier: Modifier = Modifier,
-    maxLines: Int = 1
-) {
-    val measurer = rememberTextMeasurer()
-    val density = LocalDensity.current
-    androidx.compose.ui.layout.SubcomposeLayout(modifier) { constraints ->
-        val words = if (maxLines == 1) listOf(text) else text.split(" ")
-        val widest = words.maxOf { measurer.measure(it, style, softWrap = false, density = density).size.width }
-        val fitted = if (constraints.hasBoundedWidth && widest > constraints.maxWidth) {
-            style.copy(fontSize = style.fontSize * (constraints.maxWidth * 0.96f / widest))
-        } else {
-            style
-        }
-        val placeable = subcompose(Unit) {
-            Text(text = text, style = fitted, color = color, textAlign = TextAlign.Center, maxLines = maxLines)
-        }.first().measure(constraints)
-        layout(placeable.width, placeable.height) { placeable.place(0, 0) }
     }
 }

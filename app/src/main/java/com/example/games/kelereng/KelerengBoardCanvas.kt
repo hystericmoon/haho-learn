@@ -283,9 +283,11 @@ internal fun KelerengBoardCanvas(
         }
         val courtBmp = remember(geom) { artCache.bakedCourtBitmap(geom) }
 
-        val p1Bmp = remember(marbleSet) { artCache.marbleBitmap(marbleSet.p1Shooter) }
-        val p2Bmp = remember(marbleSet) { artCache.marbleBitmap(marbleSet.p2Shooter) }
-        val targetBmps = remember(marbleSet) { marbleSet.targets.map { artCache.marbleBitmap(it) } }
+        // Every marble is opened for the shooter's size, the largest there is.
+        val marblePx = (geom.worldRadiusToPx(KelerengEngine.SHOOTER_RADIUS) * 2.16f).roundToInt()
+        val p1Bmp = remember(marbleSet, marblePx) { artCache.marbleBitmap(marbleSet.p1Shooter, marblePx) }
+        val p2Bmp = remember(marbleSet, marblePx) { artCache.marbleBitmap(marbleSet.p2Shooter, marblePx) }
+        val targetBmps = remember(marbleSet, marblePx) { marbleSet.targets.map { artCache.marbleBitmap(it, marblePx) } }
 
         val shooterScreenPos = geom.worldToScreen(state.shooter.x, state.shooter.y)
         val grabRadius = (geom.worldRadiusToPx(KelerengEngine.SHOOTER_RADIUS) * 3.0f).coerceAtLeast(with(density) { 54.dp.toPx() })

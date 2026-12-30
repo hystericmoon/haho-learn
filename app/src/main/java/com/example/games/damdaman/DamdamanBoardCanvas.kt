@@ -261,8 +261,10 @@ internal fun DamdamanBoardCanvas(
             DamdamanBoardGeometry(state.boardSize, isLandscape, wPx, hPx)
         }
         val boardBmp = remember(geom) { artCache.bakedBoardBitmap(geom) }
-        val p1Bmp = remember(pieceSet) { artCache.pieceBitmapFor(pieceSet, DamdamanPlayer.PEMAIN_1) }
-        val p2Bmp = remember(pieceSet) { artCache.pieceBitmapFor(pieceSet, DamdamanPlayer.PEMAIN_2) }
+        // A lifted piece is a tenth larger than one at rest.
+        val piecePx = (geom.pieceRadius * 1.1f * 2.15f).roundToInt()
+        val p1Bmp = remember(pieceSet, piecePx) { artCache.pieceBitmapFor(pieceSet, DamdamanPlayer.PEMAIN_1, piecePx) }
+        val p2Bmp = remember(pieceSet, piecePx) { artCache.pieceBitmapFor(pieceSet, DamdamanPlayer.PEMAIN_2, piecePx) }
 
         val pointerModifier = if (interactive) {
             Modifier.pointerInput(geom, state, selectedNode) {

@@ -1,5 +1,6 @@
 package com.example.ui.screens
 
+import com.example.ui.components.FitText
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -373,7 +374,7 @@ private fun StoryLibraryView(
                             )
                         }
                         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                            Text(
+                            FitText(
                                 text = story.title,
                                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
@@ -477,7 +478,7 @@ private fun StoryReaderView(
                 onClick = onBackToLibrary
             )
             Column(modifier = Modifier.weight(1f)) {
-                Text(
+                FitText(
                     text = story.title,
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,

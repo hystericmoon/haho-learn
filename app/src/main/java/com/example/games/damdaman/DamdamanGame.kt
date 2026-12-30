@@ -30,7 +30,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -41,6 +40,8 @@ import com.example.R
 import com.example.games.common.MiniGameHelpAndSettingsRow
 import com.example.games.common.MiniGameHelpDialog
 import com.example.games.common.MiniGameSettingsDialog
+import com.example.ui.components.isLowRam
+import com.example.ui.components.rememberPicture
 import kotlinx.coroutines.delay
 
 private enum class DamdamanScreen {
@@ -71,7 +72,7 @@ fun DamdamanGame(
 ) {
     val context = LocalContext.current
     val haptic = LocalHapticFeedback.current
-    val artCache = remember(context.resources) { DamdamanArtCache(context.resources) }
+    val artCache = remember(context.resources) { DamdamanArtCache(context.resources, context.isLowRam()) }
     val controller = remember { DamdamanMotionController() }
     controller.reducedMotion = reducedMotion
 
@@ -296,14 +297,14 @@ fun DamdamanGame(
                                         currentState.currentTurn == DamdamanPlayer.PEMAIN_2
                                     ) {
                                         Image(
-                                            painter = painterResource(R.drawable.clay_ic_boat),
+                                            painter = rememberPicture(R.drawable.clay_ic_boat),
                                             contentDescription = null,
                                             modifier = Modifier.size(20.dp),
                                             contentScale = ContentScale.Fit
                                         )
                                     } else {
                                         Image(
-                                            painter = painterResource(
+                                            painter = rememberPicture(
                                                 DamdamanArtCache.pieceResId(localSave.selectedSet, currentState.currentTurn)
                                             ),
                                             contentDescription = null,
@@ -335,7 +336,7 @@ fun DamdamanGame(
                                     fillColor = DamdamanPalette.CreamSurface,
                                     leading = {
                                         Image(
-                                            painter = painterResource(
+                                            painter = rememberPicture(
                                                 DamdamanArtCache.pieceResId(localSave.selectedSet, DamdamanPlayer.PEMAIN_1)
                                             ),
                                             contentDescription = null,
@@ -368,14 +369,14 @@ fun DamdamanGame(
                                     currentState.currentTurn == DamdamanPlayer.PEMAIN_2
                                 ) {
                                     Image(
-                                        painter = painterResource(R.drawable.clay_ic_boat),
+                                        painter = rememberPicture(R.drawable.clay_ic_boat),
                                         contentDescription = null,
                                         modifier = Modifier.size(22.dp),
                                         contentScale = ContentScale.Fit
                                     )
                                 } else {
                                     Image(
-                                        painter = painterResource(
+                                        painter = rememberPicture(
                                             DamdamanArtCache.pieceResId(localSave.selectedSet, currentState.currentTurn)
                                         ),
                                         contentDescription = null,
@@ -411,7 +412,7 @@ fun DamdamanGame(
                                 fillColor = DamdamanPalette.CreamSurface,
                                 leading = {
                                     Image(
-                                        painter = painterResource(
+                                        painter = rememberPicture(
                                             DamdamanArtCache.pieceResId(localSave.selectedSet, DamdamanPlayer.PEMAIN_1)
                                         ),
                                         contentDescription = null,

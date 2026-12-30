@@ -58,7 +58,6 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
@@ -70,6 +69,7 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.min
@@ -103,7 +103,7 @@ internal fun CongklakStartOverlay(
         initialValue = artCache.peekCollectionThumbnail(selectedSeedSet),
         selectedSeedSet
     ) {
-        value = artCache.loadCollectionThumbnail(selectedSeedSet, 96)
+        value = artCache.loadCollectionThumbnail(selectedSeedSet)
     }
 
     BoxWithConstraints(
@@ -300,7 +300,7 @@ private fun ModeChoiceRow(
                 .testTag("cgk_mode_haho"),
             picture = {
                 Image(
-                    painter = painterResource(R.drawable.clay_ic_boat),
+                    painter = rememberPicture(R.drawable.clay_ic_boat),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(if (compact) 28.dp else 36.dp)
@@ -584,13 +584,13 @@ internal fun CongklakFinishedScreen(
         initialValue = artCache.peekCollectionThumbnail(seedSet),
         seedSet
     ) {
-        value = artCache.loadCollectionThumbnail(seedSet, 128)
+        value = artCache.loadCollectionThumbnail(seedSet)
     }
     val unlockedThumb by produceState<ImageBitmap?>(
         initialValue = newlyUnlockedSeed?.let { artCache.peekCollectionThumbnail(it) },
         newlyUnlockedSeed
     ) {
-        value = newlyUnlockedSeed?.let { artCache.loadCollectionThumbnail(it, 128) }
+        value = newlyUnlockedSeed?.let { artCache.loadCollectionThumbnail(it) }
     }
 
     Box(
@@ -790,7 +790,7 @@ private fun FinishedStoreBowl(
     ) {
         if (showBoat) {
             Image(
-                painter = painterResource(R.drawable.clay_ic_boat),
+                painter = rememberPicture(R.drawable.clay_ic_boat),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.size(30.dp)
@@ -1051,7 +1051,7 @@ private fun CollectionSeedCard(
         seedSet,
         unlocked
     ) {
-        value = if (unlocked) artCache.loadCollectionThumbnail(seedSet, 160) else null
+        value = if (unlocked) artCache.loadCollectionThumbnail(seedSet) else null
     }
 
     val statusText = when {

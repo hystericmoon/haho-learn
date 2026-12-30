@@ -1,5 +1,9 @@
 package com.example.ui.screens
 
+import com.example.ui.components.TitleWithCount
+import androidx.compose.ui.text.style.TextOverflow
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.FitText
 import com.example.ui.components.KidPose
 import com.example.ui.components.HahoFriend
 import android.Manifest
@@ -206,12 +210,15 @@ fun SpeakingPracticeScreen(
                         .padding(horizontal = 8.dp, vertical = 10.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    Text(
-                        text = "Ucap & Rekam",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = SurfaceWhite,
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = "Ucap & Rekam",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = SurfaceWhite,
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
                 Box(
                     modifier = Modifier
@@ -226,12 +233,15 @@ fun SpeakingPracticeScreen(
                         .testTag("switch_to_phonics_tab"),
                     contentAlignment = Alignment.Center
                 ) {
-                    Text(
-                        text = "Eja Suku Kata",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1
-                    )
+                    CappedFontScale {
+                        FitText(
+                            text = "Eja Suku Kata",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
+                        )
+                    }
                 }
             }
         }
@@ -262,12 +272,15 @@ fun SpeakingPracticeScreen(
                         },
                         modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin)
                     ) {
-                        Text(
-                            text = track.label,
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = if (active) SurfaceWhite else ClayCocoa,
-                            maxLines = 1
-                        )
+                        CappedFontScale {
+                            FitText(
+                                text = track.label,
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = if (active) SurfaceWhite else ClayCocoa,
+                                maxLines = 1,
+                                overflow = TextOverflow.Clip
+                            )
+                        }
                     }
                 }
             }
@@ -466,23 +479,23 @@ fun SpeakingPracticeScreen(
                     modifier = Modifier.testTag("speaking_back")
                 )
                 Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Text(
-                            text = "Eja & Rekam",
-                            style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
-                                .copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa
-                        )
-                        Text(
-                            text = "Kalimat ${currentIdx + 1}/${phrases.size}",
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkMuted
-                        )
-                    }
+                    TitleWithCount(
+                        title = {
+                            Text(
+                                text = "Eja & Rekam",
+                                style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                    .copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa
+                            )
+                        },
+                        count = {
+                            Text(
+                                text = "Kalimat ${currentIdx + 1}/${phrases.size}",
+                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = InkMuted
+                            )
+                        }
+                    )
                     ClayGlassProgressBar(
                         progress = (currentIdx + 1).toFloat() / phrases.size.coerceAtLeast(1),
                         fillColor = ClayMintGreen,
