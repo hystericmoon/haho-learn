@@ -169,7 +169,8 @@ fun MathScratchpadOverlay(
                                             fillColor = if (isSelected) ClaySunnyYellow else ClayGlassWhite,
                                             lipColor = if (isSelected) ClaySunnyLip else ClayCardLip,
                                             cornerRadius = 999.dp,
-                                            lipHeight = 3.dp
+                                            lipHeight = 3.dp,
+                                            tappable = true
                                         )
                                         .clip(CircleShape)
                                         .clickable(role = Role.Button) { selectedColor = color }
@@ -247,7 +248,8 @@ fun MathScratchpadOverlay(
                                                 fillColor = if (isSelected) ClaySunnyYellow else ClayGlassWhite,
                                                 lipColor = if (isSelected) ClaySunnyLip else ClayCardLip,
                                                 cornerRadius = 999.dp,
-                                                lipHeight = 3.dp
+                                                lipHeight = 3.dp,
+                                                tappable = true
                                             )
                                             .clip(CircleShape)
                                             .clickable(role = Role.Button) { selectedColor = color }

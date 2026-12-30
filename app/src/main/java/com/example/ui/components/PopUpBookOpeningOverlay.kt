@@ -4,7 +4,6 @@ import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -13,12 +12,9 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -36,16 +32,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.example.R
 import com.example.ui.theme.AquaSeafoam
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -74,14 +67,13 @@ private fun easeOutBack(x: Float): Float {
 
 /**
  * 1-second gentle pop-in opening splash (no cover doors). The card fades in,
- * the Haho Learn logo pops up, then the 3 inanimate 3D clay buddies bounce in
+ * the Haho Learn name pops up, then Haho bounces in with his hand up
  * before fading smoothly into Home. Tapping anywhere skips immediately, and
  * reduced-motion systems hold briefly (180ms) without movement.
  */
 @Composable
 fun PopUpBookOpeningOverlay(
     visible: Boolean,
-    activeBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
     onFinished: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -137,6 +129,8 @@ fun PopUpBookOpeningOverlay(
             .testTag("popup_opening_overlay")
     ) {
         val isWide = maxWidth >= 600.dp
+        // A phone on its side is too low to stack everything: Haho stands beside the name there.
+        val sideBySide = maxWidth > maxHeight && maxHeight < 560.dp
 
         // Soft sculpted pastel clay waves at bottom (zero harsh outlines)
         Canvas(
@@ -167,7 +161,7 @@ fun PopUpBookOpeningOverlay(
             drawPath(wave, color = AquaSeafoam.copy(alpha = 0.75f))
         }
 
-        // Center Clay + Glass Pop-Up Stage with the exact Haho Learn logo + all 3 real 3D clay buddies
+        // Center Clay + Glass Pop-Up Stage with the Haho Learn name and Haho himself
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -184,7 +178,7 @@ fun PopUpBookOpeningOverlay(
                 rimColor = ClayGlassRim,
                 contentPadding = PaddingValues(horizontal = if (isWide) 40.dp else 24.dp, vertical = if (isWide) 32.dp else 24.dp),
                 modifier = Modifier
-                    .widthIn(max = 520.dp)
+                    .widthIn(max = if (sideBySide) 640.dp else 520.dp)
                     .fillMaxWidth()
                     .graphicsLayer {
                         val tCard = easeOutCubic(segment(progress.value, 0f, 0.42f))
@@ -195,19 +189,11 @@ fun PopUpBookOpeningOverlay(
                         translationY = (1f - tCard) * 24f
                     }
             ) {
-                Column(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(14.dp)
-                ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_haho_logo),
-                        contentDescription = "Haho Learn",
-                        contentScale = ContentScale.Fit,
+                val nameAndTagline: @Composable () -> Unit = {
+                    HahoLogo(
+                        nameHeight = 104.dp,
+                        allowBoy = false,
                         modifier = Modifier
-                            .widthIn(max = if (isWide) 270.dp else 210.dp)
-                            .fillMaxWidth()
-                            .heightIn(max = if (isWide) 146.dp else 112.dp)
                             .graphicsLayer {
                                 val raw = segment(progress.value, 0.10f, 0.52f)
                                 val pop = easeOutBack(raw)
@@ -230,69 +216,25 @@ fun PopUpBookOpeningOverlay(
                             translationY = (1f - tSub) * 10f
                         }
                     )
-
-                    // All 3 real 3D clay + glass buddies from the approved Karakter Mainan sheet
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(if (isWide) 22.dp else 12.dp),
-                        verticalAlignment = Alignment.Bottom
-                    ) {
-                        val sideSize = if (isWide) 84.dp else 64.dp
-                        val mainSize = if (isWide) 108.dp else 82.dp
-
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_bola),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier
-                                .size(sideSize)
-                                .graphicsLayer {
-                                    val raw = segment(progress.value, 0.30f, 0.70f)
-                                    val pop = easeOutBack(raw)
-                                    alpha = (raw * 1.4f).coerceIn(0f, 1f)
-                                    val s = 0.55f + 0.45f * pop
-                                    scaleX = s
-                                    scaleY = s
-                                    translationY = (1f - pop) * 26f
-                                    rotationZ = (1f - pop) * -6f
-                                }
-                        )
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_komo),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier
-                                .size(mainSize)
-                                .graphicsLayer {
-                                    val raw = segment(progress.value, 0.40f, 0.82f)
-                                    val pop = easeOutBack(raw)
-                                    alpha = (raw * 1.4f).coerceIn(0f, 1f)
-                                    val s = 0.55f + 0.45f * pop
-                                    scaleX = s
-                                    scaleY = s
-                                    translationY = (1f - pop) * 30f
-                                }
-                        )
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_sedotan),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier
-                                .size(sideSize)
-                                .graphicsLayer {
-                                    val raw = segment(progress.value, 0.50f, 0.90f)
-                                    val pop = easeOutBack(raw)
-                                    alpha = (raw * 1.4f).coerceIn(0f, 1f)
-                                    val s = 0.55f + 0.45f * pop
-                                    scaleX = s
-                                    scaleY = s
-                                    translationY = (1f - pop) * 26f
-                                    rotationZ = (1f - pop) * 6f
-                                }
-                        )
-                    }
-
-                    Spacer(Modifier.height(2.dp))
-
+                }
+                val boy: @Composable () -> Unit = {
+                    HahoFriend(
+                        pose = KidPose.RAISE,
+                        modifier = Modifier
+                            .size(if (isWide) 190.dp else 150.dp)
+                            .testTag("popup_opening_haho")
+                            .graphicsLayer {
+                                val raw = segment(progress.value, 0.34f, 0.84f)
+                                val pop = easeOutBack(raw)
+                                alpha = (raw * 1.4f).coerceIn(0f, 1f)
+                                val s = 0.55f + 0.45f * pop
+                                scaleX = s
+                                scaleY = s
+                                translationY = (1f - pop) * 30f
+                            }
+                    )
+                }
+                val skipPill: @Composable () -> Unit = {
                     ClayGlassPill(
                         text = "Ketuk untuk langsung mulai",
                         fillColor = ClaySunnyTint,
@@ -304,6 +246,33 @@ fun PopUpBookOpeningOverlay(
                             translationY = (1f - tPill) * 8f
                         }
                     )
+                }
+                if (sideBySide) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(24.dp)
+                    ) {
+                        Column(
+                            modifier = Modifier.weight(1f),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(14.dp)
+                        ) {
+                            nameAndTagline()
+                            skipPill()
+                        }
+                        boy()
+                    }
+                } else {
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        nameAndTagline()
+                        boy()
+                        skipPill()
+                    }
                 }
             }
         }

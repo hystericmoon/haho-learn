@@ -1,7 +1,8 @@
 package com.example.ui.screens
 
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -37,9 +38,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -523,11 +522,10 @@ private fun ScenarioInteractionPane(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_komo),
-                            contentDescription = "Sahabat Komo menemani renungan",
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(64.dp)
+                        HahoFriend(
+                            pose = KidPose.THINK,
+                            contentDesc = "Sahabat Haho menemani renungan",
+                            modifier = Modifier.size(80.dp)
                         )
                         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             ClayGlassPill(
@@ -562,7 +560,7 @@ private fun ScenarioInteractionPane(
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         Text(
-                            text = "Renungan Komo: ${selectedChoice.valueNote}",
+                            text = "Renungan Haho: ${selectedChoice.valueNote}",
                             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
                             color = ClayCocoa
                         )
@@ -603,10 +601,9 @@ private fun ScenarioCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.clay_buddy_sedotan),
-                    contentDescription = "Sahabat Sedotan merayakan refleksi Pancasila",
-                    contentScale = ContentScale.Fit,
+                HahoFriend(
+                    pose = KidPose.HAPPY,
+                    contentDesc = "Haho merayakan refleksi Pancasila",
                     modifier = Modifier.size(116.dp)
                 )
                 ClayGlassPill(

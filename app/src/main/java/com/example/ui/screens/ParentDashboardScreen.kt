@@ -74,9 +74,9 @@ import com.example.ui.components.AutoUpdateCard
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
-import com.example.ui.components.PaperBuddy
 import com.example.ui.components.VoicePackCard
 import com.example.ui.components.VoiceSettingsCard
+import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.theme.ClayCardLip
@@ -110,9 +110,9 @@ fun ParentDashboardScreen(
     onChangePin: () -> Unit,
     onChangeGrade: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
+    onCreateChild: (String, Int, String, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
-    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
+    onOpenKidStudio: (() -> Unit)? = null,
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit = {},
     onToggleBainaYadaik: (Boolean) -> Unit = {},
@@ -195,12 +195,13 @@ fun ParentDashboardScreen(
         ChildProfileDialog(
             profiles = homeState.childProfiles,
             activeChildId = homeState.activeChildId,
-            activePaperBuddy = homeState.activePaperBuddy,
             onDismiss = { showProfileDialog = false },
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild,
-            onSelectPaperBuddy = onSelectPaperBuddy
+            activeKidLook = homeState.activeKidLook,
+            kidLooks = homeState.kidLooks,
+            onOpenKidStudio = onOpenKidStudio
         )
     }
 
@@ -296,7 +297,8 @@ fun ParentDashboardScreen(
                                 fillColor = ClaySkyTint,
                                 lipColor = ClaySkyTintLip,
                                 cornerRadius = HahoTokens.RadiusPill,
-                                lipHeight = 3.dp
+                                lipHeight = 3.dp,
+                                tappable = true
                             )
                             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
                             .clickable { showProfileDialog = true }
@@ -1097,7 +1099,8 @@ private fun ParentSegmentedTabBar(
                 fillColor = ClayCreamCanvas,
                 lipColor = ClayCardLip,
                 cornerRadius = HahoTokens.RadiusPill,
-                lipHeight = 3.dp
+                lipHeight = 3.dp,
+                rimColor = SoftTapEdge
             )
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp)

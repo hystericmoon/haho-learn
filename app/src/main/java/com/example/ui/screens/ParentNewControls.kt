@@ -1,6 +1,7 @@
 package com.example.ui.screens
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -43,6 +44,7 @@ import com.example.data.packs.ContentPackId
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -140,7 +142,8 @@ internal fun ScreenTimeSettingsCard(
                                 fillColor = if (selected) ClaySunnyYellow else ClayCreamCanvas,
                                 lipColor = if (selected) ClaySunnyLip else ClayCardLip,
                                 cornerRadius = 16.dp,
-                                lipHeight = 3.dp
+                                lipHeight = 3.dp,
+                                tappable = true
                             )
                             .clickable(role = Role.Button) { onSelectLimitMinutes(minutes) }
                             .padding(horizontal = 14.dp, vertical = 8.dp)
@@ -285,6 +288,7 @@ internal fun ContentPacksSettingsCard(
                                     .heightIn(min = 48.dp)
                                     .clip(RoundedCornerShape(14.dp))
                                     .background(ClayCreamCanvas)
+                                    .border(HahoTokens.OutlineHairline, SoftTapEdge, RoundedCornerShape(14.dp))
                                     .clickable(role = Role.Button) {
                                         onClearJuz30Cache()
                                         refreshTick++

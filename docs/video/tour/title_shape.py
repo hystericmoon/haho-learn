@@ -5,7 +5,7 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 from shapely.geometry import Polygon
 from shapely.affinity import affine_transform
 from shapely.ops import unary_union
-# letter boxes measured on clay_haho_logo.webp, enlarged 3 times: left, right, top, bottom
+# letter boxes measured on docs/promo/clay_haho_logo.webp, enlarged 3 times: left, right, top, bottom
 T = [('H', 385, 617, 150, 437), ('a', 643, 845, 228, 440), ('h', 873, 1072, 140, 437), ('o', 1095, 1305, 226, 441), ('L', 332, 526, 470, 757), ('e', 540, 738, 547, 761), ('a', 754, 954, 547, 759), ('r', 984, 1132, 547, 757), ('n', 1151, 1352, 547, 757)]
 K, FAT, CUSH = 6.6 / 750, .13, .3   # units per pixel, round edge of the letters, of the cushion
 f = TTFont('font/fredoka.ttf'); gs, cm = f.getGlyphSet(), f.getBestCmap()

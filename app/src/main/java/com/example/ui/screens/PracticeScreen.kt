@@ -1,5 +1,8 @@
 package com.example.ui.screens
 
+import androidx.compose.ui.platform.LocalConfiguration
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
@@ -74,7 +77,7 @@ import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.LatinFallbackLine
-import com.example.ui.components.KomoHintDialog
+import com.example.ui.components.HahoHintDialog
 import com.example.ui.components.LearnFirstIntroDialog
 import com.example.ui.components.MathScratchpadOverlay
 import com.example.ui.components.MathVisualCard
@@ -692,7 +695,7 @@ fun PracticeScreen(
         }
 
         if (state.showHint && item != null && item.hint.isNotBlank()) {
-            KomoHintDialog(
+            HahoHintDialog(
                 title = stringResource(R.string.practice_hint),
                 hint = item.hint,
                 onDismiss = onToggleHint
@@ -1506,13 +1509,10 @@ private fun SessionCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                Image(
-                    painter = painterResource(
-                        id = if (state.earnedStars >= 1) R.drawable.clay_buddy_sedotan else R.drawable.clay_buddy_komo
-                    ),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier.size(116.dp)
+                HahoFriend(
+                    pose = if (state.earnedStars >= 1) KidPose.HAPPY else KidPose.RAISE,
+                    // A phone on its side is short: a smaller Haho keeps the buttons in view.
+                    modifier = Modifier.size(if (LocalConfiguration.current.screenHeightDp < 500) 80.dp else 116.dp)
                 )
 
                 Text(

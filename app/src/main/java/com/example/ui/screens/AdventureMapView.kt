@@ -110,10 +110,6 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
-import com.example.ui.components.PaperBuddy
-import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.avatarPastelColor
 import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.theme.DisabledFill
@@ -131,7 +127,7 @@ import com.example.ui.theme.SurfaceWhite
 
 /**
  * Interactive Story Adventure Timeline ("Petualangan Nusantara").
- * Kids follow Komo along a winding illustrated stepping-stone trail across Indonesian islands,
+ * Kids follow Haho along a winding illustrated stepping-stone trail across Indonesian islands,
  * solving one fun quest at a time to unlock the next stop and earn chapter treasures!
  */
 @Composable
@@ -146,7 +142,6 @@ fun AdventureMapView(
     onStartSpacedReview: () -> Unit,
     modifier: Modifier = Modifier,
     compactHero: Boolean = false,
-    activeBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
     quickActionStrip: (@Composable () -> Unit)? = null
 ) {
     val allStops = remember(chapters) { chapters.flatMap { it.stops } }

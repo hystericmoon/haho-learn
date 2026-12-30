@@ -129,7 +129,8 @@ fun VoiceSettingsCard(
                         fillColor = ClayCreamCanvas,
                         lipColor = ClayCardLip,
                         cornerRadius = 16.dp,
-                        lipHeight = 2.dp
+                        lipHeight = 2.dp,
+                        tappable = true
                     )
                     .padding(horizontal = 14.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -155,7 +156,7 @@ fun VoiceSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Baca otomatis soal" }

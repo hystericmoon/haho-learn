@@ -62,4 +62,24 @@ class IndonesianTtsSpeakerTest {
         speaker2.speakUnits(listOf(expl1, ar))
         assertEquals(listOf(listOf(expl1.key)), clips2.played)
     }
+
+    @Test
+    fun `preview says the praise while the voice pack lacks the new preview sentence`() = runBlocking {
+        val praise = SpeechUnits.single(SpeechUnits.PRAISE, SpeechUnits.ID).single()
+        assertEquals(listOf(listOf(praise.key)), previewWith(setOf(praise.key)))
+
+        val preview = SpeechUnits.preview().single()
+        assertEquals(listOf(listOf(preview.key)), previewWith(setOf(praise.key, preview.key)))
+    }
+
+    /** previewVoice() speaks in the background, so wait for the clips to be asked for. */
+    private fun previewWith(available: Set<String>): List<List<String>> {
+        val clips = FakeClips(available)
+        val speaker = IndonesianTtsSpeaker(clips)
+        speaker.previewVoice()
+        val end = System.currentTimeMillis() + 5_000
+        while (clips.played.isEmpty() && System.currentTimeMillis() < end) Thread.sleep(10)
+        speaker.shutdown()
+        return clips.played.toList()
+    }
 }

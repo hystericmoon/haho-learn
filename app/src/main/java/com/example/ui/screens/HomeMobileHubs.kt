@@ -96,10 +96,7 @@ import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
 import com.example.ui.components.NusantaraStickerArtwork
-import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.avatarPastelColor
 import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.theme.ClayCardLip
@@ -595,14 +592,14 @@ internal fun UlangPintarBanner(
             ) {
                 Icon(
                     imageVector = Icons.Rounded.HistoryEdu,
-                    contentDescription = "Ulang Pintar",
+                    contentDescription = "Ulang Soal",
                     tint = ClayCocoa,
                     modifier = Modifier.size(20.dp)
                 )
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "Ulang Pintar • $dueCount Materi Siap Diulang",
+                    text = "Ulang Soal • $dueCount Materi Siap Diulang",
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,
                     maxLines = 1,

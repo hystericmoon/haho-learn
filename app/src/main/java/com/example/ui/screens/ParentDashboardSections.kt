@@ -92,6 +92,7 @@ import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
+import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
@@ -147,7 +148,9 @@ internal fun ParentAccordionSection(
     content: @Composable ColumnScope.() -> Unit
 ) {
     var expanded by rememberSaveable(title) { mutableStateOf(initiallyExpanded) }
-    val headerBg = if (expanded) ClayCreamCanvas.copy(alpha = 0.72f) else ClayGlassWhite
+    // Inside the card's edge and round corners, so the header never paints over them.
+    val headerShape = if (expanded) RoundedCornerShape(topStart = 21.dp, topEnd = 21.dp) else RoundedCornerShape(21.dp)
+    val headerBg = if (expanded) ClayCreamCanvas.copy(alpha = 0.72f) else Color.Transparent
 
     ClayGlassCard(
         fillColor = ClayGlassWhite,
@@ -156,6 +159,7 @@ internal fun ParentAccordionSection(
         lipHeight = 4.dp,
         contentPadding = PaddingValues(0.dp),
         showGlossStripe = false,
+        rimColor = SoftTapEdge,
         modifier = modifier.fillMaxWidth()
     ) {
         Column(modifier = Modifier.fillMaxWidth()) {
@@ -163,6 +167,8 @@ internal fun ParentAccordionSection(
                 modifier = Modifier
                     .fillMaxWidth()
                     .heightIn(min = 64.dp)
+                    .padding(HahoTokens.OutlineHairline)
+                    .clip(headerShape)
                     .background(headerBg)
                     .clickable(role = Role.Button) { expanded = !expanded }
                     .padding(horizontal = 14.dp, vertical = 12.dp)
@@ -245,6 +251,8 @@ internal fun ParentAccordionSection(
                     Column(
                         modifier = Modifier
                             .fillMaxWidth()
+                            .padding(start = HahoTokens.OutlineHairline, end = HahoTokens.OutlineHairline, bottom = HahoTokens.OutlineHairline)
+                            .clip(RoundedCornerShape(bottomStart = 21.dp, bottomEnd = 21.dp))
                             .background(ClayCreamCanvas.copy(alpha = 0.45f))
                             .padding(12.dp),
                         verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -838,6 +846,7 @@ internal fun ExtraSubjectsSpotlightCard(
                             .heightIn(min = HahoTokens.TouchTargetMin)
                             .clip(RoundedCornerShape(14.dp))
                             .background(ClayGlassWhite.copy(alpha = 0.72f))
+                            .border(HahoTokens.OutlineHairline, SoftTapEdge, RoundedCornerShape(14.dp))
                             .clickable { showPaiTopics = !showPaiTopics }
                             .padding(horizontal = 12.dp, vertical = 8.dp)
                             .testTag("toggle_pai_topics_preview"),
@@ -921,7 +930,8 @@ internal fun ExtraSubjectsSpotlightCard(
                         fillColor = if (bainaYadaikEnabled) ClayMintTint else ClayCreamCanvas,
                         lipColor = if (bainaYadaikEnabled) ClayMintTintLip else ClayCardLip,
                         cornerRadius = 18.dp,
-                        lipHeight = 3.dp
+                        lipHeight = 3.dp,
+                        tappable = true
                     )
                     .padding(horizontal = 12.dp, vertical = 10.dp),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -957,7 +967,7 @@ internal fun ExtraSubjectsSpotlightCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan Bahasa Arab Baina Yadaik" }
@@ -973,7 +983,8 @@ internal fun ExtraSubjectsSpotlightCard(
                         fillColor = if (arabicEnabled) ClayAmberTint else ClayCreamCanvas,
                         lipColor = if (arabicEnabled) ClayAmberTintLip else ClayCardLip,
                         cornerRadius = 18.dp,
-                        lipHeight = 3.dp
+                        lipHeight = 3.dp,
+                        tappable = true
                     )
                     .padding(horizontal = 12.dp, vertical = 10.dp),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -1005,7 +1016,7 @@ internal fun ExtraSubjectsSpotlightCard(
                         checkedTrackColor = PeriwinkleBlue,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan Bahasa Arab" }
@@ -1057,7 +1068,7 @@ internal fun ExtraSubjectsSpotlightCard(
                         checkedTrackColor = com.example.ui.theme.ClaySakuraAccent,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan Bahasa Jepang" }
@@ -1073,7 +1084,8 @@ internal fun ExtraSubjectsSpotlightCard(
                         fillColor = if (mengajiEnabled) ClayMintTint else ClayCreamCanvas,
                         lipColor = if (mengajiEnabled) ClaySunnyLip else ClayCardLip,
                         cornerRadius = 18.dp,
-                        lipHeight = 3.dp
+                        lipHeight = 3.dp,
+                        tappable = true
                     )
                     .padding(horizontal = 12.dp, vertical = 10.dp),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -1109,7 +1121,7 @@ internal fun ExtraSubjectsSpotlightCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan Mengaji" }
@@ -1235,7 +1247,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Susun Batik" }
@@ -1279,7 +1291,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Congklak" }
@@ -1323,7 +1335,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Engklek" }
@@ -1367,7 +1379,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Layangan" }
@@ -1411,7 +1423,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Dam-daman" }
@@ -1455,7 +1467,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Kelereng" }
@@ -1500,7 +1512,7 @@ internal fun SusunBatikSettingsCard(
                         checkedTrackColor = ForestTeal,
                         uncheckedThumbColor = ClayCocoa,
                         uncheckedTrackColor = ClayGlassWhite,
-                        uncheckedBorderColor = ClayCardLip
+                        uncheckedBorderColor = SoftTapEdge
                     ),
                     modifier = Modifier
                         .semantics { contentDescription = "Aktifkan permainan Bola Bekel" }
@@ -1547,7 +1559,7 @@ internal fun SusunBatikSettingsCard(
                             checkedTrackColor = ForestTeal,
                             uncheckedThumbColor = ClayCocoa,
                             uncheckedTrackColor = ClayGlassWhite,
-                            uncheckedBorderColor = ClayCardLip
+                            uncheckedBorderColor = SoftTapEdge
                         ),
                         modifier = Modifier
                             .semantics { contentDescription = "Aktifkan Main Bebas tanpa tiket" }
@@ -1577,7 +1589,7 @@ internal fun SusunBatikSettingsCard(
                                 .heightIn(min = 52.dp)
                                 .clip(shape)
                                 .background(if (selected) ClayMintGreen else ClayCreamCanvas)
-                                .border(if (selected) 2.dp else 1.dp, if (selected) ClayCocoa else ClayCardLip, shape)
+                                .border(if (selected) 2.dp else 1.dp, if (selected) ClayCocoa else SoftTapEdge, shape)
                                 .selectable(
                                     selected = selected,
                                     onClick = { onSelectLimit(limit) },
@@ -1808,7 +1820,8 @@ internal fun UpcomingTopicsCard(
                                         fillColor = if (isPinned) ClaySkyTint else ClayCreamCanvas,
                                         lipColor = if (isPinned) ClaySkyTintLip else ClayCardLip,
                                         cornerRadius = 24.dp,
-                                        lipHeight = 3.dp
+                                        lipHeight = 3.dp,
+                                        tappable = true
                                     )
                                     .clip(CircleShape)
                                     .clickable { onTogglePin(item.topic.id) }
@@ -2277,7 +2290,7 @@ internal fun CloudSyncAccountCard(
                 )
             } else {
                 Text(
-                    text = "Catatan belajar, bintang, stiker, dan jadwal Ulang Pintar otomatis tersimpan di akun Google ini agar sama di ponsel maupun tablet.",
+                    text = "Catatan belajar, bintang, stiker, dan jadwal Ulang Soal otomatis tersimpan di akun Google ini agar sama di ponsel maupun tablet.",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkMuted
                 )

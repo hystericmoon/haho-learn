@@ -62,6 +62,7 @@ import com.example.ui.screens.CreateReflectScreen
 import com.example.ui.screens.FlashcardScreen
 import com.example.ui.screens.GradePickerScreen
 import com.example.ui.screens.HomeScreen
+import com.example.ui.screens.KidStudioScreen
 import com.example.ui.screens.MengajiScreen
 import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.ParentPinGateScreen
@@ -343,7 +344,8 @@ internal fun HahoAppContent(
     }
 
     androidx.compose.runtime.CompositionLocalProvider(
-        com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing
+        com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing,
+        com.example.ui.components.LocalHahoLook provides homeState.activeKidLook
     ) {
     Box(modifier = Modifier.fillMaxSize()) {
         when (homeState.screen) {
@@ -383,7 +385,7 @@ internal fun HahoAppContent(
                     onSpeakAdventureStory = viewModel::speakAdventureStory,
                     onStartSpacedReview = viewModel::startSpacedRepetitionReview,
                     onStartDailyMission = viewModel::startDailyMission,
-                    onStartMistakeReview = viewModel::startMistakePocketReview,
+                    onStartReview = viewModel::startReview,
                     onOpenFlashcards = viewModel::openFlashcards,
                     onOpenTracing = viewModel::openTracing,
                     onOpenSpeaking = viewModel::openSpeaking,
@@ -411,7 +413,7 @@ internal fun HahoAppContent(
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
-                    onSelectPaperBuddy = viewModel::setActivePaperBuddy,
+                    onOpenKidStudio = viewModel::openKidStudio,
                     onSelectHomeRoom = viewModel::selectHomeRoom
                 )
             }
@@ -672,6 +674,16 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.KID_STUDIO -> {
+                KidStudioScreen(
+                    look = homeState.activeKidLook,
+                    childName = homeState.activeChildName,
+                    onLookChange = viewModel::setKidLook,
+                    onSpeak = viewModel::speakUiText,
+                    onExit = viewModel::exitActivity
+                )
+            }
+
             AppScreen.PARENT_PIN_GATE -> {
                 ParentPinGateScreen(
                     state = parentState,
@@ -696,7 +708,7 @@ internal fun HahoAppContent(
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
-                    onSelectPaperBuddy = viewModel::setActivePaperBuddy,
+                    onOpenKidStudio = viewModel::openKidStudio,
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
                     onToggleArabic = viewModel::setArabicEnabled,
                     onToggleBainaYadaik = viewModel::setBainaYadaikEnabled,
@@ -804,7 +816,6 @@ internal fun HahoAppContent(
 
         PopUpBookOpeningOverlay(
             visible = showBookOpening,
-            activeBuddy = homeState.activePaperBuddy,
             onFinished = { showBookOpening = false }
         )
     }

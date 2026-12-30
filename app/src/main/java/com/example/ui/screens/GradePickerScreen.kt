@@ -1,7 +1,8 @@
 package com.example.ui.screens
 
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -16,7 +17,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -47,17 +47,16 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.SchoolType
+import com.example.ui.components.HahoLogo
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
@@ -267,21 +266,17 @@ private fun WelcomeHeroCard(
                 )
             }
 
-            Image(
-                painter = painterResource(id = R.drawable.clay_haho_logo),
-                contentDescription = "Haho Learn",
-                contentScale = ContentScale.Fit,
-                modifier = Modifier
-                    .widthIn(max = if (compact) 168.dp else 210.dp)
-                    .fillMaxWidth()
-                    .heightIn(max = if (compact) 90.dp else 112.dp)
+            // Kept narrow on purpose: Haho stands right below, so the name stands alone here
+            HahoLogo(
+                nameHeight = if (compact) 78.dp else 100.dp,
+                modifier = Modifier.widthIn(max = 210.dp),
+                allowBoy = false
             )
 
-            Image(
-                painter = painterResource(id = R.drawable.clay_buddy_komo),
-                contentDescription = stringResource(R.string.cd_komo_mascot),
-                contentScale = ContentScale.Fit,
-                modifier = Modifier.size(if (compact) 74.dp else 104.dp)
+            HahoFriend(
+                pose = KidPose.RAISE,
+                contentDesc = stringResource(R.string.cd_haho),
+                modifier = Modifier.size(if (compact) 104.dp else 144.dp)
             )
 
             Text(
@@ -450,11 +445,10 @@ private fun ParentOnboardingWizard(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            Image(
-                                painter = painterResource(id = R.drawable.clay_buddy_komo),
-                                contentDescription = stringResource(R.string.cd_komo_mascot),
-                                contentScale = ContentScale.Fit,
-                                modifier = Modifier.size(40.dp)
+                            HahoFriend(
+                                pose = KidPose.RAISE,
+                                contentDesc = stringResource(R.string.cd_haho),
+                                modifier = Modifier.size(56.dp)
                             )
                             Column(
                                 modifier = Modifier.weight(1f),
@@ -563,11 +557,10 @@ private fun ParentOnboardingWizard(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_buddy_komo),
-                        contentDescription = stringResource(R.string.cd_komo_mascot),
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(if (phoneLandscape) 42.dp else 54.dp)
+                    HahoFriend(
+                        pose = KidPose.RAISE,
+                        contentDesc = stringResource(R.string.cd_haho),
+                        modifier = Modifier.size(if (phoneLandscape) 56.dp else 72.dp)
                     )
                     Column(
                         modifier = Modifier.weight(1f),

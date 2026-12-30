@@ -253,7 +253,7 @@ class PhoneLabelFitTest(private val width: String, private val qualifiers: Strin
                     parentState = parent.copy(selectedTab = tab),
                     decodeStrokes = repo::decodeStrokes,
                     onExitToChild = {}, onChangePin = {}, onChangeGrade = {}, onSwitchChild = {},
-                    onCreateChild = { _, _, _, _, _ -> }, onDeleteChild = {}, onTogglePaiApproved = {},
+                    onCreateChild = { _, _, _, _ -> }, onDeleteChild = {}, onTogglePaiApproved = {},
                     onToggleAutoUpdate = {}, onSaveUpdateManifestUrl = {}, onCheckUpdatesNow = {},
                     onResetContentOverlays = {}, onToggleAutoRead = {}, onToggleGeminiTts = {},
                     onSelectGeminiVoice = {}, onSelectSpeechRate = {}, onSelectVoice = {},

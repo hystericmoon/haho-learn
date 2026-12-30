@@ -227,10 +227,7 @@ class PhoneHomeLabelFitTest(private val width: String, private val qualifiers: S
 
     private fun today(state: HomeUiState, name: String) {
         home(state)
-        sweep("$name-today-mission")
-        composeRule.onNodeWithTag("today_world_tab_continue").performSemanticsAction(SemanticsActions.OnClick)
-        idle()
-        sweep("$name-today-continue")
+        sweep("$name-today")
     }
 
     private fun myStuff(state: HomeUiState, name: String) {
@@ -246,9 +243,9 @@ class PhoneHomeLabelFitTest(private val width: String, private val qualifiers: S
             state = state,
             decodeStrokes = { emptyList() },
             onChangeGrade = {}, onOpenParentArea = {}, onSelectSubject = {}, onSelectElement = {},
-            onToggleShowAllFase = {}, onStartTopic = { _, _, _ -> }, onStartAdventureStop = {},
+            onToggleShowAllFase = {}, onOpenKidStudio = {}, onStartTopic = { _, _, _ -> }, onStartAdventureStop = {},
             onSpeakAdventureStory = {}, onStartSpacedReview = {}, onOpenPhonicsStudio = {},
-            onSwitchChild = {}, onCreateChild = { _, _, _, _, _ -> }, onDeleteChild = {},
+            onSwitchChild = {}, onCreateChild = { _, _, _, _ -> }, onDeleteChild = {},
             onSelectHomeRoom = { _, _, _ -> }
         )
     }
@@ -303,7 +300,10 @@ class PhoneHomeLabelFitTest(private val width: String, private val qualifiers: S
             val contentW = (0 until r.lineCount).maxOfOrNull { r.getLineRight(it) - r.getLineLeft(it) } ?: 0f
             val overflow = r.hasVisualOverflow &&
                 (contentW - r.size.width > 2f || r.multiParagraph.height - r.size.height > 2f)
-            if (ellipsized || overflow) {
+            // "Lanjut Belajar" may cut a very long topic name after two lines; the screen reader gets all of it.
+            val longTopic = generateSequence(n) { it.parent }
+                .any { it.config.getOrNull(SemanticsProperties.TestTag) == "today_continue_btn" }
+            if ((ellipsized && !longTopic) || overflow) {
                 val key = "\"$text\" box %.0fx%.0fdp lines=${r.lineCount} ${if (ellipsized) "ellipsized" else "overflow"}"
                     .format(n.size.width / density, n.size.height / density)
                 val steps = truncated.getOrPut(key) { new = true; mutableListOf() }

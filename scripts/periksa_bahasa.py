@@ -54,7 +54,7 @@ RULES: list[tuple[str, str, str, bool]] = [
     ("Campur Kode", r"\bskill\b", "Gunakan 'keterampilan' atau 'materi'.", False),
     ("Campur Kode", r"\bportofolio\b", "Gunakan 'galeri karya'.", False),
     ("Campur Kode", r"\bCloud Sync\b", "Gunakan 'Sinkronisasi Akun Google'.", False),
-    ("Campur Kode", r"\bSpaced Repetition\b", "Gunakan 'Ulang Pintar'.", False),
+    ("Campur Kode", r"\bSpaced Repetition\b", "Gunakan 'Ulang Soal'.", False),
     ("Campur Kode", r"\bReset\b", "Gunakan 'Atur Ulang'.", True),
     ("Campur Kode", r"\bUpdate\b", "Gunakan 'Pembaruan' atau 'Perbarui'.", True),
     ("Campur Kode", r"\bLevel\b", "Gunakan 'Tingkat'.", True),

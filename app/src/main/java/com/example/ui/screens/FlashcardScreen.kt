@@ -1,7 +1,8 @@
 package com.example.ui.screens
 
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -44,14 +45,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.example.R
 import com.example.data.FlashcardDeck
 import com.example.data.FlashcardItem
 import com.example.ui.components.ClayGlassButton
@@ -462,12 +460,7 @@ fun FlashcardScreen(
                                 verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp),
                                 modifier = Modifier.fillMaxWidth()
                             ) {
-                                Image(
-                                    painter = painterResource(id = R.drawable.clay_buddy_sedotan),
-                                    contentDescription = null,
-                                    contentScale = ContentScale.Fit,
-                                    modifier = Modifier.size(if (phoneLandscape) 64.dp else 92.dp)
-                                )
+                                HahoFriend(pose = KidPose.HAPPY, modifier = Modifier.size(if (phoneLandscape) 72.dp else 104.dp))
                                 Text(
                                     text = "Masyaallah, Semua Kartu Hafal!",
                                     style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),

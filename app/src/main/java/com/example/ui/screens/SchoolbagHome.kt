@@ -2,22 +2,15 @@ package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.animateColorAsState
-import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.LinearEasing
-import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
-import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
@@ -36,7 +29,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBars
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
@@ -48,8 +40,6 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.pager.HorizontalPager
-import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -57,48 +47,30 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.AutoAwesome
-import androidx.compose.material.icons.rounded.Bolt
-import androidx.compose.material.icons.rounded.Bookmark
-import androidx.compose.material.icons.rounded.CheckCircle
-import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.GridView
-import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.Map
-import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.Palette
-import androidx.compose.material.icons.rounded.People
-import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Star
-import androidx.compose.material.icons.rounded.Style
-import androidx.compose.material.icons.rounded.SystemUpdateAlt
 import androidx.compose.material.icons.rounded.WbSunny
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -112,51 +84,33 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
-import com.example.data.AdventureStop
-import com.example.data.AdventureStopStatus
-import com.example.data.CurriculumRepository
 import com.example.data.MengajiCatalog
 import com.example.data.ScrapbookCatalog
 import com.example.data.SubjectKey
 import com.example.data.SusunBatikPlayState
 import com.example.ui.components.PlayTicketBadge
 import com.example.data.model.CanvasStroke
-import com.example.data.model.CurriculumTopic
-import com.example.data.update.ApkDownloadState
-import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
-import com.example.ui.LastLearnedTopic
-import com.example.ui.UpcomingTopicItem
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassEntrance
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
-import com.example.ui.components.FiveColorStripe
-import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoProgressBar
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoPose
-import com.example.ui.components.PaperBuddy
-import com.example.ui.components.PaperCraftBuddy
+import com.example.ui.components.kidStageColor
+import com.example.ui.components.KidCrop
+import com.example.ui.components.HahoKid
+import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
-import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.components.isReducedMotionEnabled
-import com.example.ui.theme.AquaDeep
-import com.example.ui.theme.BorderWarm
-import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
-import com.example.ui.theme.ClayCoralLip
 import com.example.ui.theme.ClayCoralPink
 import com.example.ui.theme.ClayCoralTint
 import com.example.ui.theme.ClayCoralTintLip
-import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassBar
 import com.example.ui.theme.ClayGlassRim
 import com.example.ui.theme.ClayGlassRimSoft
@@ -164,13 +118,11 @@ import com.example.ui.theme.ClayGlassWhite
 import com.example.ui.theme.ClayLavenderTint
 import com.example.ui.theme.ClayLavenderTintLip
 import com.example.ui.theme.ClayMintGreen
-import com.example.ui.theme.ClayMintLip
 import com.example.ui.theme.ClayMintTint
 import com.example.ui.theme.ClayMintTintLip
 import com.example.ui.theme.ClayPeachTint
 import com.example.ui.theme.ClayPeachTintLip
 import com.example.ui.theme.ClaySkyBlue
-import com.example.ui.theme.ClaySkyLip
 import com.example.ui.theme.ClaySkyTint
 import com.example.ui.theme.ClaySkyTintLip
 import com.example.ui.theme.ClaySunnyLip
@@ -182,29 +134,8 @@ import com.example.ui.theme.ClayTealTintLip
 import com.example.ui.theme.ForestTeal
 import com.example.ui.theme.HahoTokens
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
-import kotlin.math.PI
-import kotlin.math.cos
-import kotlin.math.sin
-import com.example.ui.theme.InkBlack
 import com.example.ui.theme.InkMuted
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelLilac
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PeriwinkleBlue
-import com.example.ui.theme.StickerTintButter
-import com.example.ui.theme.StickerTintMint
-import com.example.ui.theme.StickerTintPeach
-import com.example.ui.theme.StickerTintSky
-import com.example.ui.theme.SunnyYellow
 import com.example.ui.theme.SurfaceWhite
 
 /**
@@ -327,7 +258,8 @@ internal fun SchoolbagTopBar(
                             lipHeight = 3.dp,
                             pressedOffset = profileLipOffset,
                             showGlossStripe = true,
-                            rimColor = ClayGlassRim
+                            rimColor = ClayGlassRim,
+                            tappable = true
                         )
                         .clickable(
                             interactionSource = profileInteraction,
@@ -348,11 +280,15 @@ internal fun SchoolbagTopBar(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_ic_boat),
-                        contentDescription = null,
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(30.dp)
+                    // On his stage colour: a white peci would vanish on the white pill.
+                    HahoKid(
+                        look = state.activeKidLook,
+                        crop = KidCrop.HEAD,
+                        modifier = Modifier
+                            .size(34.dp)
+                            .clip(CircleShape)
+                            .background(kidStageColor(state.activeKidLook.stage))
+                            .padding(4.dp)
                     )
                     Text(
                         text = if (compactWidth) {
@@ -383,7 +319,8 @@ internal fun SchoolbagTopBar(
                         cornerRadius = 999.dp,
                         lipHeight = 3.dp,
                         showGlossStripe = true,
-                        rimColor = ClayGlassRim
+                        rimColor = ClayGlassRim,
+                        tappable = true
                     )
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
@@ -428,7 +365,8 @@ internal fun SchoolbagTopBar(
                         lipHeight = 3.dp,
                         pressedOffset = parentLipOffset,
                         showGlossStripe = true,
-                        rimColor = ClayGlassRim
+                        rimColor = ClayGlassRim,
+                        tappable = true
                     )
                     .clickable(
                         interactionSource = parentInteraction,
@@ -501,15 +439,11 @@ internal fun SchoolbagSideRail(
                 verticalArrangement = Arrangement.spacedBy(if (compactRail) 6.dp else 12.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                // Official 3D Clay Haho Learn logo matching Login, Splash & Grade Picker
                 Image(
-                    painter = painterResource(id = R.drawable.clay_haho_logo),
+                    painter = painterResource(R.drawable.logo_haho_glass),
                     contentDescription = "Haho Learn",
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 4.dp, vertical = 2.dp)
-                        .height(if (compactRail) 36.dp else 48.dp)
+                    contentScale = ContentScale.FillWidth,
+                    modifier = Modifier.width(if (compactRail) 66.dp else 88.dp)
                 )
                 SchoolbagRoom.entries.forEach { room ->
                     ClayNavTab(
@@ -703,1491 +637,6 @@ private fun ClayNavTab(
             color = if (isActive) ClayCocoa else InkMuted,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis
-        )
-    }
-}
-
-/**
- * ROOM 1: "Hari Ini" — Option 3 True Edge-to-Edge Full-Screen 3D Clay World
- * with ONE shared ambient animation clock (ocean shimmer, drifting clouds, bobbing ship/buddy)
- * + HorizontalPager swipe + floating 2-pill world switcher (Tab S2 safe, zero blur).
- */
-@Composable
-internal fun TodayRoom(
-    state: HomeUiState,
-    isWide: Boolean,
-    unlockedStickerCount: Int,
-    onStartDailyMission: () -> Unit,
-    onStartMistakeReview: () -> Unit,
-    onStartSpacedReview: () -> Unit,
-    onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit,
-    onStartAdventureStop: (AdventureStop) -> Unit,
-    onResumeLastTopic: (LastLearnedTopic) -> Unit = {},
-    onDownloadAndInstallUpdate: () -> Unit = {},
-    onOpenAdventureMap: () -> Unit,
-    onGoToMyStuff: () -> Unit,
-    modifier: Modifier = Modifier,
-    isPhoneLandscape: Boolean = false
-) {
-    val activeStop = state.adventureChapters
-        .flatMap { it.stops }
-        .firstOrNull { it.status == AdventureStopStatus.CURRENT }
-        ?: state.adventureChapters.flatMap { it.stops }.lastOrNull()
-    val allStops = state.adventureChapters.flatMap { it.stops }
-    val completedStops = allStops.count { it.status == AdventureStopStatus.COMPLETED }
-    val totalStickers = CurriculumRepository.STICKER_CATALOG.size
-
-    val reducedMotion = isReducedMotionEnabled()
-    val pagerState = rememberPagerState(initialPage = 0, pageCount = { 2 })
-    val scope = rememberCoroutineScope()
-    val pageProgress by remember {
-        derivedStateOf {
-            (pagerState.currentPage + pagerState.currentPageOffsetFraction).coerceIn(0f, 1f)
-        }
-    }
-
-    // Shared ambient animation clocks: calm ocean bob, very slow right-to-left clouds, gentle paper planes
-    val wavePhase: Float
-    val cloudSlowA: Float
-    val cloudSlowB: Float
-    val planeL2R: Float
-    val planeR2L: Float
-    val planeDistantL2R: Float
-    if (!reducedMotion) {
-        val infinite = rememberInfiniteTransition(label = "clay_world_clock")
-        wavePhase = infinite.animateFloat(
-            initialValue = 0f,
-            targetValue = 1f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 5400, easing = LinearEasing),
-                repeatMode = RepeatMode.Restart
-            ),
-            label = "world_wave_phase"
-        ).value
-        cloudSlowA = infinite.animateFloat(
-            initialValue = 0f,
-            targetValue = 1f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 44_000, easing = LinearEasing),
-                repeatMode = RepeatMode.Restart
-            ),
-            label = "world_cloud_slow_a"
-        ).value
-        cloudSlowB = infinite.animateFloat(
-            initialValue = 0f,
-            targetValue = 1f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 62_000, easing = LinearEasing),
-                repeatMode = RepeatMode.Restart
-            ),
-            label = "world_cloud_slow_b"
-        ).value
-        planeL2R = infinite.animateFloat(
-            initialValue = 0f,
-            targetValue = 1f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 19_000, easing = LinearEasing),
-                repeatMode = RepeatMode.Restart
-            ),
-            label = "world_plane_l2r"
-        ).value
-        planeR2L = infinite.animateFloat(
-            initialValue = 0f,
-            targetValue = 1f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 24_000, easing = LinearEasing),
-                repeatMode = RepeatMode.Restart
-            ),
-            label = "world_plane_r2l"
-        ).value
-        planeDistantL2R = infinite.animateFloat(
-            initialValue = 0f,
-            targetValue = 1f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 29_000, easing = LinearEasing),
-                repeatMode = RepeatMode.Restart
-            ),
-            label = "world_plane_distant_l2r"
-        ).value
-    } else {
-        wavePhase = 0f
-        cloudSlowA = 0.28f
-        cloudSlowB = 0.72f
-        planeL2R = 0.26f
-        planeR2L = 0.68f
-        planeDistantL2R = 0.56f
-    }
-
-    val waveAngle = wavePhase * 2.0 * PI
-    val waveSwayPx = (sin(waveAngle) * 4.5).toFloat()
-    val boatBobPx = (sin(waveAngle) * 7.5).toFloat()
-    val boatTiltDeg = (cos(waveAngle) * 2.1).toFloat()
-
-    // Top clearance for floating translucent SchoolbagTopBar
-    val topBarClearance = when {
-        isPhoneLandscape -> 62.dp
-        isWide -> 74.dp
-        else -> 72.dp
-    }
-    // Bottom clearance for floating frosted-glass dock on phone/portrait
-    val bottomDockClearance = when {
-        isPhoneLandscape -> 12.dp
-        isWide -> 20.dp
-        else -> 94.dp
-    }
-
-    // With the update banner showing, the pinned top stack outgrows the pages' fixed headline gap,
-    // so measure the stack and start the headline below it.
-    val appUpdate = state.updateStatus as? UpdateCheckResult.AppUpdateAvailable
-    var topStackHeightPx by remember { mutableIntStateOf(0) }
-    val headlineGap = if (appUpdate != null) {
-        maxOf(TODAY_HEADLINE_GAP, with(LocalDensity.current) { topStackHeightPx.toDp() } + 12.dp)
-    } else {
-        TODAY_HEADLINE_GAP
-    }
-
-    BoxWithConstraints(
-        modifier = modifier
-            .fillMaxSize()
-            .clipToBounds()
-            .background(Color(0xFFCDE9F8))
-            .testTag("room_today")
-    ) {
-        val stageWidthDp = maxWidth
-
-        // Shared seamless world backdrop: continuous sky + smooth parallax crossfade (ocean <-> study desk)
-        Image(
-            painter = painterResource(id = R.drawable.clay_world_ocean_bg),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
-            modifier = Modifier
-                .fillMaxSize()
-                .graphicsLayer {
-                    val oceanAlpha = (1f - pageProgress).coerceIn(0f, 1f)
-                    alpha = oceanAlpha
-                    scaleX = 1.06f + pageProgress * 0.03f
-                    scaleY = 1.06f + pageProgress * 0.03f
-                    translationX = (waveSwayPx - pageProgress * 34f) * density
-                }
-        )
-        Image(
-            painter = painterResource(id = R.drawable.clay_world_study_bg),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
-            modifier = Modifier
-                .fillMaxSize()
-                .graphicsLayer {
-                    val studyAlpha = pageProgress.coerceIn(0f, 1f)
-                    alpha = studyAlpha
-                    scaleX = 1.04f + (1f - studyAlpha) * 0.03f
-                    scaleY = 1.04f + (1f - studyAlpha) * 0.03f
-                    translationX = ((1f - studyAlpha) * 34f - waveSwayPx * 0.30f) * density
-                    translationY = (1f - studyAlpha) * 14f * density
-                }
-        )
-
-        // Shared sky atmosphere: 2 calm static edge clouds + 2 very slow R->L drifting clouds + tiny origami planes
-        val skyAtmosphereAlpha = (1f - pageProgress).coerceIn(0f, 1f)
-        if (skyAtmosphereAlpha > 0.01f) {
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .windowInsetsPadding(WindowInsets.statusBars)
-                    .graphicsLayer { alpha = skyAtmosphereAlpha }
-            ) {
-                val skyBaseTop = topBarClearance + if (isWide) 136.dp else 164.dp
-                val staticLeftW = if (isWide) 168.dp else 128.dp
-                val staticRightW = if (isWide) 182.dp else 138.dp
-                val driftCloud1W = if (isWide) 184.dp else 142.dp
-                val driftCloud2W = if (isWide) 132.dp else 104.dp
-
-                // Static anchor cloud hanging peacefully on the left
-                Image(
-                    painter = painterResource(id = R.drawable.clay_cloud_a),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(
-                            x = if (isWide) (-22).dp else (-36).dp,
-                            y = skyBaseTop + 6.dp
-                        )
-                        .width(staticLeftW)
-                        .graphicsLayer { alpha = 0.86f }
-                )
-
-                // Static anchor cloud hanging peacefully on the right
-                Image(
-                    painter = painterResource(id = R.drawable.clay_cloud_b),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(
-                            x = stageWidthDp - staticRightW + if (isWide) 28.dp else 36.dp,
-                            y = skyBaseTop + 26.dp
-                        )
-                        .width(staticRightW)
-                        .graphicsLayer { alpha = 0.84f }
-                )
-
-                // Slow drifting cloud 1 (right -> left across the open sky)
-                val cloud1Start = stageWidthDp + 36.dp
-                val cloud1End = -driftCloud1W - 36.dp
-                val cloud1X = cloud1Start + (cloud1End - cloud1Start) * cloudSlowA
-                Image(
-                    painter = painterResource(id = R.drawable.clay_cloud_b),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(x = cloud1X, y = skyBaseTop + 2.dp)
-                        .width(driftCloud1W)
-                        .graphicsLayer { alpha = 0.90f }
-                )
-
-                // Slow drifting cloud 2 (even slower right -> left, phase-offset so they stay naturally spaced)
-                val cloud2Progress = (cloudSlowB + 0.52f) % 1f
-                val cloud2Start = stageWidthDp + 48.dp
-                val cloud2End = -driftCloud2W - 48.dp
-                val cloud2X = cloud2Start + (cloud2End - cloud2Start) * cloud2Progress
-                Image(
-                    painter = painterResource(id = R.drawable.clay_cloud_a),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(x = cloud2X, y = skyBaseTop + if (isWide) 54.dp else 64.dp)
-                        .width(driftCloud2W)
-                        .graphicsLayer { alpha = 0.72f }
-                )
-
-                // Tiny 100%-inanimate origami paper plane 1: gliding left -> right (flipped nose-right)
-                val plane1W = if (isWide) 46.dp else 38.dp
-                val plane1Start = -plane1W - 24.dp
-                val plane1End = stageWidthDp + 24.dp
-                val plane1X = plane1Start + (plane1End - plane1Start) * planeL2R
-                val plane1WaveY = (sin(planeL2R * 4.0 * PI) * 7.0).toFloat()
-                val plane1Pitch = (cos(planeL2R * 4.0 * PI) * 4.0).toFloat()
-                Image(
-                    painter = painterResource(id = R.drawable.clay_sky_plane),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(x = plane1X, y = skyBaseTop + 14.dp + plane1WaveY.dp)
-                        .width(plane1W)
-                        .graphicsLayer {
-                            scaleX = -1f
-                            rotationZ = -plane1Pitch
-                            alpha = 0.92f
-                        }
-                )
-
-                // Tiny 100%-inanimate origami paper plane 2: gliding right -> left (nose-left)
-                val plane2W = if (isWide) 40.dp else 33.dp
-                val plane2Progress = (planeR2L + 0.45f) % 1f
-                val plane2Start = stageWidthDp + 24.dp
-                val plane2End = -plane2W - 24.dp
-                val plane2X = plane2Start + (plane2End - plane2Start) * plane2Progress
-                val plane2WaveY = (sin(plane2Progress * 4.0 * PI) * 5.5).toFloat()
-                val plane2Pitch = (cos(plane2Progress * 4.0 * PI) * 3.5).toFloat()
-                Image(
-                    painter = painterResource(id = R.drawable.clay_sky_plane),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(x = plane2X, y = skyBaseTop + if (isWide) 52.dp else 62.dp + plane2WaveY.dp)
-                        .width(plane2W)
-                        .graphicsLayer {
-                            rotationZ = plane2Pitch
-                            alpha = 0.86f
-                        }
-                )
-
-                // Distant tiny origami paper plane 3: gliding left -> right higher & smaller for depth
-                val plane3W = if (isWide) 30.dp else 24.dp
-                val plane3Progress = (planeDistantL2R + 0.72f) % 1f
-                val plane3Start = -plane3W - 20.dp
-                val plane3End = stageWidthDp + 20.dp
-                val plane3X = plane3Start + (plane3End - plane3Start) * plane3Progress
-                val plane3WaveY = (sin(plane3Progress * 4.0 * PI) * 4.0).toFloat()
-                Image(
-                    painter = painterResource(id = R.drawable.clay_sky_plane),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .offset(x = plane3X, y = skyBaseTop + if (isWide) 78.dp else 94.dp + plane3WaveY.dp)
-                        .width(plane3W)
-                        .graphicsLayer {
-                            scaleX = -1f
-                            alpha = 0.74f
-                        }
-                )
-            }
-        }
-
-        HorizontalPager(
-            state = pagerState,
-            modifier = Modifier.fillMaxSize()
-        ) { page ->
-            when (page) {
-                0 -> OceanMissionWorldPage(
-                    state = state,
-                    isWide = isWide,
-                    pageProgress = pageProgress,
-                    boatBobPx = boatBobPx,
-                    boatTiltDeg = boatTiltDeg,
-                    topClearance = topBarClearance + headlineGap,
-                    bottomClearance = bottomDockClearance,
-                    onStartDailyMission = onStartDailyMission,
-                    onStartMistakeReview = onStartMistakeReview,
-                    onStartSpacedReview = onStartSpacedReview
-                )
-
-                else -> StudyContinueWorldPage(
-                    state = state,
-                    isWide = isWide,
-                    activeStop = activeStop,
-                    pageProgress = pageProgress,
-                    boatBobPx = boatBobPx,
-                    topClearance = topBarClearance + headlineGap,
-                    bottomClearance = bottomDockClearance,
-                    onLaunchPinnedTopic = onLaunchPinnedTopic,
-                    onResumeLastTopic = onResumeLastTopic,
-                    onStartAdventureStop = onStartAdventureStop
-                )
-            }
-        }
-
-        // Floating top dashboard strip + 2-pill world switcher (pinned steady while worlds swipe)
-        Column(
-            modifier = Modifier
-                .align(Alignment.TopCenter)
-                .fillMaxWidth()
-                .windowInsetsPadding(WindowInsets.statusBars)
-                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
-                .padding(top = topBarClearance, start = 14.dp, end = 14.dp)
-                .onSizeChanged { topStackHeightPx = it.height },
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 6.dp else 8.dp)
-        ) {
-            val switcherPill: @Composable () -> Unit = {
-                Row(
-                    modifier = Modifier
-                        .clayGlassSurface(
-                            fillColor = ClayGlassWhite.copy(alpha = 0.78f),
-                            lipColor = ClayCardLip.copy(alpha = 0.65f),
-                            cornerRadius = 999.dp,
-                            lipHeight = 2.dp,
-                            showGlossStripe = false,
-                            rimColor = ClayGlassRim
-                        )
-                        .padding(4.dp),
-                    horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    WorldSwitchChip(
-                        label = "Misi Harian",
-                        selected = pagerState.currentPage == 0,
-                        onClick = {
-                            scope.launch {
-                                pagerState.animateScrollToPage(
-                                    page = 0,
-                                    animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
-                                )
-                            }
-                        },
-                        modifier = Modifier.testTag("today_world_tab_mission")
-                    )
-                    WorldSwitchChip(
-                        label = "Lanjut Belajar",
-                        selected = pagerState.currentPage == 1,
-                        onClick = {
-                            scope.launch {
-                                pagerState.animateScrollToPage(
-                                    page = 1,
-                                    animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
-                                )
-                            }
-                        },
-                        modifier = Modifier.testTag("today_world_tab_continue")
-                    )
-                }
-            }
-
-            if (isPhoneLandscape) {
-                // Single compact row on sideways phones so the boat, sky, and primary CTA have generous vertical breathing room
-                Row(
-                    modifier = Modifier.horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    switcherPill()
-                    if (state.adventureChapters.isNotEmpty()) {
-                        FloatingStatPill(
-                            label = "Peta $completedStops/${allStops.size}",
-                            clayIconRes = R.drawable.clay_peta_misi,
-                            onClick = onOpenAdventureMap,
-                            modifier = Modifier.testTag("open_adventure_map_pill")
-                        )
-                    }
-                    FloatingStatPill(
-                        label = "Stiker $unlockedStickerCount/$totalStickers",
-                        clayIconRes = R.drawable.clay_stikerku,
-                        onClick = onGoToMyStuff,
-                        modifier = Modifier.testTag("open_stickers_pill")
-                    )
-                }
-            } else {
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    if (state.adventureChapters.isNotEmpty()) {
-                        FloatingStatPill(
-                            label = "Peta $completedStops/${allStops.size}",
-                            clayIconRes = R.drawable.clay_peta_misi,
-                            onClick = onOpenAdventureMap,
-                            modifier = Modifier.testTag("open_adventure_map_pill")
-                        )
-                    }
-                    FloatingStatPill(
-                        label = "Stiker $unlockedStickerCount/$totalStickers",
-                        clayIconRes = R.drawable.clay_stikerku,
-                        onClick = onGoToMyStuff,
-                        modifier = Modifier.testTag("open_stickers_pill")
-                    )
-                }
-
-                // World Switcher Pills (tap OR swipe horizontally!)
-                switcherPill()
-            }
-
-            // Visible app update banner right on Hari Ini so parents don't miss new updates
-            if (appUpdate != null) {
-                HomeUpdateBanner(
-                    latestVersionName = appUpdate.latestVersionName,
-                    downloadState = state.apkDownloadState,
-                    onClickUpdate = onDownloadAndInstallUpdate,
-                    modifier = Modifier.widthIn(max = 420.dp)
-                )
-            }
-        }
-
-        // Decorative pagination indicator above bottom dock (page switching via top pills or swipe)
-        Row(
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .windowInsetsPadding(WindowInsets.navigationBars)
-                .padding(bottom = bottomDockClearance + 2.dp)
-                .semantics(mergeDescendants = true) {
-                    contentDescription = "Halaman ${pagerState.currentPage + 1} dari 2"
-                },
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            repeat(2) { index ->
-                val isCurrent = pagerState.currentPage == index
-                Box(
-                    modifier = Modifier
-                        .size(width = if (isCurrent) 20.dp else 8.dp, height = 8.dp)
-                        .clip(CircleShape)
-                        .background(
-                            if (isCurrent) ClayCocoa else ClayCocoa.copy(alpha = 0.28f)
-                        )
-                )
-            }
-        }
-    }
-}
-
-/** Space between the top bar and the page headline when only the pills sit there. */
-private val TODAY_HEADLINE_GAP = 136.dp
-
-@Composable
-private fun HomeUpdateBanner(
-    latestVersionName: String,
-    downloadState: ApkDownloadState,
-    onClickUpdate: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    val (label, actionLabel, clickable) = when (downloadState) {
-        is ApkDownloadState.Downloading -> {
-            val pct = if (downloadState.totalBytes > 0L) {
-                ((downloadState.bytesDownloaded * 100L) / downloadState.totalBytes).toInt().coerceIn(0, 100)
-            } else -1
-            val msg = if (pct >= 0) "Mengunduh v$latestVersionName ($pct%)..." else "Mengunduh v$latestVersionName..."
-            Triple(msg, null, false)
-        }
-        is ApkDownloadState.ReadyToInstall -> Triple("v$latestVersionName siap dipasang", "Pasang", true)
-        is ApkDownloadState.Error -> Triple("Gagal mengunduh pembaruan", "Coba Lagi", true)
-        else -> Triple("Ada versi baru v$latestVersionName", "Perbarui", true)
-    }
-
-    Row(
-        modifier = modifier
-            .fillMaxWidth()
-            .clayGlassSurface(
-                fillColor = ClaySunnyTint.copy(alpha = 0.94f),
-                lipColor = ClaySunnyTintLip,
-                cornerRadius = 18.dp,
-                lipHeight = 3.dp,
-                showGlossStripe = true,
-                rimColor = ClayGlassRim
-            )
-            .padding(start = 12.dp, end = 6.dp, top = 6.dp, bottom = 6.dp)
-            .testTag("home_update_banner"),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
-        Icon(
-            imageVector = Icons.Rounded.SystemUpdateAlt,
-            contentDescription = null,
-            tint = ClayCocoa,
-            modifier = Modifier.size(18.dp)
-        )
-        Text(
-            text = label,
-            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-            color = ClayCocoa,
-            modifier = Modifier.weight(1f)
-        )
-        if (clickable && actionLabel != null) {
-            Box(
-                modifier = Modifier
-                    .clayGlassSurface(
-                        fillColor = ClayCocoa,
-                        lipColor = ClayCocoaLip,
-                        cornerRadius = 999.dp,
-                        lipHeight = 2.dp,
-                        showGlossStripe = false
-                    )
-                    .clickable(role = Role.Button, onClick = onClickUpdate)
-                    .heightIn(min = HahoTokens.TouchTargetMin)
-                    .padding(horizontal = 16.dp, vertical = 5.dp)
-                    .testTag("home_update_button"),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(
-                    text = actionLabel,
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = SurfaceWhite
-                )
-            }
-        }
-    }
-}
-
-@Composable
-private fun ReviewStatChip(
-    label: String,
-    count: Int?,
-    fillColor: Color,
-    lipColor: Color,
-    badgeColor: Color,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    ClayGlassCard(
-        fillColor = fillColor,
-        lipColor = lipColor,
-        cornerRadius = 999.dp,
-        lipHeight = 2.dp,
-        showGlossStripe = true,
-        rimColor = ClayGlassRim,
-        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
-        onClick = onClick,
-        modifier = modifier.heightIn(min = HahoTokens.TouchTargetMin)
-    ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)
-        ) {
-            Text(
-                text = label,
-                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                color = ClayCocoa,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-            if (count != null) {
-                Box(
-                    modifier = Modifier
-                        .background(badgeColor, RoundedCornerShape(999.dp))
-                        .padding(horizontal = 7.dp, vertical = 2.dp),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Text(
-                        text = count.toString(),
-                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1
-                    )
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun FloatingStatPill(
-    label: String,
-    clayIconRes: Int,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    Row(
-        modifier = modifier
-            .heightIn(min = HahoTokens.TouchTargetMin)
-            .clayGlassSurface(
-                fillColor = ClayGlassWhite.copy(alpha = 0.84f),
-                lipColor = ClayCardLip.copy(alpha = 0.70f),
-                cornerRadius = 999.dp,
-                lipHeight = 2.dp,
-                showGlossStripe = true,
-                rimColor = ClayGlassRim
-            )
-            .clickable(role = Role.Button, onClick = onClick)
-            .padding(horizontal = 14.dp, vertical = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(6.dp)
-    ) {
-        Image(
-            painter = painterResource(id = clayIconRes),
-            contentDescription = null,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier.size(20.dp)
-        )
-        Text(
-            text = label,
-            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-            color = ClayCocoa,
-            maxLines = 1
-        )
-    }
-}
-
-@Composable
-private fun WorldSwitchChip(
-    label: String,
-    selected: Boolean,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    val bg by animateColorAsState(
-        targetValue = if (selected) ClaySunnyYellow else Color.Transparent,
-        animationSpec = tween(180),
-        label = "world_chip_bg"
-    )
-    Box(
-        modifier = modifier
-            .heightIn(min = HahoTokens.TouchTargetMin)
-            .clip(RoundedCornerShape(999.dp))
-            .background(bg)
-            .clickable(role = Role.Tab, onClick = onClick)
-            .padding(horizontal = 16.dp, vertical = 10.dp),
-        contentAlignment = Alignment.Center
-    ) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.labelMedium.copy(
-                fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.Bold
-            ),
-            color = ClayCocoa.copy(alpha = if (selected) 1f else 0.72f),
-            maxLines = 1
-        )
-    }
-}
-
-@Composable
-private fun OceanMissionWorldPage(
-    state: HomeUiState,
-    isWide: Boolean,
-    pageProgress: Float,
-    boatBobPx: Float,
-    boatTiltDeg: Float,
-    topClearance: androidx.compose.ui.unit.Dp,
-    bottomClearance: androidx.compose.ui.unit.Dp,
-    onStartDailyMission: () -> Unit,
-    onStartMistakeReview: () -> Unit,
-    onStartSpacedReview: () -> Unit
-) {
-    val done = state.dailyMissionCompletedToday
-    val reducedMotion = isReducedMotionEnabled()
-    val haptic = LocalHapticFeedback.current
-
-    var hopTick by remember { mutableIntStateOf(0) }
-    var hopping by remember { mutableStateOf(false) }
-    LaunchedEffect(hopTick) {
-        if (hopTick > 0 && !reducedMotion) {
-            hopping = true
-            delay(210)
-            hopping = false
-        }
-    }
-    val hopY by animateFloatAsState(
-        targetValue = if (hopping && !reducedMotion) -26f else 0f,
-        animationSpec = if (reducedMotion) tween(0) else spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
-        label = "ocean_buddy_hop_y"
-    )
-    val hopScale by animateFloatAsState(
-        targetValue = if (hopping && !reducedMotion) 1.09f else 1f,
-        animationSpec = if (reducedMotion) tween(0) else spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
-        label = "ocean_buddy_hop_scale"
-    )
-
-    val pageVisibility = (1f - pageProgress * 0.72f).coerceIn(0f, 1f)
-
-    Box(modifier = Modifier.fillMaxSize()) {
-        // Hero 3D sculptural clay ship (larger & high-res) bobbing naturally on the shared animated ocean
-        val boatRes = if (state.activePaperBuddy == PaperBuddy.ORIGAMI_BOAT) {
-            R.drawable.clay_hero_ship
-        } else {
-            state.activePaperBuddy.clayRes
-        }
-        Image(
-            painter = painterResource(id = boatRes),
-            contentDescription = state.activePaperBuddy.label,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier
-                .align(Alignment.Center)
-                .padding(top = if (isWide) 82.dp else 104.dp)
-                .size(if (isWide) 268.dp else 242.dp)
-                .graphicsLayer {
-                    val parallaxScale = hopScale * (1f - pageProgress * 0.08f)
-                    alpha = pageVisibility
-                    translationX = -pageProgress * 28f * density
-                    translationY = (boatBobPx + hopY + pageProgress * 12f) * density
-                    rotationZ = boatTiltDeg - pageProgress * 4f
-                    scaleX = parallaxScale
-                    scaleY = parallaxScale
-                }
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null
-                ) {
-                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                    hopTick++
-                }
-        )
-
-        // Layer 4: Foreground headline in open sky + chunky CTA above floating dock
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .windowInsetsPadding(WindowInsets.statusBars)
-                .windowInsetsPadding(WindowInsets.navigationBars)
-                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
-                .padding(
-                    top = topClearance,
-                    bottom = bottomClearance + 28.dp,
-                    start = 24.dp,
-                    end = 24.dp
-                ),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.SpaceBetween
-        ) {
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(4.dp)
-            ) {
-                Text(
-                    text = if (done) "Misi Selesai!" else "Misi Harian",
-                    style = (if (isWide) MaterialTheme.typography.displaySmall else MaterialTheme.typography.headlineLarge)
-                        .copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = if (done) {
-                        "Hebat! Misi hari ini tuntas."
-                    } else {
-                        "${com.example.data.DailyMissionEngine.TARGET_SESSION_SIZE} soal seru siap dimainkan!"
-                    },
-                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                    color = ClayCocoa.copy(alpha = 0.80f),
-                    textAlign = TextAlign.Center,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
-                if (state.dailyStreakDays > 0) {
-                    ClayGlassPill(
-                        text = "${state.dailyStreakDays} Hari Beruntun",
-                        fillColor = ClayGlassWhite.copy(alpha = 0.88f),
-                        lipColor = ClaySunnyLip.copy(alpha = 0.6f),
-                        textColor = ClayCocoa
-                    )
-                }
-            }
-
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(10.dp),
-                modifier = Modifier.widthIn(max = 360.dp).fillMaxWidth()
-            ) {
-                if (state.mistakeCount > 0 || state.dueReviewSkills.isNotEmpty()) {
-                    val showBoth = state.mistakeCount > 0 && state.dueReviewSkills.isNotEmpty()
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
-                    ) {
-                        if (state.mistakeCount > 0) {
-                            ReviewStatChip(
-                                label = if (showBoth) "Ulang Salah" else "Ulang Salah (${state.mistakeCount})",
-                                count = if (showBoth) state.mistakeCount else null,
-                                fillColor = ClayGlassWhite.copy(alpha = 0.90f),
-                                lipColor = ClayCardLip.copy(alpha = 0.72f),
-                                badgeColor = ClayCoralTint,
-                                onClick = onStartMistakeReview,
-                                modifier = Modifier
-                                    .then(if (showBoth) Modifier.weight(1f) else Modifier)
-                                    .testTag("mistake_pocket_cta")
-                            )
-                        }
-                        if (state.dueReviewSkills.isNotEmpty()) {
-                            ReviewStatChip(
-                                label = if (showBoth) "Ulang Pintar" else "Ulang Pintar (${state.dueReviewSkills.size})",
-                                count = if (showBoth) state.dueReviewSkills.size else null,
-                                fillColor = ClayGlassWhite.copy(alpha = 0.90f),
-                                lipColor = ClayCardLip.copy(alpha = 0.72f),
-                                badgeColor = ClaySunnyTint,
-                                onClick = onStartSpacedReview,
-                                modifier = Modifier
-                                    .then(if (showBoth) Modifier.weight(1f) else Modifier)
-                                    .testTag("spaced_review_cta")
-                            )
-                        }
-                    }
-                }
-                ClayGlassButton(
-                    text = if (done) "Main Lagi" else "Mulai Misi",
-                    onClick = onStartDailyMission,
-                    fillColor = ClayCocoa,
-                    lipColor = ClayCocoaLip,
-                    textColor = SurfaceWhite,
-                    height = if (isWide) 60.dp else 56.dp,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("daily_mission_cta")
-                )
-            }
-        }
-    }
-}
-
-@Composable
-private fun StudyContinueWorldPage(
-    state: HomeUiState,
-    isWide: Boolean,
-    activeStop: AdventureStop?,
-    pageProgress: Float,
-    boatBobPx: Float,
-    topClearance: androidx.compose.ui.unit.Dp,
-    bottomClearance: androidx.compose.ui.unit.Dp,
-    onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit,
-    onResumeLastTopic: (LastLearnedTopic) -> Unit,
-    onStartAdventureStop: (AdventureStop) -> Unit
-) {
-    val firstPinned = state.pinnedTopics.firstOrNull()
-    val lastLearned = state.lastLearnedTopic
-    val pinnedSession = firstPinned?.let { state.savedSessionsByTopic[it.topic.id]?.takeIf { s -> s.isValidForResume } }
-    val pinnedProgress = remember(firstPinned, state.progressByTopic, pinnedSession) {
-        val topicId = firstPinned?.topic?.id
-        val stars = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
-        when {
-            pinnedSession != null -> pinnedSession.progressFraction
-            stars > 0 -> (stars / 3f).coerceIn(0f, 1f)
-            else -> 0f
-        }
-    }
-    val stopSession = activeStop?.let { state.savedSessionsByTopic[it.topic.id]?.takeIf { s -> s.isValidForResume } }
-    val stopProgress = remember(activeStop, state.progressByTopic, stopSession) {
-        val topicId = activeStop?.topic?.id
-        val stars = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
-        when {
-            stopSession != null -> stopSession.progressFraction
-            activeStop?.status == AdventureStopStatus.COMPLETED -> 1f
-            stars > 0 -> (stars / 3f).coerceIn(0f, 1f)
-            else -> 0f
-        }
-    }
-    val activeResumeCaption = when {
-        firstPinned != null && pinnedSession != null ->
-            "Lanjut soal ${pinnedSession.currentIndex + 1} dari ${pinnedSession.items.size}"
-        firstPinned == null && lastLearned?.resumeQuestionNumber != null && lastLearned.resumeTotalQuestions != null ->
-            "Lanjut soal ${lastLearned.resumeQuestionNumber} dari ${lastLearned.resumeTotalQuestions}"
-        firstPinned == null && lastLearned == null && stopSession != null ->
-            "Lanjut soal ${stopSession.currentIndex + 1} dari ${stopSession.items.size}"
-        else -> null
-    }
-    val reducedMotion = isReducedMotionEnabled()
-    val haptic = LocalHapticFeedback.current
-    var hopTick by remember { mutableIntStateOf(0) }
-    var hopping by remember { mutableStateOf(false) }
-    LaunchedEffect(hopTick) {
-        if (hopTick > 0 && !reducedMotion) {
-            hopping = true
-            delay(200)
-            hopping = false
-        }
-    }
-    val hopY by animateFloatAsState(
-        targetValue = if (hopping && !reducedMotion) -18f else 0f,
-        animationSpec = if (reducedMotion) tween(0) else spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
-        label = "study_hop_y"
-    )
-
-    val studyArrival = pageProgress.coerceIn(0f, 1f)
-
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .testTag("today_continue_card")
-    ) {
-        // Clean shadowless clay books & abacus gliding smoothly onto the shared sunlit wooden desk
-        Image(
-            painter = painterResource(id = R.drawable.clay_books_abacus),
-            contentDescription = null,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier
-                .align(Alignment.Center)
-                .padding(top = if (isWide) 150.dp else 210.dp)
-                .size(if (isWide) 202.dp else 178.dp)
-                .graphicsLayer {
-                    val arriveScale = 0.92f + studyArrival * 0.08f
-                    alpha = (0.25f + studyArrival * 0.75f).coerceIn(0f, 1f)
-                    translationX = (1f - studyArrival) * 28f * density
-                    translationY = (boatBobPx * 0.30f + hopY + (1f - studyArrival) * 18f) * density
-                    scaleX = arriveScale
-                    scaleY = arriveScale
-                }
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null
-                ) {
-                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                    hopTick++
-                }
-        )
-
-        // Layer 3: Upper topic header + progress bar, lower chunky coral CTA
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .windowInsetsPadding(WindowInsets.statusBars)
-                .windowInsetsPadding(WindowInsets.navigationBars)
-                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
-                .padding(
-                    top = topClearance,
-                    bottom = bottomClearance + 28.dp,
-                    start = 24.dp,
-                    end = 24.dp
-                ),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.SpaceBetween
-        ) {
-            Column(
-                modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth(),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                Text(
-                    text = "Lanjut Belajar",
-                    style = (if (isWide) MaterialTheme.typography.displaySmall else MaterialTheme.typography.headlineLarge)
-                        .copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center
-                )
-                val badgeText = when {
-                    firstPinned != null -> "Persiapan Ulangan"
-                    lastLearned != null -> lastLearned.subject.displayLabelFor(state.activeFase)
-                    activeStop != null -> activeStop.subject.displayLabelFor(state.activeFase)
-                    else -> "Kelas ${state.selectedKelas}"
-                }
-                ClayGlassPill(
-                    text = badgeText,
-                    fillColor = ClaySkyTint,
-                    lipColor = ClaySkyTintLip,
-                    textColor = ClayCocoa
-                )
-                Text(
-                    text = when {
-                        firstPinned != null -> firstPinned.topic.title
-                        lastLearned != null -> lastLearned.topic.title
-                        activeStop != null -> activeStop.topic.title
-                        else -> "Pilih pelajaranmu di tab Pelajaran!"
-                    },
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
-                ClayGlassProgressBar(
-                    progress = when {
-                        firstPinned != null -> pinnedProgress
-                        lastLearned != null -> lastLearned.progressFraction
-                        else -> stopProgress
-                    },
-                    fillColor = ClayMintGreen,
-                    trackColor = SurfaceWhite.copy(alpha = 0.78f),
-                    height = 10.dp,
-                    modifier = Modifier.widthIn(max = 260.dp).fillMaxWidth()
-                )
-                if (activeResumeCaption != null) {
-                    Text(
-                        text = activeResumeCaption,
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa.copy(alpha = 0.85f),
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.testTag("today_continue_resume_caption")
-                    )
-                }
-            }
-
-            Box(
-                modifier = Modifier.widthIn(max = 360.dp).fillMaxWidth(),
-                contentAlignment = Alignment.Center
-            ) {
-                if (firstPinned != null) {
-                    ClayGlassButton(
-                        text = "Latihan Sekarang",
-                        onClick = { onLaunchPinnedTopic(firstPinned) },
-                        fillColor = ClayCoralPink,
-                        lipColor = ClayCoralLip,
-                        textColor = ClayCocoa,
-                        height = if (isWide) 60.dp else 56.dp,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                } else if (lastLearned != null) {
-                    ClayGlassButton(
-                        text = "Lanjut",
-                        onClick = { onResumeLastTopic(lastLearned) },
-                        fillColor = ClayCoralPink,
-                        lipColor = ClayCoralLip,
-                        textColor = ClayCocoa,
-                        height = if (isWide) 60.dp else 56.dp,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("today_continue_btn")
-                    )
-                } else if (activeStop != null) {
-                    ClayGlassButton(
-                        text = "Lanjut",
-                        onClick = { onStartAdventureStop(activeStop) },
-                        fillColor = ClayCoralPink,
-                        lipColor = ClayCoralLip,
-                        textColor = ClayCocoa,
-                        height = if (isWide) 60.dp else 56.dp,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("today_continue_btn")
-                    )
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun DailyMissionHeroTile(
-    state: HomeUiState,
-    isWide: Boolean,
-    onStartDailyMission: () -> Unit,
-    onStartMistakeReview: () -> Unit,
-    onStartSpacedReview: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    val done = state.dailyMissionCompletedToday
-    val reducedMotion = isReducedMotionEnabled()
-    val haptic = LocalHapticFeedback.current
-
-    // Single looping ambient animation on Home: gentle boat bob inside the diorama window
-    val floatOffsetDp = if (!reducedMotion) {
-        val infinite = rememberInfiniteTransition(label = "daily_mission_float")
-        val offset by infinite.animateFloat(
-            initialValue = -2.5f,
-            targetValue = 2.5f,
-            animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 2400, easing = FastOutSlowInEasing),
-                repeatMode = RepeatMode.Reverse
-            ),
-            label = "hero_art_bob"
-        )
-        offset
-    } else 0f
-
-    // Interactive tap-to-hop joy on the hero diorama!
-    var hopTick by remember { mutableIntStateOf(0) }
-    var hopping by remember { mutableStateOf(false) }
-    LaunchedEffect(hopTick) {
-        if (hopTick > 0 && !reducedMotion) {
-            hopping = true
-            delay(200)
-            hopping = false
-        }
-    }
-    val hopY by animateFloatAsState(
-        targetValue = if (hopping && !reducedMotion) -14f else 0f,
-        animationSpec = if (reducedMotion) tween(0) else spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
-        label = "hero_hop_y"
-    )
-    val hopTilt by animateFloatAsState(
-        targetValue = if (hopping && !reducedMotion) (if (hopTick % 2 == 0) 2.2f else -2.2f) else 0f,
-        animationSpec = if (reducedMotion) tween(0) else spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
-        label = "hero_hop_tilt"
-    )
-    val hopScale by animateFloatAsState(
-        targetValue = if (hopping && !reducedMotion) 1.04f else 1f,
-        animationSpec = if (reducedMotion) tween(0) else spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
-        label = "hero_hop_scale"
-    )
-
-    ClayGlassCard(
-        fillColor = if (done) ClayMintTint else ClaySunnyYellow,
-        lipColor = if (done) ClayMintTintLip else ClaySunnyLip,
-        cornerRadius = if (isWide) 28.dp else 24.dp,
-        lipHeight = if (isWide) 7.dp else 5.dp,
-        contentPadding = PaddingValues(
-            horizontal = if (isWide) 18.dp else 14.dp,
-            vertical = if (isWide) 18.dp else 11.dp
-        ),
-        modifier = modifier.testTag("today_daily_mission_card")
-    ) {
-        Column(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(if (isWide) 12.dp else 6.dp)
-        ) {
-            // Full-width inset 3D clay ocean sailboat diorama window (matches approved concept!)
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(if (isWide) 188.dp else 104.dp)
-                    .graphicsLayer {
-                        translationY = hopY
-                        rotationZ = hopTilt
-                        scaleX = hopScale
-                        scaleY = hopScale
-                    }
-                    .clip(RoundedCornerShape(18.dp))
-                    .background(Color(0xFFCBE7FA))
-                    .border(2.dp, ClayGlassRim, RoundedCornerShape(18.dp))
-                    .clickable(
-                        interactionSource = remember { MutableInteractionSource() },
-                        indication = null
-                    ) {
-                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                        hopTick++
-                    },
-                contentAlignment = Alignment.Center
-            ) {
-                Image(
-                    painter = painterResource(id = R.drawable.clay_hero_boat),
-                    contentDescription = null,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .graphicsLayer {
-                            translationY = floatOffsetDp * density
-                            scaleX = 1.05f
-                            scaleY = 1.05f
-                        }
-                )
-                // Optional tiny glossy badge on corner when completed or on streak
-                if (done || state.dailyStreakDays > 0) {
-                    Row(
-                        modifier = Modifier
-                            .align(Alignment.TopStart)
-                            .padding(8.dp),
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        if (done) {
-                            ClayGlassPill(
-                                text = "Selesai",
-                                fillColor = ClayGlassWhite,
-                                lipColor = ClayMintTintLip,
-                                textColor = ClayCocoa,
-                                icon = Icons.Rounded.CheckCircle,
-                                iconTint = ClayMintLip
-                            )
-                        }
-                        if (state.dailyStreakDays > 0) {
-                            ClayGlassPill(
-                                text = "${state.dailyStreakDays} Hari",
-                                fillColor = ClayGlassWhite,
-                                lipColor = ClaySunnyLip.copy(alpha = 0.55f),
-                                textColor = ClayCocoa
-                            )
-                        }
-                    }
-                }
-            }
-
-            Text(
-                text = "Misi Harian",
-                style = (if (isWide) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.titleLarge).copy(fontWeight = FontWeight.ExtraBold),
-                color = ClayCocoa,
-                textAlign = TextAlign.Center
-            )
-
-            Text(
-                text = if (done) {
-                    "Hebat! Misi hari ini tuntas."
-                } else {
-                    "${com.example.data.DailyMissionEngine.TARGET_SESSION_SIZE} soal seru siap dimainkan!"
-                },
-                style = (if (isWide) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium).copy(fontWeight = FontWeight.SemiBold),
-                color = ClayCocoa.copy(alpha = 0.85f),
-                textAlign = TextAlign.Center,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-
-            ClayGlassButton(
-                text = if (done) "Main Lagi" else "Mulai Misi",
-                onClick = onStartDailyMission,
-                fillColor = ClayCocoa,
-                lipColor = ClayCocoaLip,
-                textColor = SurfaceWhite,
-                height = if (isWide) 56.dp else 48.dp,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("daily_mission_cta")
-            )
-
-            // Frosted glass balanced review chips (no clipping/scrolling on narrow phones!)
-            if (state.mistakeCount > 0 || state.dueReviewSkills.isNotEmpty()) {
-                val showBoth = state.mistakeCount > 0 && state.dueReviewSkills.isNotEmpty()
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
-                ) {
-                    if (state.mistakeCount > 0) {
-                        ClayGlassCard(
-                            fillColor = ClayGlassWhite,
-                            lipColor = if (done) ClayMintTintLip else ClaySunnyLip.copy(alpha = 0.65f),
-                            cornerRadius = 999.dp,
-                            lipHeight = 3.dp,
-                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
-                            onClick = onStartMistakeReview,
-                            modifier = Modifier
-                                .then(if (showBoth) Modifier.weight(1f) else Modifier)
-                                .heightIn(min = HahoTokens.TouchTargetMin)
-                                .testTag("mistake_pocket_cta")
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)
-                            ) {
-                                Icon(Icons.Rounded.Refresh, contentDescription = null, tint = ClayCocoa, modifier = Modifier.size(16.dp))
-                                Text(
-                                    text = if (showBoth) "Salah (${state.mistakeCount})" else "Ulang Salah (${state.mistakeCount})",
-                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                    color = ClayCocoa,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
-                                )
-                            }
-                        }
-                    }
-                    if (state.dueReviewSkills.isNotEmpty()) {
-                        ClayGlassCard(
-                            fillColor = ClayGlassWhite,
-                            lipColor = if (done) ClayMintTintLip else ClaySunnyLip.copy(alpha = 0.65f),
-                            cornerRadius = 999.dp,
-                            lipHeight = 3.dp,
-                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
-                            onClick = onStartSpacedReview,
-                            modifier = Modifier
-                                .then(if (showBoth) Modifier.weight(1f) else Modifier)
-                                .heightIn(min = HahoTokens.TouchTargetMin)
-                                .testTag("spaced_review_cta")
-                        ) {
-                            Text(
-                                text = if (showBoth) "Pintar (${state.dueReviewSkills.size})" else "Ulang Pintar (${state.dueReviewSkills.size})",
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                color = ClayCocoa,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
-                            )
-                        }
-                    }
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun ContinueLearningTile(
-    state: HomeUiState,
-    isWide: Boolean,
-    activeStop: AdventureStop?,
-    onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit,
-    onStartAdventureStop: (AdventureStop) -> Unit,
-    modifier: Modifier = Modifier
-) {
-    val firstPinned = state.pinnedTopics.firstOrNull()
-    val stopProgress = remember(activeStop, state.progressByTopic) {
-        val topicId = activeStop?.topic?.id
-        val mastery = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
-        when {
-            activeStop?.status == AdventureStopStatus.COMPLETED -> 1f
-            mastery > 0 -> (mastery / 3f).coerceIn(0.25f, 0.9f)
-            activeStop != null -> 0.55f
-            else -> 0f
-        }
-    }
-
-    Box(modifier = modifier.testTag("today_continue_card")) {
-        ClayGlassCard(
-            fillColor = ClayGlassWhite,
-            lipColor = ClayCardLip,
-            cornerRadius = if (isWide) 28.dp else 24.dp,
-            lipHeight = if (isWide) 7.dp else 5.dp,
-            topBandColor = ClaySkyBlue,
-            topBandHeight = if (isWide) 28.dp else 14.dp,
-            contentPadding = PaddingValues(
-                start = if (isWide) 22.dp else 14.dp,
-                end = if (isWide) 22.dp else 14.dp,
-                top = if (isWide) 42.dp else 22.dp,
-                bottom = if (isWide) 20.dp else 11.dp
-            ),
-            modifier = Modifier
-                .fillMaxWidth()
-                .heightIn(min = if (isWide) 398.dp else 0.dp)
-        ) {
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 6.dp)
-            ) {
-                // Header row inside card matching approved concept
-                Box(modifier = Modifier.fillMaxWidth()) {
-                    Text(
-                        text = "Lanjut Belajar",
-                        style = (if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleMedium).copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        modifier = Modifier
-                            .align(Alignment.CenterStart)
-                            .padding(end = if (isWide) 92.dp else 74.dp)
-                    )
-                }
-
-                HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.65f))
-
-                if (firstPinned != null) {
-                    ClayGlassPill(
-                        text = "Persiapan Ulangan",
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        textColor = ClayCocoa,
-                        icon = Icons.Rounded.Bookmark,
-                        iconTint = ClayCocoa
-                    )
-                    Text(
-                        text = firstPinned.topic.title,
-                        style = (if (isWide) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium).copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = if (isWide) 2 else 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                    ClayGlassProgressBar(
-                        progress = 0.45f,
-                        fillColor = ClayMintGreen,
-                        height = if (isWide) 14.dp else 9.dp,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    if (isWide) Spacer(Modifier.height(14.dp))
-                    ClayGlassButton(
-                        text = "Latihan Sekarang",
-                        onClick = { onLaunchPinnedTopic(firstPinned) },
-                        fillColor = ClayCoralPink,
-                        lipColor = ClayCoralLip,
-                        textColor = ClayCocoa,
-                        height = if (isWide) 56.dp else 48.dp,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                } else if (activeStop != null) {
-                    ClayGlassPill(
-                        text = activeStop.subject.displayLabelFor(state.activeFase),
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        textColor = ClayCocoa
-                    )
-                    Text(
-                        text = activeStop.topic.title,
-                        style = (if (isWide) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium).copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = if (isWide) 2 else 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                    ClayGlassProgressBar(
-                        progress = stopProgress,
-                        fillColor = ClayMintGreen,
-                        height = if (isWide) 14.dp else 9.dp,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    if (isWide) Spacer(Modifier.height(28.dp))
-                    ClayGlassButton(
-                        text = "Lanjut",
-                        onClick = { onStartAdventureStop(activeStop) },
-                        fillColor = ClayCoralPink,
-                        lipColor = ClayCoralLip,
-                        textColor = ClayCocoa,
-                        height = if (isWide) 56.dp else 48.dp,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("today_continue_btn")
-                    )
-                } else {
-                    ClayGlassPill(
-                        text = "Kelas ${state.selectedKelas}",
-                        fillColor = ClayMintTint,
-                        lipColor = ClayMintTintLip,
-                        textColor = ClayCocoa
-                    )
-                    Text(
-                        text = "Pilih pelajaranmu di tab Pelajaran!",
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                        color = ClayCocoa
-                    )
-                }
-            }
-        }
-
-        // Real 3D clay study trio perched on top-right corner (overlapping sky band just like concept!)
-        Image(
-            painter = painterResource(id = R.drawable.clay_books_abacus),
-            contentDescription = null,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier
-                .align(Alignment.TopEnd)
-                .padding(end = 10.dp)
-                .offset(y = (-6).dp)
-                .size(width = if (isWide) 114.dp else 76.dp, height = if (isWide) 96.dp else 62.dp)
         )
     }
 }
@@ -3314,7 +1763,8 @@ internal fun MyStuffRoom(
                     lipColor = ClayCardLip,
                     cornerRadius = 999.dp,
                     lipHeight = 3.dp,
-                    showGlossStripe = true
+                    showGlossStripe = true,
+                    rimColor = SoftTapEdge
                 )
                 .padding(start = 5.dp, end = 5.dp, top = 5.dp, bottom = 8.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp)
@@ -3360,6 +1810,10 @@ internal fun MyStuffRoom(
                     .verticalScroll(rememberScrollState()),
                 contentAlignment = Alignment.TopCenter
             ) {
+              Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 8.dp else 12.dp)
+              ) {
                 ClayGlassCard(
                     fillColor = ClayGlassWhite,
                     lipColor = ClayCardLip,
@@ -3496,6 +1950,7 @@ internal fun MyStuffRoom(
                         }
                     }
                 }
+              }
             }
         } else {
             MobileStickerAndPortfolioHub(

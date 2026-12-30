@@ -17,7 +17,7 @@ object SpeechUnits {
     const val AR = "ar"
 
     const val PRAISE = "Hebat sekali!"
-    const val PREVIEW = "Assalamualaikum! Aku Komo. Ayo kita belajar bersama dengan gembira hari ini!"
+    const val PREVIEW = "Assalamualaikum! Aku Haho. Ayo kita belajar bersama dengan gembira hari ini!"
 
     /** Fixed Kotlin phrases that are spoken as they are (lang id). */
     val FIXED_PHRASES: List<String> = listOf(PRAISE, PREVIEW)

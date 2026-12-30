@@ -19,7 +19,6 @@ import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.CurriculumRepository
 import com.example.data.local.HahoDatabase
 import com.example.data.update.AppUpdateManager
-import com.example.ui.components.PaperBuddy
 import com.example.ui.components.PopUpBookOpeningOverlay
 import com.example.ui.theme.HahoLearnTheme
 import kotlinx.coroutines.Dispatchers
@@ -71,15 +70,6 @@ class PopUpAndParentRedesignTest {
     }
 
     @Test
-    fun `paper buddy ids map cleanly with origami boat default`() {
-        assertEquals(PaperBuddy.ORIGAMI_BOAT, PaperBuddy.fromId("boat"))
-        assertEquals(PaperBuddy.PAPER_AIRPLANE, PaperBuddy.fromId("plane"))
-        assertEquals(PaperBuddy.CRAYON_ROCKET, PaperBuddy.fromId("rocket"))
-        assertEquals(PaperBuddy.ORIGAMI_BOAT, PaperBuddy.fromId("unknown"))
-        assertEquals(PaperBuddy.ORIGAMI_BOAT, PaperBuddy.fromId(null))
-    }
-
-    @Test
     fun `popup book opening skips immediately on tap`() {
         RuntimeEnvironment.setQualifiers("+w1024dp-h696dp-land-xhdpi")
         var finished = false
@@ -90,7 +80,6 @@ class PopUpAndParentRedesignTest {
                     HahoLearnTheme {
                         PopUpBookOpeningOverlay(
                             visible = true,
-                            activeBuddy = PaperBuddy.CRAYON_ROCKET,
                             onFinished = { finished = true }
                         )
                     }

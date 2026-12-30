@@ -1,8 +1,9 @@
 package com.example.ui.screens
 
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -68,9 +69,7 @@ import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChanged
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -90,6 +89,8 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.TAP_EDGE_STRONG
+import com.example.ui.components.tapEdgeColor
 import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -503,7 +504,7 @@ fun CreateReflectScreen(
                     append("\n${idx + 1}. $step")
                 }
             }
-            com.example.ui.components.KomoHintDialog(
+            com.example.ui.components.HahoHintDialog(
                 title = "Langkah Karya",
                 hint = stepsText,
                 onDismiss = { showStepsDialog = false }
@@ -555,7 +556,7 @@ private fun ColorSwatch(idx: Int, selected: Boolean, onSelect: () -> Unit) {
             .background(Color(hex))
             .border(
                 width = if (selected) 3.5.dp else 2.dp,
-                color = if (selected) ClayCocoa else ClayGlassRim,
+                color = if (selected) ClayCocoa else tapEdgeColor(Color(hex), Color(hex), TAP_EDGE_STRONG) ?: ClayGlassRim,
                 shape = CircleShape
             )
             .clickable(onClick = onSelect)
@@ -1139,11 +1140,10 @@ private fun ReflectFormPane(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.clay_buddy_komo),
-                    contentDescription = "Sahabat Komo bertanya tentang karyamu",
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier.size(60.dp)
+                HahoFriend(
+                    pose = KidPose.THINK,
+                    contentDesc = "Sahabat Haho bertanya tentang karyamu",
+                    modifier = Modifier.size(80.dp)
                 )
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
@@ -1258,10 +1258,9 @@ private fun CreateSavedView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.clay_buddy_sedotan),
-                    contentDescription = "Sahabat Sedotan merayakan karyamu",
-                    contentScale = ContentScale.Fit,
+                HahoFriend(
+                    pose = KidPose.HAPPY,
+                    contentDesc = "Haho merayakan karyamu",
                     modifier = Modifier.size(112.dp)
                 )
                 Text(

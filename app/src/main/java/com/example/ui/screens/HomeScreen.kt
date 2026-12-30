@@ -88,7 +88,6 @@ import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.HahoTabletTypography
-import com.example.ui.components.PaperBuddy
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.isPhoneLandscape
@@ -139,7 +138,7 @@ fun HomeScreen(
     onSpeakAdventureStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
     onStartDailyMission: () -> Unit = {},
-    onStartMistakeReview: () -> Unit = {},
+    onStartReview: () -> Unit = {},
     onOpenFlashcards: () -> Unit = {},
     onOpenTracing: () -> Unit = {},
     onOpenSpeaking: () -> Unit = {},
@@ -165,9 +164,9 @@ fun HomeScreen(
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
+    onCreateChild: (String, Int, String, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
-    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
+    onOpenKidStudio: (() -> Unit)? = null,
     onSelectHomeRoom: ((String, Boolean, Boolean) -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
@@ -256,13 +255,14 @@ fun HomeScreen(
         ChildProfileDialog(
             profiles = state.childProfiles,
             activeChildId = state.activeChildId,
-            activePaperBuddy = state.activePaperBuddy,
             onDismiss = { showProfileDialog = false },
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild,
-            onSelectPaperBuddy = onSelectPaperBuddy,
-            onChangeGrade = onChangeGrade
+            onChangeGrade = onChangeGrade,
+            activeKidLook = state.activeKidLook,
+            kidLooks = state.kidLooks,
+            onOpenKidStudio = onOpenKidStudio
         )
     }
 
@@ -331,7 +331,6 @@ fun HomeScreen(
                                             childName = state.activeChildName,
                                             selectedKelas = state.selectedKelas,
                                             activeFase = state.activeFase,
-                                            activeBuddy = state.activePaperBuddy,
                                             chapters = state.adventureChapters,
                                             dueReviewCount = 0,
                                             onStartStop = onStartAdventureStop,
@@ -350,14 +349,14 @@ fun HomeScreen(
                                         isPhoneLandscape = phoneLandscape,
                                         unlockedStickerCount = unlockedStickers.size,
                                         onStartDailyMission = onStartDailyMission,
-                                        onStartMistakeReview = onStartMistakeReview,
-                                        onStartSpacedReview = onStartSpacedReview,
+                                        onStartReview = onStartReview,
                                         onLaunchPinnedTopic = onLaunchPinnedTopic,
                                         onStartAdventureStop = onStartAdventureStop,
                                         onResumeLastTopic = onResumeLastTopic,
                                         onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                                         onOpenAdventureMap = { updateHomeNav(SchoolbagRoom.TODAY, false, true) },
-                                        onGoToMyStuff = { updateHomeNav(SchoolbagRoom.MY_STUFF, false, false) }
+                                        onGoToMyStuff = { updateHomeNav(SchoolbagRoom.MY_STUFF, false, false) },
+                                        onOpenKidStudio = onOpenKidStudio
                                     )
                                 }
                             }

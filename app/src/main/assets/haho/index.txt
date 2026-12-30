@@ -1,0 +1,144 @@
+feet 296.0 662.7
+piece batik_arm_left 162 476 55 128
+piece batik_arm_right 375 476 55 128
+piece batik_arm_think 338 461 98 98
+piece batik_arm_up 93 389 126 129
+piece batik_arms_cheer 104 360 384 126
+piece batik_arms_hips 146 468 300 136
+piece batik_arms_march 140 478 335 105
+piece batik_arms_sad 179 479 234 144
+piece batik_arms_wow 122 471 348 65
+piece batik_legs_jump 185 518 222 126
+piece batik_legs_march 197 540 213 141
+piece batik_legs_stand 217 553 158 127
+piece batik_torso 179 417 234 200
+piece batik_torso_march 148 418 248 199
+piece head_d 170 256 252 201
+piece head_k 170 259 252 190
+piece head_m 187 258 230 191
+piece head_n 170 259 252 190
+piece item_bendera 34 301 89 92
+piece item_pensil_biru 96 285 39 157
+piece item_pensil_merah 96 285 39 157
+piece item_pensil_putih 96 285 39 157
+piece item_pensil_toska 96 285 39 157
+piece karang_arm_left 162 476 55 128
+piece karang_arm_right 375 476 55 128
+piece karang_arm_think 338 461 98 98
+piece karang_arm_up 93 389 126 129
+piece karang_arms_cheer 104 360 384 126
+piece karang_arms_hips 146 468 300 136
+piece karang_arms_march 140 478 335 105
+piece karang_arms_sad 179 479 234 144
+piece karang_arms_wow 122 471 348 65
+piece karang_legs_jump 185 518 222 126
+piece karang_legs_march 197 540 213 141
+piece karang_legs_stand 217 553 158 127
+piece karang_torso 179 417 234 200
+piece karang_torso_march 148 418 248 199
+piece langit_arm_left 162 476 55 128
+piece langit_arm_right 375 476 55 128
+piece langit_arm_think 338 461 98 98
+piece langit_arm_up 93 389 126 129
+piece langit_arms_cheer 104 360 384 126
+piece langit_arms_hips 146 468 300 136
+piece langit_arms_march 140 478 335 105
+piece langit_arms_sad 179 479 234 144
+piece langit_arms_wow 122 471 348 65
+piece langit_legs_jump 185 518 222 126
+piece langit_legs_march 197 540 213 141
+piece langit_legs_stand 217 553 158 127
+piece langit_torso 179 417 234 200
+piece langit_torso_march 148 418 248 199
+piece lebaran_arm_left 162 476 55 128
+piece lebaran_arm_right 375 476 55 128
+piece lebaran_arm_think 338 461 98 98
+piece lebaran_arm_up 93 389 126 129
+piece lebaran_arms_cheer 104 360 384 126
+piece lebaran_arms_hips 146 468 300 136
+piece lebaran_arms_march 140 478 335 105
+piece lebaran_arms_sad 179 479 234 144
+piece lebaran_arms_wow 122 471 348 65
+piece lebaran_legs_jump 185 518 222 126
+piece lebaran_legs_march 197 540 213 141
+piece lebaran_legs_stand 217 553 158 127
+piece lebaran_torso 179 417 234 200
+piece lebaran_torso_march 148 418 248 199
+piece peci_d 178 236 235 143
+piece peci_m 181 240 245 120
+piece peci_n 179 240 234 121
+piece scarf_d_datar 188 386 214 182
+piece scarf_d_datar_2 189 386 212 161
+piece scarf_d_polos 188 386 214 182
+piece scarf_d_rajut 188 386 214 182
+piece scarf_d_tegak 188 387 214 181
+piece scarf_d_wajik 188 386 214 182
+piece scarf_d_wajik_2 188 388 214 165
+piece scarf_d_zigzag 188 386 214 182
+piece scarf_d_zigzag_2 188 386 214 158
+piece scarf_m_datar 192 388 220 172
+piece scarf_m_datar_2 193 388 219 161
+piece scarf_m_polos 192 388 220 172
+piece scarf_m_rajut 192 388 220 172
+piece scarf_m_tegak 192 388 220 172
+piece scarf_m_wajik 192 388 220 172
+piece scarf_m_wajik_2 193 388 219 161
+piece scarf_m_zigzag 192 388 220 172
+piece scarf_m_zigzag_2 195 388 216 161
+piece scarf_n_datar 188 385 214 179
+piece scarf_n_datar_2 189 386 212 176
+piece scarf_n_polos 188 385 214 179
+piece scarf_n_rajut 188 385 214 179
+piece scarf_n_tegak 188 386 214 178
+piece scarf_n_wajik 188 385 214 179
+piece scarf_n_wajik_2 188 388 214 174
+piece scarf_n_zigzag 188 385 214 179
+piece scarf_n_zigzag_2 188 386 213 176
+piece sekolah_arm_left 162 476 55 128
+piece sekolah_arm_right 375 476 55 128
+piece sekolah_arm_think 338 461 98 98
+piece sekolah_arm_up 93 389 126 129
+piece sekolah_arms_cheer 104 360 384 126
+piece sekolah_arms_hips 146 468 300 136
+piece sekolah_arms_march 140 478 335 105
+piece sekolah_arms_sad 179 479 234 144
+piece sekolah_arms_wow 122 471 348 65
+piece sekolah_legs_jump 185 518 222 126
+piece sekolah_legs_march 197 540 213 141
+piece sekolah_legs_stand 217 553 158 127
+piece sekolah_torso 179 417 234 200
+piece sekolah_torso_march 148 418 248 199
+piece sign_kaget 88 171 416 78
+piece sign_marah 60 277 472 59
+piece sign_pikir 417 160 78 143
+piece sign_sedih 229 79 137 116
+piece sign_senang 61 210 477 99
+piece sign_syukur 420 187 92 134
+piece taman_arm_left 162 476 55 128
+piece taman_arm_right 375 476 55 128
+piece taman_arm_think 338 461 98 98
+piece taman_arm_up 93 389 126 129
+piece taman_arms_cheer 104 360 384 126
+piece taman_arms_hips 146 468 300 136
+piece taman_arms_march 140 478 335 105
+piece taman_arms_sad 179 479 234 144
+piece taman_arms_wow 122 471 348 65
+piece taman_legs_jump 185 518 222 126
+piece taman_legs_march 197 540 213 141
+piece taman_legs_stand 217 553 158 127
+piece taman_torso 179 417 234 200
+piece taman_torso_march 148 418 248 199
+tint merah0 124.532 0.619 -24.682 0.677 -51.860 0.733
+tint merah1 139.503 0.550 143.610 0.472 124.796 0.432
+tint krem0 101.717 0.725 107.737 0.634 83.448 0.565
+tint krem1 29.787 0.685 10.990 0.635 150.627 0.486
+tint biru0 -59.098 0.694 21.105 0.696 85.807 0.768
+tint biru1 83.721 0.679 128.929 0.568 155.304 0.463
+tint hijau0 -51.641 0.689 0.408 0.956 -11.468 0.677
+tint hijau1 90.743 0.671 137.536 0.554 113.738 0.507
+tint putih0 134.134 0.571 154.895 0.466 154.140 0.402
+tint putih1 92.393 0.767 96.876 0.671 71.971 0.593
+tint koral0 62.720 0.890 -21.749 0.617 -49.381 0.619
+tint koral1 142.068 0.538 128.493 0.479 119.488 0.432
+tint sign_blue -137.594 0.999 42.808 0.454 181.898 0.296
+tint sign_cream 208.067 0.193 227.092 0.070 219.741 0.020

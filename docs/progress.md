@@ -1,9 +1,14 @@
 # Progress
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Next up
-1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
+0. **Haho, the only friend** (stable since `v1.35 / build 39`). Still to do:
+   - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
+   - Try it on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
+   - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
+   - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
+1. *(Physical device)* Update to **`v1.35 (build 39)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
 
@@ -15,6 +20,39 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: Released **`v1.35 (build 39)`** to **`main` (stable)** with the owner's yes; the Beta channel points at the same version. Everything from `v1.35-beta.38`, plus:
+  - **App icon in 3D:** Haho's head and shoulders on blue (`ic_launcher_boy_fg`, `ic_launcher_bg.xml`, new one-colour icon). The logo with Haho beside it has the 3D Haho too; its letters did not change.
+  - **Haho's head is 16 % smaller** everywhere (owner's choice): all pieces rendered again (514 KB), crops and peci lifts fitted to it. See `HEAD` in `docs/hari-ini/kid.py`.
+  - Full suite on this version: 384 tests, 0 failures, 17 skipped (optional runs). Not tried on a real tablet.
+- 2026-12-30: Published **`v1.35-beta.38`** to the Beta channel with the owner's yes. Full suite on that version: 384 tests, 0 failures, 18 skipped (optional screenshot runs). Signature matches `v1.33`.
+- 2026-12-30: **Fully 3D Haho and a new Hari Ini** on `claude/character-customizer` (version unchanged here, not merged; on Beta as `v1.35-beta.38`):
+  - **Haho in 3D** (`HahoKidFigure.kt`): put together from 129 small pre-rendered pieces in `assets/haho/` (563 KB for every outfit, scarf, item and pose). Colours are tinted in code. Face fully blank, no fingers. "Ganti Seragam" tiles are painted one per frame, so old tablets stay quick.
+  - **Hari Ini** (`TodayRoom.kt`): speech bubble, a hanger button beside Haho (spoken as "Ganti Seragam"), Stiker and Peta tiles, then Mulai Misi, Lanjut Belajar and one **Ulang Soal** button instead of Ulang Salah and Ulang Pintar (mistakes first, then spaced review).
+  - **The sea moves** (`HahoKidShip.kt`): layers (clouds, ship, water, glints) on one clock. It rests after 30 seconds, wakes on touch and stays still with reduced motion. Tap Haho and he hops.
+  - How the art was made: `docs/hari-ini/`. New tests: `TodayRoomUiTest`, `ReviewStartViewModelTest`, `SeaMotionTest`.
+- 2026-12-30: **Softer button edges** on `claude/character-customizer` (version unchanged, not merged, not on Beta):
+  - Edges are now 1dp in the button's own colour, a little darker (`TAP_EDGE_SOFT` 1.7:1 instead of 3:1; the label or icon names the button). `TAP_EDGE_STRONG` (3:1) stays for paint pots and text fields.
+  - Area Orang Tua: section cards, tab bar, switch rows, switches that are off, "1 permainan" and "Hapus" now have an edge. The section header no longer paints over the card's round corners.
+  - The "Ganti Seragam" card is gone from Karyaku; Hari Ini and the profile sheet still open it.
+- 2026-12-30: Published **`v1.34-beta.37`** to the Beta channel with the owner's yes. Full suite on that version: 367 tests, 0 failures, 16 skipped (optional screenshot runs). Signature matches `v1.33`.
+- 2026-12-30: **New Hari Ini, glass logo, button edges** on `claude/character-customizer` (version unchanged, not merged):
+  - **Hari Ini is one page** (`TodayRoom.kt`, moved out of `SchoolbagHome.kt`): Haho is captain on a new 3D ship, one card holds "Mulai Misi", "Lanjut Belajar", the review chips and the "Peta" tile; "Ganti Seragam" and "Stiker" are the same size. The two swipe pages, clouds, planes and old clay ship are gone from the app (the old pictures stay in `res/` for the promo pages; release builds drop them).
+  - **The sea** (`HahoKidShip.kt`): one WebP per shape (wide, tall), Haho drawn in code behind the front rim with a shade that is computed once. One slow rocking is the only animation; it stops with reduced motion. Tap Haho and he hops. How the art was made: `docs/hari-ini/`.
+  - **Left bar logo:** satin glass in one blue (`logo_haho_glass`), 88dp wide. All other places keep the flat logo.
+  - **Buttons have a thin edge** in a darker tone of their own colour (`tapEdgeColor`, at least 3:1 on cream), so cards you can tap differ from cards you can't.
+  - Tests: full suite with UI audit 367, 4 skipped, 1 failure (startup test without real graphics), fixed and run again; `periksa_bahasa.py` clean; `assembleDebug` builds. Not tried on a real tablet.
+- 2026-12-30: **Haho is the only learning friend** on `claude/character-customizer` (version unchanged, not merged). This replaces the "4th Teman Belajar" setup in the entry below:
+  - Removed Kapal Komo, Bola Kaca, Sedotan Ceria, `KomoMascot`, `PaperCraftBuddies.kt` and three clay pictures. Old `paper_buddy_*` choices are ignored. Each child row shows that child's own Haho (`kidLooks`, `LocalHahoLook`).
+  - The button and the dressing screen are called **Ganti Seragam**. The opening screen shows one large Haho with the name-only logo.
+  - Voice preview says "Hebat sekali!" until the new "Aku Haho" clip is in the tablet's voice pack.
+  - Fixed: the profile dialog could resize forever when adding a child (seen in tests); it now has a set width.
+  - Tests: full suite 365, 0 failures, 16 skipped; `periksa_bahasa.py` clean. Not tried on a real tablet.
+- 2026-12-30: Built **Dandani Teman** on `claude/character-customizer` (version unchanged at `v1.33 / build 36`, not merged):
+  - **The Haho boy** is a 4th Teman Belajar (`PaperBuddy.HAHO_KID`, id `haho`), drawn in code from `HahoKidLook` (6 outfits, 7 scarf colours, 6 scarf patterns, 5 things to hold, 9 poses, 6 backgrounds). No new images. The boat stays the default, so nothing changes for children who already have a buddy.
+  - **Studio screen** (`KidStudioScreen.kt`, `AppScreen.KID_STUDIO`): 5 tabs, live picture on every tile, each choice is saved at once and read aloud, `Urungkan` and `Acak`. Ways in: profile sheet and a card in Karyaku.
+  - **Home:** he sails in `clay_hero_ship` (`HahoKidShip.kt`). For every buddy the hero now sits beside the headline on a phone held sideways and slightly lower on tablets, so it no longer covers the text.
+  - **New app icon and logo:** icon C (the boy's head, close) in every size plus a one-colour version for themed icons. `HahoLogo.kt` shows the boy beside the name from 280dp wide, otherwise the name alone. The old clay logo moved to `docs/promo/`.
+  - **Storage:** `audioPrefs` `haho_look_<cloudKey>`, on the device only: not in Room, not in cloud sync.
 - 2026-12-28: Released **`v1.33 (build 36)`** to **`main` (stable)** & `content-growth` (`manifest.json` & `manifest-beta.json` aligned at `36 / "1.33"`, `voice-pack` unchanged at v15): ships Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** + auto-play on **Lanjut** + 2 paragraphs per page, and single-tap dot fixes in Drawing, Menulis, Hijaiyah, and the math scratchpad.
 - 2026-12-28: Polished **Area Orang Tua**, **Pojok Cerita**, and **drawing/tracing canvases** on `content-growth` & `main` (version unchanged at `v1.32 / build 35` — CI builds/tests without publishing a tablet release):
   - **Area Orang Tua accordions (`ParentDashboardSections.kt`, `ParentDashboardScreen.kt`):** wrapped every section across **Ringkasan** (6), **Kurikulum** (4), and **Pengaturan** (10) inside a crisp `ParentAccordionSection` header with icon badge, bold title, summary subtitle, status pill, and circular chevron (`Ringkasan Belajar` starts open; other sections start collapsed so top headers are easy to scan).

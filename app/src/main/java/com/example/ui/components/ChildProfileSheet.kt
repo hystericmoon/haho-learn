@@ -1,8 +1,8 @@
 package com.example.ui.components
 
-import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.ui.window.DialogProperties
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -17,7 +17,6 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -41,12 +40,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import com.example.data.SchoolType
@@ -92,24 +91,28 @@ fun avatarPastelColor(key: String): Color = when (key) {
 fun ChildProfileDialog(
     profiles: List<ChildProfileEntity>,
     activeChildId: Long,
-    activePaperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
     onDismiss: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String, paperBuddy: PaperBuddy) -> Unit,
+    onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String) -> Unit,
     onDeleteChild: (Long) -> Unit,
-    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
-    onChangeGrade: (() -> Unit)? = null
+    onChangeGrade: (() -> Unit)? = null,
+    activeKidLook: HahoKidLook = HahoKidLook(),
+    kidLooks: Map<Long, HahoKidLook> = emptyMap(),
+    onOpenKidStudio: (() -> Unit)? = null
 ) {
     var showAddForm by remember { mutableStateOf(false) }
     var newName by remember { mutableStateOf("") }
     var newKelas by remember { mutableIntStateOf(1) }
     var newColor by remember { mutableStateOf("sky") }
     var newSchoolType by remember { mutableStateOf(SchoolType.UMUM) }
-    var newPaperBuddy by remember { mutableStateOf(PaperBuddy.ORIGAMI_BOAT) }
 
     val colorKeys = listOf("mint", "sky", "peach", "pink", "lilac", "butter")
 
-    Dialog(onDismissRequest = onDismiss) {
+    // Our own width: with the platform width this dialog never stops resizing once the form is open.
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(usePlatformDefaultWidth = false)
+    ) {
         ClayGlassCard(
             fillColor = ClayGlassWhite,
             lipColor = ClayCardLip,
@@ -117,6 +120,8 @@ fun ChildProfileDialog(
             lipHeight = 7.dp,
             contentPadding = PaddingValues(18.dp),
             modifier = Modifier
+                .padding(horizontal = 16.dp, vertical = 16.dp)
+                .widthIn(max = 520.dp)
                 .fillMaxWidth()
                 .testTag("child_profile_dialog")
         ) {
@@ -133,12 +138,12 @@ fun ChildProfileDialog(
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = "Pilih Teman Belajar",
+                            text = "Pilih Anak",
                             style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa
                         )
                         Text(
-                            text = "Tiap anak punya catatan, bintang, dan teman belajarnya sendiri.",
+                            text = "Tiap anak punya catatan, bintang, dan seragam Haho sendiri.",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkMuted
                         )
@@ -175,13 +180,10 @@ fun ChildProfileDialog(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            Image(
-                                painter = painterResource(
-                                    id = (if (isActive) activePaperBuddy else PaperBuddy.ORIGAMI_BOAT).clayRes
-                                ),
-                                contentDescription = null,
-                                contentScale = ContentScale.Fit,
-                                modifier = Modifier.size(44.dp)
+                            HahoPortrait(
+                                look = if (isActive) activeKidLook else kidLooks[child.id] ?: HahoKidLook(),
+                                size = 56.dp,
+                                modifier = Modifier.testTag("child_row_haho_${child.id}")
                             )
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
@@ -224,77 +226,38 @@ fun ChildProfileDialog(
                 }
 
                 if (!showAddForm) {
-                    Text(
-                        text = "Teman Belajar Anak Aktif",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa
-                    )
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ClayGlassCard(
+                        fillColor = SurfaceWhite,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 22.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(12.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("active_child_haho_card")
                     ) {
-                        PaperBuddy.entries.forEach { buddy ->
-                            val picked = activePaperBuddy == buddy
-                            val cardScale by animateFloatAsState(
-                                targetValue = if (picked) 1.03f else 1f,
-                                animationSpec = spring(
-                                    dampingRatio = Spring.DampingRatioMediumBouncy,
-                                    stiffness = Spring.StiffnessMedium
-                                ),
-                                label = "buddy_pick_${buddy.id}"
-                            )
-                            Box(
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .graphicsLayer {
-                                        scaleX = cardScale
-                                        scaleY = cardScale
-                                    }
-                            ) {
-                                ClayGlassCard(
-                                    fillColor = if (picked) ClaySunnyYellow else SurfaceWhite,
-                                    lipColor = if (picked) ClaySunnyLip else ClayCardLip,
-                                    cornerRadius = 22.dp,
-                                    lipHeight = if (picked) 5.dp else 3.dp,
-                                    contentPadding = PaddingValues(horizontal = 6.dp, vertical = 10.dp),
-                                    onClick = { onSelectPaperBuddy(buddy) },
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterHorizontally)
+                        ) {
+                            HahoPortrait(look = activeKidLook, size = 96.dp)
+                            if (onOpenKidStudio != null) {
+                                ClayGlassButton(
+                                    text = "Ganti Seragam",
+                                    onClick = {
+                                        onDismiss()
+                                        onOpenKidStudio()
+                                    },
+                                    fillColor = ClaySunnyYellow,
+                                    lipColor = ClaySunnyLip,
+                                    textColor = ClayCocoa,
+                                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                                    height = 64.dp,
                                     modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("pick_active_buddy_${buddy.id}")
-                                ) {
-                                    Column(
-                                        modifier = Modifier.fillMaxWidth(),
-                                        horizontalAlignment = Alignment.CenterHorizontally,
-                                        verticalArrangement = Arrangement.spacedBy(6.dp)
-                                    ) {
-                                        Image(
-                                            painter = painterResource(id = buddy.clayRes),
-                                            contentDescription = buddy.label,
-                                            contentScale = ContentScale.Fit,
-                                            modifier = Modifier.size(62.dp)
-                                        )
-                                        Text(
-                                            text = buddy.label,
-                                            style = MaterialTheme.typography.labelSmall.copy(
-                                                fontWeight = FontWeight.ExtraBold
-                                            ),
-                                            color = ClayCocoa,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                    }
-                                }
-                                if (picked) {
-                                    Icon(
-                                        imageVector = Icons.Rounded.CheckCircle,
-                                        contentDescription = "Terpilih",
-                                        tint = ClayMintLip,
-                                        modifier = Modifier
-                                            .align(Alignment.TopEnd)
-                                            .size(22.dp)
-                                            .background(SurfaceWhite, CircleShape)
-                                    )
-                                }
+                                        .weight(1f)
+                                        .testTag("open_kid_studio_from_profile")
+                                )
                             }
                         }
                     }
@@ -456,7 +419,10 @@ fun ChildProfileDialog(
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa
                             )
-                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            FlowRow(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
                                 colorKeys.forEach { key ->
                                     val picked = newColor == key
                                     ClayGlassCard(
@@ -485,51 +451,6 @@ fun ChildProfileDialog(
                                 }
                             }
 
-                            Text(
-                                text = "Pilih Teman Belajar",
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa
-                            )
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                PaperBuddy.entries.forEach { buddy ->
-                                    val picked = newPaperBuddy == buddy
-                                    ClayGlassCard(
-                                        fillColor = if (picked) ClaySunnyYellow else SurfaceWhite,
-                                        lipColor = if (picked) ClaySunnyLip else ClayCardLip,
-                                        cornerRadius = 20.dp,
-                                        lipHeight = if (picked) 4.dp else 3.dp,
-                                        contentPadding = PaddingValues(horizontal = 6.dp, vertical = 8.dp),
-                                        onClick = { newPaperBuddy = buddy },
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .testTag("new_child_buddy_${buddy.id}")
-                                    ) {
-                                        Column(
-                                            modifier = Modifier.fillMaxWidth(),
-                                            horizontalAlignment = Alignment.CenterHorizontally,
-                                            verticalArrangement = Arrangement.spacedBy(4.dp)
-                                        ) {
-                                            Image(
-                                                painter = painterResource(id = buddy.clayRes),
-                                                contentDescription = buddy.label,
-                                                contentScale = ContentScale.Fit,
-                                                modifier = Modifier.size(46.dp)
-                                            )
-                                            Text(
-                                                text = buddy.label,
-                                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                                                color = ClayCocoa,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                        }
-                                    }
-                                }
-                            }
-
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -547,11 +468,10 @@ fun ChildProfileDialog(
                                     text = "Simpan",
                                     onClick = {
                                         val clean = newName.trim().ifBlank { "Anak ${profiles.size + 1}" }
-                                        onCreateChild(clean, newKelas, newColor, newSchoolType.id, newPaperBuddy)
+                                        onCreateChild(clean, newKelas, newColor, newSchoolType.id)
                                         showAddForm = false
                                         newName = ""
                                         newSchoolType = SchoolType.UMUM
-                                        newPaperBuddy = PaperBuddy.ORIGAMI_BOAT
                                         onDismiss()
                                     },
                                     fillColor = ClayMintGreen,
@@ -570,4 +490,17 @@ fun ChildProfileDialog(
             }
         }
     }
+}
+
+/** Haho on the stage colour the child picked: a white peci would vanish on a white card. */
+@Composable
+private fun HahoPortrait(look: HahoKidLook, size: Dp, modifier: Modifier = Modifier) {
+    HahoKid(
+        look = look,
+        modifier = modifier
+            .size(size)
+            .clip(RoundedCornerShape(size / 4))
+            .background(kidStageColor(look.stage))
+            .padding(4.dp)
+    )
 }
