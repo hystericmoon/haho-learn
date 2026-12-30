@@ -5,8 +5,7 @@ Last updated: 2026-12-30
 ## Next up
 0. **Haho, the only friend** (branch `claude/character-customizer`, draft PR 19, not merged, not released). Still to do there:
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
-   - **On Beta since 2026-12-30: `v1.34-beta.37`** (branch `beta`; stable stays `v1.33 / build 36`). Owner tries it on a real tablet and phone (watch the sea's rocking on the oldest tablet), then says yes or no to merging. The version bump is only on `beta`, so merging PR 19 alone publishes nothing; the next stable needs build 38 or higher, or Beta testers will not get it.
-   - **Built, waiting for the owner to try it:** the new Hari Ini with the fully 3D Haho and light motion (see History, 2026-12-30). Not on Beta: `v1.34-beta.37` still has the flat Haho. A new Beta needs build 38 and the owner's yes.
+   - **On Beta since 2026-12-30: `v1.35-beta.38`** (branch `beta`; stable stays `v1.33 / build 36`), with the new Hari Ini and the fully 3D Haho. Owner tries it on a real tablet and phone, then says yes or no to merging. The version bump is only on `beta`, so merging PR 19 alone publishes nothing; the next stable needs build 39 or higher, or Beta testers will not get it.
    - To check on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
    - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
    - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
@@ -22,7 +21,8 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
-- 2026-12-30: **Fully 3D Haho and a new Hari Ini** on `claude/character-customizer` (version unchanged, not merged, not on Beta):
+- 2026-12-30: Published **`v1.35-beta.38`** to the Beta channel with the owner's yes. Full suite on that version: 384 tests, 0 failures, 18 skipped (optional screenshot runs). Signature matches `v1.33`.
+- 2026-12-30: **Fully 3D Haho and a new Hari Ini** on `claude/character-customizer` (version unchanged here, not merged; on Beta as `v1.35-beta.38`):
   - **Haho in 3D** (`HahoKidFigure.kt`): put together from 129 small pre-rendered pieces in `assets/haho/` (563 KB for every outfit, scarf, item and pose). Colours are tinted in code. Face fully blank, no fingers. "Ganti Seragam" tiles are painted one per frame, so old tablets stay quick.
   - **Hari Ini** (`TodayRoom.kt`): speech bubble, a hanger button beside Haho (spoken as "Ganti Seragam"), Stiker and Peta tiles, then Mulai Misi, Lanjut Belajar and one **Ulang Soal** button instead of Ulang Salah and Ulang Pintar (mistakes first, then spaced review).
   - **The sea moves** (`HahoKidShip.kt`): layers (clouds, ship, water, glints) on one clock. It rests after 30 seconds, wakes on touch and stays still with reduced motion. Tap Haho and he hops.
