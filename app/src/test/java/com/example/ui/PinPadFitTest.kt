@@ -68,6 +68,15 @@ class PinPadFitTest {
                 assertEquals("$tag is cut off", node.size.height.toFloat(), node.boundsInRoot.height, 1f)
                 assertTrue("$tag is under 48dp", node.size.height >= 48f * density - 1f)
             }
+            if (mode != ParentPinMode.FORGOT_CHALLENGE) {
+                // Nobody should have to type a PIN without seeing how far they are.
+                val dots = composeRule.onNodeWithTag("pin_dots_row").fetchSemanticsNode()
+                assertEquals("PIN dots are cut off", dots.size.height.toFloat(), dots.boundsInRoot.height, 1f)
+            }
+            if (mode == ParentPinMode.FORGOT_CHALLENGE) {
+                val answer = composeRule.onNodeWithTag("recovery_answer_box").fetchSemanticsNode()
+                assertEquals("answer is cut off", answer.size.height.toFloat(), answer.boundsInRoot.height, 1f)
+            }
             assertLabel("pin_key_0")
             assertLabel("pin_key_clear")
             val icon = composeRule.onNode(

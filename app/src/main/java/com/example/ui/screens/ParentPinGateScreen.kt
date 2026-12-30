@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.RowScope
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -25,6 +26,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -37,10 +39,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
@@ -63,7 +70,6 @@ import com.example.ui.theme.ClayMintGreen
 import com.example.ui.theme.ClayMintLip
 import com.example.ui.theme.ClaySkyTint
 import com.example.ui.theme.ClaySkyTintLip
-import com.example.ui.theme.ClaySunnyLip
 import com.example.ui.theme.ClaySunnyTint
 import com.example.ui.theme.ClaySunnyTintLip
 import com.example.ui.theme.ClaySunnyYellow
@@ -147,6 +153,7 @@ fun ParentPinGateScreen(
                         // A phone on its side: the smaller lock leaves room for "Lupa PIN?".
                         illustrationSize = if (maxCardHeight < SideBySideShort) 48.dp else 76.dp,
                         compact = maxCardHeight < SideBySideShort,
+                        sideBySideShort = maxCardHeight < SideBySideShort,
                         modifier = Modifier
                             .weight(0.48f)
                             .verticalScroll(rememberScrollState())
@@ -213,7 +220,8 @@ private fun PinGateInfoPane(
     onOpenForgotChallenge: () -> Unit,
     modifier: Modifier = Modifier,
     illustrationSize: Dp = 76.dp,
-    compact: Boolean = false
+    compact: Boolean = false,
+    sideBySideShort: Boolean = false
 ) {
     Column(
         modifier = modifier,
@@ -241,25 +249,27 @@ private fun PinGateInfoPane(
             )
         }
 
-        // Soft circular clay halo with 3D clay padlock
-        Box(
-            modifier = Modifier
-                .size(illustrationSize + 14.dp)
-                .clayGlassSurface(
-                    fillColor = ClaySunnyTint,
-                    lipColor = ClaySunnyTintLip,
-                    cornerRadius = 999.dp,
-                    lipHeight = 4.dp
+        // Soft circular clay halo with 3D clay padlock. On a short, wide screen the sum and its answer need the room.
+        if (!(sideBySideShort && state.pinMode == ParentPinMode.FORGOT_CHALLENGE)) {
+            Box(
+                modifier = Modifier
+                    .size(illustrationSize + 14.dp)
+                    .clayGlassSurface(
+                        fillColor = ClaySunnyTint,
+                        lipColor = ClaySunnyTintLip,
+                        cornerRadius = 999.dp,
+                        lipHeight = 4.dp
+                    )
+                    .padding(bottom = 4.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.clay_ic_lock),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(illustrationSize * 0.72f)
                 )
-                .padding(bottom = 4.dp),
-            contentAlignment = Alignment.Center
-        ) {
-            Image(
-                painter = painterResource(id = R.drawable.clay_ic_lock),
-                contentDescription = null,
-                contentScale = ContentScale.Fit,
-                modifier = Modifier.size(illustrationSize * 0.72f)
-            )
+            }
         }
 
         Text(
@@ -270,12 +280,23 @@ private fun PinGateInfoPane(
             textAlign = TextAlign.Center
         )
 
-        Text(
-            text = subtitleText,
-            style = MaterialTheme.typography.bodySmall,
-            color = InkMuted,
-            textAlign = TextAlign.Center
-        )
+        // A short, wide screen shows only the top of this pane when the text is large: there the dots come
+        // straight after the title, so whoever types always sees how many digits are in.
+        val dotsFirst = sideBySideShort && state.pinMode != ParentPinMode.FORGOT_CHALLENGE
+        val subtitle = @Composable {
+            Text(
+                text = subtitleText,
+                style = MaterialTheme.typography.bodySmall,
+                color = InkMuted,
+                textAlign = TextAlign.Center
+            )
+        }
+        if (dotsFirst) {
+            PinProgress(state)
+            PinError(state.pinError)
+        } else {
+            subtitle()
+        }
 
         if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) {
             ClayGlassCard(
@@ -288,53 +309,17 @@ private fun PinGateInfoPane(
             ) {
                 Text(
                     text = state.pinInput.ifEmpty { "?" },
-                    style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.ExtraBold),
+                    style = (if (sideBySideShort) MaterialTheme.typography.titleLarge else MaterialTheme.typography.displaySmall)
+                        .copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa
                 )
             }
         } else {
-            // Soft clay 4-dot PIN indicator
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(14.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier
-                    .padding(vertical = 2.dp)
-                    .testTag("pin_dots_row")
-            ) {
-                for (i in 0 until 4) {
-                    val filled = i < state.pinInput.length
-                    Box(
-                        modifier = Modifier
-                            .size(26.dp)
-                            .clayGlassSurface(
-                                fillColor = if (filled) ClaySunnyYellow else ClayCreamCanvas,
-                                lipColor = if (filled) ClaySunnyLip else ClayCardLip,
-                                cornerRadius = 999.dp,
-                                lipHeight = 3.dp
-                            )
-                    )
-                }
-            }
+            if (!dotsFirst) PinProgress(state)
         }
 
-        if (state.pinError != null) {
-            ClayGlassCard(
-                fillColor = ClayCoralTint,
-                lipColor = ClayCoralTintLip,
-                cornerRadius = 16.dp,
-                lipHeight = 3.dp,
-                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Text(
-                    text = state.pinError,
-                    style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier.fillMaxWidth()
-                )
-            }
-        }
+        if (!dotsFirst) PinError(state.pinError)
+        if (dotsFirst) subtitle()
 
         if (state.pinMode == ParentPinMode.UNLOCK) {
             ClayGlassButton(
@@ -499,3 +484,53 @@ private val PinSmallestGap = 4.dp
 
 /** The reset button under the keys, with its spacer. */
 private val PinSubmitHeight = 58.dp
+
+/** Four round spots that fill up. The outline keeps the empty ones visible on the cream card. */
+@Composable
+private fun PinProgress(state: ParentUiState) {
+    val count = state.pinInput.length.coerceAtMost(4)
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .padding(vertical = 2.dp)
+            .testTag("pin_dots_row")
+            .semantics {
+                contentDescription = "$count dari 4 angka sudah diisi"
+                liveRegion = LiveRegionMode.Polite
+            }
+    ) {
+        for (i in 0 until 4) {
+            val filled = i < count
+            Box(
+                modifier = Modifier
+                    .size(26.dp)
+                    .clip(CircleShape)
+                    .background(if (filled) ClaySunnyYellow else ClayCreamCanvas)
+                    .border(2.dp, if (filled) ClayCocoa else InkMuted, CircleShape)
+            )
+        }
+    }
+}
+
+@Composable
+private fun PinError(message: String?) {
+    if (message != null) {
+        ClayGlassCard(
+            fillColor = ClayCoralTint,
+            lipColor = ClayCoralTintLip,
+            cornerRadius = 16.dp,
+            lipHeight = 3.dp,
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(
+                text = message,
+                style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
+                color = ClayCocoa,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth()
+            )
+        }
+    }
+}
