@@ -45,6 +45,18 @@ async function phone() {
   for (const w of [320, 390, 768]) { await p.setViewportSize({width: w, height: 780}); const out = await p.evaluate(() => [...document.querySelectorAll('header button,header a,#act button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.left < 0 || r.right > innerWidth || r.width < 44 || r.height < 44); }).map(e => e.id)); check(`buttons fit and are big enough at ${w}`, !out.length, out); }
   clean('phone', b); await b.close();
 }
+async function lowWindow() {
+  const b = await open({width: 844, height: 390, userAgent: TABLET, hasTouch: true}), {page: p} = b;
+  for (const [w, h] of [[667, 375], [844, 390], [900, 560], [1024, 600], [1280, 720]]) {
+    await p.setViewportSize({width: w, height: h}); await b.run(3);
+    const r = await p.evaluate(() => { const q = __haho.cam.position.clone(), bar = document.querySelector('header .right').getBoundingClientRect(); let l = 1e9, t = 1e9, hit = false;
+      for (const {g, w: lw, base} of __haho.w.name) { const o = g.getWorldPosition(q.clone()), at = (x, y) => { const v = q.clone().set(o.x + x, o.y + y, o.z).project(__haho.cam); return [(v.x + 1) / 2 * innerWidth, (1 - v.y) / 2 * innerHeight]; };
+        const [x0, y0] = at(-lw * base / 2, 1.036 * base), [x1] = at(lw * base / 2, 0); l = Math.min(l, x0); t = Math.min(t, y0); if (x1 > bar.left && y0 < bar.bottom) hit = true; }
+      return {l: Math.round(l), t: Math.round(t), hit}; });
+    check(`the name is whole and clear of the buttons at ${w}x${h}`, r.l > 0 && r.t > 0 && !r.hit, JSON.stringify(r));
+  }
+  clean('low window', b); await b.close();
+}
 async function privacy() {
   const b = await open({width: 390, height: 780, userAgent: TABLET, hasTouch: true, query: 'privasi.html', still: false}), {page: p} = b;
   const info = await p.evaluate(() => ({
@@ -71,5 +83,5 @@ async function desktop() { const b = await open({width: 1100, height: 700, userA
 async function live() { const b = await open({width: 480, height: 320, userAgent: TABLET, still: false}), {page: p} = b; await p.waitForSelector('body.ready'); await p.click('#next'); await p.waitForTimeout(6000); check('runs on its own', await p.evaluate(() => __haho.state.born)); clean('live', b); await b.close(); }
 async function no3d() { const b = await open({width: 390, height: 780, userAgent: TABLET, query: '', args: ['--disable-3d-apis']}), {page: p} = b; await p.waitForSelector('body.flat'); check('without 3D: picture and download still work', await p.isVisible('#flat') && !await p.isVisible('#act')); await p.click('#get'); check('without 3D: sheet opens', await p.isVisible('#how .cta')); clean('without 3D', b); await b.close(); }
 
-await Promise.all([world(), phone(), privacy(), desktop(), live(), no3d()]);
+await Promise.all([world(), phone(), lowWindow(), privacy(), desktop(), live(), no3d()]);
 console.log(failed ? `${failed} failed` : 'All good'); process.exit(failed ? 1 : 0);

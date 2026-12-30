@@ -20,7 +20,8 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
-- 2026-12-30: **Website: new icon, logo and app screen** (`website/`, on `claude/website-icon-logo`; live once merged):
+- 2026-12-30: **Website: the name stays clear of the top buttons in low windows** (`nameFit` in `website/src/play.js`): smaller below the buttons, or on their left on a phone held sideways, where the name used to be cut off. New test for five sizes.
+- 2026-12-30: **Website: new icon, logo and app screen** (`website/`, live):
   - The nine toy letters are now the locked lettering in #2070DC (`src/wordmark.js`, made from `docs/hari-ini/letters.json`): one row on wide screens, two on tall ones. They still spin when pressed.
   - New `icon.png`, plus a square `icon-touch.png` because iOS rounds the corners itself (`docs/hari-ini/icon.py` writes both). The tablet on the last island shows the new Hari Ini. Opening pictures and the link preview made again. Download size corrected to 38 MB.
 - 2026-12-30: Released **`v1.35 (build 39)`** to **`main` (stable)** with the owner's yes; the Beta channel points at the same version. Everything from `v1.35-beta.38`, plus:
