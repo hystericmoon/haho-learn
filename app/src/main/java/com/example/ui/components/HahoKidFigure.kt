@@ -25,7 +25,7 @@ import kotlin.math.roundToInt
  */
 
 /** Px of the rendered pieces for one unit of Haho. Units: feet at y = 0, up is negative, x centred. */
-private const val SHEET_UNIT = 1.242f
+private const val SHEET_UNIT = 2.484f
 private const val DIR = "haho/"
 
 /** One piece: moved by [move] (in units), then coloured with the line called [tint]. */
