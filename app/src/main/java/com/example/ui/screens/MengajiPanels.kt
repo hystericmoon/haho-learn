@@ -1,5 +1,8 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isLargeText
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.FitText
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -162,7 +165,7 @@ internal fun MengajiParametersOverlay(
                         modifier = Modifier.weight(1f),
                         verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
-                        Text(
+                        FitText(
                             text = "Mengaji · ${selectedMethod.label}",
                             style = if (isWide) {
                                 MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold)
@@ -179,7 +182,7 @@ internal fun MengajiParametersOverlay(
                             } else {
                                 "17 pelajaran bertahap membaca Al-Qur'an tanpa internet"
                             }
-                            Text(
+                            FitText(
                                 text = wideSubtitle,
                                 style = MaterialTheme.typography.labelSmall,
                                 color = InkMuted,
@@ -187,7 +190,7 @@ internal fun MengajiParametersOverlay(
                                 overflow = TextOverflow.Ellipsis
                             )
                         } else {
-                            Text(
+                            FitText(
                                 text = "$passedCount/${allPages.size} Lulus · ${selectedMethod.sectionCount} ${selectedMethod.unitLabel.lowercase()}",
                                 style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                                 color = ForestTeal,
@@ -253,20 +256,22 @@ internal fun MengajiParametersOverlay(
                                         modifier = Modifier.size(16.dp)
                                     )
                                 }
-                                Text(
-                                    text = method.label,
-                                    style = if (isWide) {
-                                        MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold)
-                                    } else {
-                                        MaterialTheme.typography.labelMedium.copy(
-                                            fontSize = 11.5.sp,
-                                            fontWeight = FontWeight.ExtraBold
-                                        )
-                                    },
-                                    color = if (isSelected) SurfaceWhite else ClayCocoa,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
-                                )
+                                CappedFontScale {
+                                    FitText(
+                                        text = method.label,
+                                        style = if (isWide) {
+                                            MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold)
+                                        } else {
+                                            MaterialTheme.typography.labelMedium.copy(
+                                                fontSize = 11.5.sp,
+                                                fontWeight = FontWeight.ExtraBold
+                                            )
+                                        },
+                                        color = if (isSelected) SurfaceWhite else ClayCocoa,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
                             }
                         }
                     }
@@ -397,11 +402,12 @@ internal fun MengajiParametersOverlay(
                                             verticalAlignment = Alignment.CenterVertically,
                                             horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)
                                         ) {
-                                            Text(
+                                            FitText(
                                                 text = "Hal ${page.pageNumber}",
                                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                                 color = if (selected) SurfaceWhite else ClayCocoa,
-                                                maxLines = 1
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Clip
                                             )
                                             if (passed) {
                                                 Icon(
@@ -470,26 +476,26 @@ internal fun MengajiParametersOverlay(
                                             modifier = Modifier.fillMaxWidth(),
                                             verticalArrangement = Arrangement.spacedBy(3.dp)
                                         ) {
-                                            Row(
-                                                modifier = Modifier.fillMaxWidth(),
-                                                verticalAlignment = Alignment.CenterVertically,
-                                                horizontalArrangement = Arrangement.SpaceBetween
-                                            ) {
-                                                Text(
+                                            val name: @Composable () -> Unit = {
+                                                FitText(
                                                     text = "${selectedMethod.unitLabel} $lesson",
                                                     style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
                                                     color = ForestTeal,
-                                                    maxLines = 1
+                                                    maxLines = 1,
+                                                    overflow = TextOverflow.Clip
                                                 )
+                                            }
+                                            val count: @Composable () -> Unit = {
                                                 Row(
                                                     verticalAlignment = Alignment.CenterVertically,
                                                     horizontalArrangement = Arrangement.spacedBy(4.dp)
                                                 ) {
-                                                    Text(
+                                                    FitText(
                                                         text = "$passedInLesson/${pagesInLesson.size}",
                                                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                                                         color = InkMuted,
-                                                        maxLines = 1
+                                                        maxLines = 1,
+                                                        overflow = TextOverflow.Clip
                                                     )
                                                     if (allPassed) {
                                                         Icon(
@@ -501,7 +507,23 @@ internal fun MengajiParametersOverlay(
                                                     }
                                                 }
                                             }
-                                            Text(
+                                            // Not BoxWithConstraints: the grid row around this card asks for its height first.
+                                            if (isLargeText()) {
+                                                Column {
+                                                    name()
+                                                    count()
+                                                }
+                                            } else {
+                                                Row(
+                                                    modifier = Modifier.fillMaxWidth(),
+                                                    verticalAlignment = Alignment.CenterVertically,
+                                                    horizontalArrangement = Arrangement.SpaceBetween
+                                                ) {
+                                                    name()
+                                                    count()
+                                                }
+                                            }
+                                            FitText(
                                                 text = MengajiCatalog.sectionTitle(selectedMethod, lesson),
                                                 style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
                                                 color = ClayCocoa,
@@ -713,11 +735,12 @@ internal fun MengajiToolsTrayOverlay(
                     )
                 }
 
-                Text(
+                FitText(
                     text = if (isRecording || hasRecording) recorderStatus else "Dampingi anak untuk cek makhraj & tajwid.",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkMuted,
-                    maxLines = 2
+                    maxLines = 2,
+                    overflow = TextOverflow.Clip
                 )
             }
         }
@@ -754,11 +777,12 @@ private fun MengajiStackedToolButton(
                 tint = contentColor,
                 modifier = Modifier.size(22.dp)
             )
-            Text(
+            FitText(
                 text = label,
                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = contentColor,
-                maxLines = 1
+                maxLines = 1,
+                overflow = TextOverflow.Clip
             )
         }
     }
@@ -798,7 +822,7 @@ internal fun MengajiActionButton(
                 tint = effectiveText,
                 modifier = Modifier.size(18.dp)
             )
-            Text(
+            FitText(
                 text = text,
                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = effectiveText,

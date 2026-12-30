@@ -1,5 +1,9 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isScreenTooShortForText
+import androidx.compose.foundation.layout.height
+import androidx.compose.ui.text.style.TextOverflow
+import com.example.ui.components.FitText
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -108,6 +112,9 @@ import com.example.ui.theme.TerracottaCoral
 /**
  * Finger Tracing Pad ("Menulis & Hijaiyah") in playful 3D Clay + Glass style.
  */
+/** The drawing area when the whole page scrolls because of large text. */
+private val LargeTextCanvasHeight = 420.dp
+
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun TracingScreen(
@@ -173,11 +180,12 @@ fun TracingScreen(
                             .heightIn(min = HahoTokens.TouchTargetMin)
                             .testTag("tracing_cat_${cat.id}")
                     ) {
-                        Text(
+                        FitText(
                             text = cat.label,
                             style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                             color = if (active) SurfaceWhite else ClayCocoa,
-                            maxLines = 1
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
                         )
                     }
                 }
@@ -554,6 +562,21 @@ fun TracingScreen(
                             .heightIn(min = 180.dp)
                     )
                 }
+            } else if (isScreenTooShortForText(500.dp)) {
+                // Large text: the words take their room and the drawing area keeps a usable size.
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    categoryPillsRow()
+                    guidanceCard()
+                    toolsRow()
+                    tracingCanvasCard(Modifier.fillMaxWidth().height(LargeTextCanvasHeight))
+                }
+                bottomNavRow()
             } else {
                 categoryPillsRow()
                 guidanceCard()

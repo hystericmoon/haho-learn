@@ -1,5 +1,9 @@
 package com.example.games.susunbatik
 
+import com.example.ui.components.isLargeText
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.WholeWordText
+import com.example.ui.components.FitText
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -315,7 +319,7 @@ internal fun BatikPillButton(
             .padding(PaddingValues(horizontal = 24.dp, vertical = 10.dp)),
         contentAlignment = Alignment.Center
     ) {
-        Text(
+        FitText(
             text = text,
             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
             color = SusunBatikPalette.Ink,
@@ -352,13 +356,21 @@ internal fun BatikClothTitlePill(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.Center
     ) {
-        Text(
-            text = title,
-            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
-            color = SusunBatikPalette.Ink,
-            textAlign = TextAlign.Center,
-            maxLines = maxLines,
-            overflow = TextOverflow.Ellipsis
-        )
+        val style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold)
+        if (isLargeText()) {
+            // The bar it sits in has a fixed height: the name shrinks to fit instead of being cut.
+            CappedFontScale {
+                WholeWordText(text = title, style = style, color = SusunBatikPalette.Ink, maxLines = maxLines)
+            }
+        } else {
+            Text(
+                text = title,
+                style = style,
+                color = SusunBatikPalette.Ink,
+                textAlign = TextAlign.Center,
+                maxLines = maxLines,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
     }
 }

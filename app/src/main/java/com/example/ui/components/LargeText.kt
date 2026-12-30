@@ -50,6 +50,14 @@ fun isTooTightForText(width: Dp, needed: Dp): Boolean =
 fun isScreenTooTightForText(needed: Dp): Boolean =
     isTooTightForText(LocalConfiguration.current.screenWidthDp.dp, needed)
 
+/**
+ * True when large text leaves a screen too short to keep its drawing area fixed between the rows
+ * around it: such a screen scrolls instead. [needed] is the height needed at normal size.
+ */
+@Composable
+fun isScreenTooShortForText(needed: Dp): Boolean =
+    isTooTightForText(LocalConfiguration.current.screenHeightDp.dp, needed)
+
 @Composable
 fun CappedFontScale(max: Float = LABEL_SCALE_CAP, content: @Composable () -> Unit) {
     val density = LocalDensity.current
@@ -118,7 +126,8 @@ fun FitText(
     color: Color,
     modifier: Modifier = Modifier,
     maxLines: Int = Int.MAX_VALUE,
-    textAlign: TextAlign? = null
+    textAlign: TextAlign? = null,
+    overflow: TextOverflow = if (maxLines == Int.MAX_VALUE) TextOverflow.Clip else TextOverflow.Ellipsis
 ) {
     if (isLargeText()) {
         WholeWordText(text = text, style = style, color = color, modifier = modifier, textAlign = textAlign)
@@ -129,7 +138,7 @@ fun FitText(
             color = color,
             textAlign = textAlign,
             maxLines = maxLines,
-            overflow = if (maxLines == Int.MAX_VALUE) TextOverflow.Clip else TextOverflow.Ellipsis,
+            overflow = overflow,
             modifier = modifier
         )
     }
@@ -164,5 +173,57 @@ fun RowOrStack(
                 second(Modifier.weight(1f))
             }
         }
+    }
+}
+
+/**
+ * A screen's title with its small count at the far end. With large text the count goes under the
+ * title when the two no longer fit on one line, instead of being squeezed letter by letter.
+ */
+@Composable
+fun TitleWithCount(title: @Composable () -> Unit, count: @Composable () -> Unit) {
+    val row: @Composable () -> Unit = {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            title()
+            count()
+        }
+    }
+    if (!isLargeText()) {
+        row()
+    } else {
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            if (isTooTightForText(maxWidth, TITLE_AND_COUNT_WIDTH)) {
+                Column {
+                    title()
+                    count()
+                }
+            } else {
+                row()
+            }
+        }
+    }
+}
+
+private val TITLE_AND_COUNT_WIDTH = 340.dp
+
+/** An icon beside its label; with large text the icon goes on top so the word gets the width. */
+@Composable
+fun IconAndLabel(
+    spacing: Dp,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit
+) {
+    if (isLargeText()) {
+        Column(modifier = modifier, horizontalAlignment = Alignment.CenterHorizontally) { content() }
+    } else {
+        Row(
+            modifier = modifier,
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(spacing, Alignment.CenterHorizontally)
+        ) { content() }
     }
 }

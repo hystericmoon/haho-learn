@@ -1,5 +1,11 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isScreenTooShortForText
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.height
+import com.example.ui.components.isScreenTooTightForText
+import com.example.ui.components.FitText
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -129,25 +135,7 @@ fun ScrapbookScreen(
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             // Crisp single-row Clay + Glass Top Bar
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = "Kembali ke Karyaku",
-                    onClick = onExit,
-                    fillColor = ClayCocoa,
-                    iconTint = SurfaceWhite,
-                    modifier = Modifier.testTag("scrapbook_back")
-                )
-                Text(
-                    text = "Papan Stiker",
-                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    modifier = Modifier.weight(1f)
-                )
+            val tools: @Composable () -> Unit = {
                 ClayGlassPill(
                     text = "$totalStars",
                     fillColor = ClaySunnyYellow,
@@ -175,141 +163,185 @@ fun ScrapbookScreen(
                     enabled = placements.isNotEmpty()
                 )
             }
-
-            // Clear 1-line helper instruction
-            Text(
-                text = "${unlocked.size}/${ScrapbookCatalog.stamps.size} stiker terbuka · Pilih latar & stiker, lalu ketuk gambar!",
-                style = MaterialTheme.typography.labelMedium,
-                color = ClayCocoa.copy(alpha = 0.72f),
-                maxLines = 2
-            )
-
-            // Scene backdrop switcher pills (bouncy clay-glass capsules!)
+            // With large text the star count and the two tools get a line of their own.
+            val toolsBelow = isScreenTooTightForText(360.dp)
             Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState())
-                    .padding(horizontal = 2.dp, vertical = 4.dp),
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                ScrapbookCatalog.scenes.forEach { scene ->
-                    val active = scene.id == selectedSceneId
-                    ClayGlassButton(
-                        text = scene.title,
-                        onClick = { onSelectScene(scene.id) },
-                        fillColor = if (active) ClayCocoa else ClayGlassWhite,
-                        lipColor = if (active) ClayCocoaLip else ClayCardLip,
-                        textColor = if (active) SurfaceWhite else ClayCocoa,
-                        height = 48.dp,
-                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
-                        modifier = Modifier
-                            .widthIn(min = 68.dp)
-                            .testTag("scrapbook_scene_${scene.id}")
-                    )
-                }
+                HahoIconButton(
+                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                    contentDescription = "Kembali ke Karyaku",
+                    onClick = onExit,
+                    fillColor = ClayCocoa,
+                    iconTint = SurfaceWhite,
+                    modifier = Modifier.testTag("scrapbook_back")
+                )
+                val titleModifier = Modifier.weight(1f)
+                FitText(
+                    text = "Papan Stiker",
+                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    modifier = titleModifier
+                )
+                if (!toolsBelow) tools()
+            }
+            if (toolsBelow) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.End)
+                ) { tools() }
             }
 
-            // Illustrated Interactive Nusantara Scene Canvas framed in soft frosted glass
-            BoxWithConstraints(
-                modifier = Modifier
-                    .weight(1f)
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(26.dp))
-                    .border(2.5.dp, ClayGlassRim, RoundedCornerShape(26.dp))
-                    .pointerInput(selectedStampId, placements) {
-                        detectTapGestures { tap ->
-                            val fx = (tap.x / size.width.coerceAtLeast(1)).coerceIn(0.10f, 0.90f)
-                            val fy = (tap.y / size.height.coerceAtLeast(1)).coerceIn(0.12f, 0.88f)
-                            val updated = (placements + ScrapbookPlacement(selectedStampId, fx, fy)).takeLast(24)
-                            onUpdatePlacements(updated)
-                        }
-                    }
-                    .semantics {
-                        contentDescription = "Papan stiker Nusantara. Ketuk gambar untuk menempel stiker."
-                    }
-                    .testTag("scrapbook_canvas")
-            ) {
-                val canvasW = constraints.maxWidth.toFloat().coerceAtLeast(1f)
-                val canvasH = constraints.maxHeight.toFloat().coerceAtLeast(1f)
-                val stickerSize = if (maxWidth >= 560.dp) 82.dp else 66.dp
-                val stickerSizePx = with(androidx.compose.ui.platform.LocalDensity.current) { stickerSize.toPx() }
-
-                Image(
-                    painter = painterResource(id = scrapbookSceneDrawableRes(selectedSceneId)),
-                    contentDescription = null,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier.fillMaxSize()
+            // Large text on a short screen: everything under the title scrolls, and the board keeps
+            // a size a child can still tap.
+            val scrolls = isScreenTooShortForText(500.dp)
+            val page: @Composable ColumnScope.(Modifier) -> Unit = { canvasModifier ->
+                // Clear 1-line helper instruction
+                FitText(
+                    text = "${unlocked.size}/${ScrapbookCatalog.stamps.size} stiker terbuka · Pilih latar & stiker, lalu ketuk gambar!",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = ClayCocoa.copy(alpha = 0.72f),
+                    maxLines = 2,
+                    overflow = TextOverflow.Clip
                 )
 
-                // Placed die-cut illustrated stickers
-                placements.forEach { p ->
-                    val leftPx = (p.xFraction * canvasW - stickerSizePx / 2f).roundToInt()
-                    val topPx = (p.yFraction * canvasH - stickerSizePx / 2f).roundToInt()
-                    Image(
-                        painter = painterResource(id = stickerDrawableRes(p.stampId)),
-                        contentDescription = null,
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier
-                            .offset { IntOffset(leftPx, topPx) }
-                            .size(stickerSize)
-                    )
+                // Scene backdrop switcher pills (bouncy clay-glass capsules!)
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState())
+                        .padding(horizontal = 2.dp, vertical = 4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ScrapbookCatalog.scenes.forEach { scene ->
+                        val active = scene.id == selectedSceneId
+                        ClayGlassButton(
+                            text = scene.title,
+                            onClick = { onSelectScene(scene.id) },
+                            fillColor = if (active) ClayCocoa else ClayGlassWhite,
+                            lipColor = if (active) ClayCocoaLip else ClayCardLip,
+                            textColor = if (active) SurfaceWhite else ClayCocoa,
+                            height = 48.dp,
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                            modifier = Modifier
+                                .widthIn(min = 68.dp)
+                                .testTag("scrapbook_scene_${scene.id}")
+                        )
+                    }
                 }
 
-                // Helpful floating guide when canvas is empty
-                if (placements.isEmpty()) {
-                    Row(
-                        modifier = Modifier
-                            .align(Alignment.BottomCenter)
-                            .padding(14.dp)
-                            .clayGlassSurface(
-                                fillColor = ClayGlassWhite,
-                                lipColor = ClayCardLip,
-                                cornerRadius = 999.dp,
-                                lipHeight = 2.dp
-                            )
-                            .padding(horizontal = 14.dp, vertical = 9.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        Icon(
-                            imageVector = Icons.Rounded.TouchApp,
+                // Illustrated Interactive Nusantara Scene Canvas framed in soft frosted glass
+                BoxWithConstraints(
+                    modifier = canvasModifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(26.dp))
+                        .border(2.5.dp, ClayGlassRim, RoundedCornerShape(26.dp))
+                        .pointerInput(selectedStampId, placements) {
+                            detectTapGestures { tap ->
+                                val fx = (tap.x / size.width.coerceAtLeast(1)).coerceIn(0.10f, 0.90f)
+                                val fy = (tap.y / size.height.coerceAtLeast(1)).coerceIn(0.12f, 0.88f)
+                                val updated = (placements + ScrapbookPlacement(selectedStampId, fx, fy)).takeLast(24)
+                                onUpdatePlacements(updated)
+                            }
+                        }
+                        .semantics {
+                            contentDescription = "Papan stiker Nusantara. Ketuk gambar untuk menempel stiker."
+                        }
+                        .testTag("scrapbook_canvas")
+                ) {
+                    val canvasW = constraints.maxWidth.toFloat().coerceAtLeast(1f)
+                    val canvasH = constraints.maxHeight.toFloat().coerceAtLeast(1f)
+                    val stickerSize = if (maxWidth >= 560.dp) 82.dp else 66.dp
+                    val stickerSizePx = with(androidx.compose.ui.platform.LocalDensity.current) { stickerSize.toPx() }
+
+                    Image(
+                        painter = painterResource(id = scrapbookSceneDrawableRes(selectedSceneId)),
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize()
+                    )
+
+                    // Placed die-cut illustrated stickers
+                    placements.forEach { p ->
+                        val leftPx = (p.xFraction * canvasW - stickerSizePx / 2f).roundToInt()
+                        val topPx = (p.yFraction * canvasH - stickerSizePx / 2f).roundToInt()
+                        Image(
+                            painter = painterResource(id = stickerDrawableRes(p.stampId)),
                             contentDescription = null,
-                            tint = ClayCocoa,
-                            modifier = Modifier.size(18.dp)
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier
+                                .offset { IntOffset(leftPx, topPx) }
+                                .size(stickerSize)
                         )
-                        Text(
-                            text = "Ketuk gambar untuk menempel stiker!",
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa
+                    }
+
+                    // Helpful floating guide when canvas is empty
+                    if (placements.isEmpty()) {
+                        Row(
+                            modifier = Modifier
+                                .align(Alignment.BottomCenter)
+                                .padding(14.dp)
+                                .clayGlassSurface(
+                                    fillColor = ClayGlassWhite,
+                                    lipColor = ClayCardLip,
+                                    cornerRadius = 999.dp,
+                                    lipHeight = 2.dp
+                                )
+                                .padding(horizontal = 14.dp, vertical = 9.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.TouchApp,
+                                contentDescription = null,
+                                tint = ClayCocoa,
+                                modifier = Modifier.size(18.dp)
+                            )
+                            Text(
+                                text = "Ketuk gambar untuk menempel stiker!",
+                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa
+                            )
+                        }
+                    }
+                }
+
+                // Frosted-glass die-cut illustrated sticker tray
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clayGlassSurface(
+                            fillColor = ClayGlassWhite,
+                            lipColor = ClayCardLip,
+                            cornerRadius = 24.dp,
+                            lipHeight = 4.dp
+                        )
+                        .horizontalScroll(rememberScrollState())
+                        .padding(horizontal = 10.dp, vertical = 10.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ScrapbookCatalog.stamps.forEach { stamp ->
+                        val isUnlocked = totalStars >= stamp.requiredStars
+                        val isSelected = isUnlocked && stamp.id == selectedStampId
+                        StampTrayItem(
+                            stamp = stamp,
+                            unlocked = isUnlocked,
+                            selected = isSelected,
+                            onClick = { if (isUnlocked) selectedStampId = stamp.id }
                         )
                     }
                 }
             }
-
-            // Frosted-glass die-cut illustrated sticker tray
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clayGlassSurface(
-                        fillColor = ClayGlassWhite,
-                        lipColor = ClayCardLip,
-                        cornerRadius = 24.dp,
-                        lipHeight = 4.dp
-                    )
-                    .horizontalScroll(rememberScrollState())
-                    .padding(horizontal = 10.dp, vertical = 10.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                ScrapbookCatalog.stamps.forEach { stamp ->
-                    val isUnlocked = totalStars >= stamp.requiredStars
-                    val isSelected = isUnlocked && stamp.id == selectedStampId
-                    StampTrayItem(
-                        stamp = stamp,
-                        unlocked = isUnlocked,
-                        selected = isSelected,
-                        onClick = { if (isUnlocked) selectedStampId = stamp.id }
-                    )
-                }
+            if (scrolls) {
+                Column(
+                    modifier = Modifier.weight(1f).verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) { page(Modifier.height(300.dp)) }
+            } else {
+                page(Modifier.weight(1f))
             }
         }
     }
@@ -354,7 +386,7 @@ private fun StampTrayItem(
                 contentDescription = if (unlocked) stamp.label else "Terkunci, butuh ${stamp.requiredStars} bintang",
                 size = 46.dp
             )
-            Text(
+            FitText(
                 text = if (unlocked) stamp.label else "${stamp.requiredStars} ★",
                 style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                 color = if (unlocked) ClayCocoa else InkPurpleMuted,

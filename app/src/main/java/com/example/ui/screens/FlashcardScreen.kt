@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.TitleWithCount
+import com.example.ui.components.FitText
 import com.example.ui.components.KidPose
 import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
@@ -299,25 +301,25 @@ fun FlashcardScreen(
                     modifier = Modifier.testTag("flashcard_back")
                 )
                 Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Text(
-                            text = "Kartu Hafalan",
-                            style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
-                                .copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                        Text(
-                            text = "$masteredCount/$totalCards hafal",
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkMuted
-                        )
-                    }
+                    TitleWithCount(
+                        title = {
+                            FitText(
+                                text = "Kartu Hafalan",
+                                style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                    .copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        },
+                        count = {
+                            Text(
+                                text = "$masteredCount/$totalCards hafal",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = InkMuted
+                            )
+                        }
+                    )
                     ClayGlassProgressBar(
                         progress = masteredCount.toFloat() / totalCards,
                         fillColor = ClayMintGreen,
@@ -377,7 +379,7 @@ fun FlashcardScreen(
                                         .heightIn(min = HahoTokens.TouchTargetMin)
                                         .testTag("flashcard_deck_${d.id}")
                                 ) {
-                                    Text(
+                                    FitText(
                                         text = d.title,
                                         style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                         color = if (selected) SurfaceWhite else ClayCocoa,
@@ -427,11 +429,12 @@ fun FlashcardScreen(
                                     .heightIn(min = HahoTokens.TouchTargetMin)
                                     .testTag("flashcard_deck_${d.id}")
                             ) {
-                                Text(
+                                FitText(
                                     text = d.title,
                                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                     color = if (selected) SurfaceWhite else ClayCocoa,
-                                    maxLines = 1
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Clip
                                 )
                             }
                         }

@@ -1,5 +1,6 @@
 package com.example.games.susunbatik
 
+import com.example.ui.components.FitText
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
@@ -520,7 +521,7 @@ private fun CollectionClothCard(
                 .fillMaxWidth()
                 .aspectRatio(1.42f)
         )
-        Text(
+        FitText(
             text = if (finished) cloth.displayName else SusunBatikStrings.UNFINISHED_CLOTH,
             style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
             color = if (finished) SusunBatikPalette.Ink else SusunBatikPalette.MutedInk,

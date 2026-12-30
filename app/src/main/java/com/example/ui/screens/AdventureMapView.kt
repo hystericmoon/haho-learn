@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isTooTightForText
+import com.example.ui.components.FitText
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
@@ -286,12 +288,8 @@ private fun JourneyProgressStrip(
             .testTag("adventure_active_quest_card")
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                Text(
+            val title: @Composable (Modifier) -> Unit = { titleModifier ->
+                FitText(
                     text = if (allDone) {
                         "Semua misi Kelas $selectedKelas tuntas, $childName!"
                     } else {
@@ -301,15 +299,35 @@ private fun JourneyProgressStrip(
                     color = ClayCocoa,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.weight(1f)
+                    modifier = titleModifier
                 )
-                Spacer(Modifier.width(8.dp))
+            }
+            val count: @Composable () -> Unit = {
                 ClayGlassPill(
                     text = "$completedTotal/$totalStops Selesai",
                     fillColor = ClaySunnyTint,
                     lipColor = ClaySunnyTintLip,
                     textColor = ClayCocoa
                 )
+            }
+            // With large text the count goes under the title, which needs the width.
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                if (isTooTightForText(maxWidth, 340.dp)) {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        title(Modifier.fillMaxWidth())
+                        count()
+                    }
+                } else {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        title(Modifier.weight(1f))
+                        Spacer(Modifier.width(8.dp))
+                        count()
+                    }
+                }
             }
             ClayGlassProgressBar(
                 progress = overallProgress,
@@ -356,7 +374,7 @@ private fun ChapterBannerCard(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(2.dp)
             ) {
-                Text(
+                FitText(
                     text = chapter.title,
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,

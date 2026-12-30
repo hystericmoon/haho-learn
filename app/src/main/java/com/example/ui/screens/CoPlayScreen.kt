@@ -1,5 +1,6 @@
 package com.example.ui.screens
 
+import com.example.ui.components.FitText
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
@@ -316,7 +317,7 @@ fun CoPlayScreen(
                     modifier = Modifier.testTag("coplay_back")
                 )
                 Column(modifier = Modifier.weight(1f)) {
-                    Text(
+                    FitText(
                         text = "Belajar Bareng",
                         style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
                             .copy(fontWeight = FontWeight.ExtraBold),
@@ -361,11 +362,12 @@ fun CoPlayScreen(
                     onClick = { selectedTheme = null },
                     modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin)
                 ) {
-                    Text(
+                    FitText(
                         text = "Semua Topik",
                         style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                         color = if (selectedTheme == null) SurfaceWhite else ClayCocoa,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
                     )
                 }
                 CoPlayTheme.entries.forEach { t ->
@@ -382,11 +384,12 @@ fun CoPlayScreen(
                         onClick = { selectedTheme = t },
                         modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin)
                     ) {
-                        Text(
+                        FitText(
                             text = t.label,
                             style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                             color = if (active) SurfaceWhite else ClayCocoa,
-                            maxLines = 1
+                            maxLines = 1,
+                            overflow = TextOverflow.Clip
                         )
                     }
                 }

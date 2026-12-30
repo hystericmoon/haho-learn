@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.FitText
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
@@ -573,7 +575,7 @@ private fun Juz30GameplayTopBar(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Text(
+                FitText(
                     text = "${surah.transliteration} · Ayat $targetAyahNumber",
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,
@@ -597,11 +599,12 @@ private fun Juz30GameplayTopBar(
                         tint = if (streak >= 2) TerracottaCoral else MarigoldAmber,
                         modifier = Modifier.size(14.dp)
                     )
-                    Text(
+                    FitText(
                         text = if (streak >= 2) "$streak beruntun" else "${roundIndex + 1}/$totalRounds",
                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
                     )
                 }
             }
@@ -681,12 +684,15 @@ private fun Juz30QariActionPill(
                 )
             }
             if (showLabel) {
-                Text(
-                    text = if (isPlayingAudio) "Berhenti" else "Dengar Qari",
-                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = if (isPlayingAudio) SurfaceWhite else ClayCocoa,
-                    maxLines = 1
-                )
+                CappedFontScale {
+                    FitText(
+                        text = if (isPlayingAudio) "Berhenti" else "Dengar Qari",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = if (isPlayingAudio) SurfaceWhite else ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
+                    )
+                }
             }
         }
     }
@@ -725,12 +731,15 @@ private fun Juz30HintActionPill(
                 modifier = Modifier.size(20.dp)
             )
             if (showLabel) {
-                Text(
-                    text = if (showHint) "Tutup Arti" else "Lihat Arti",
-                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    maxLines = 1
-                )
+                CappedFontScale {
+                    FitText(
+                        text = if (showHint) "Tutup Arti" else "Lihat Arti",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Clip
+                    )
+                }
             }
         }
     }
@@ -770,7 +779,7 @@ private fun Juz30ModeHeaderPill(
                 modifier = Modifier.size(16.dp)
             )
         }
-        Text(
+        FitText(
             text = text,
             style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
             color = ClayCocoa,

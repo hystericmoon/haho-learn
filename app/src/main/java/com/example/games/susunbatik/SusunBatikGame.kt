@@ -1,5 +1,6 @@
 package com.example.games.susunbatik
 
+import com.example.ui.components.FitText
 import android.content.Context
 import android.view.accessibility.AccessibilityManager
 import androidx.activity.compose.BackHandler
@@ -24,7 +25,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -950,7 +950,7 @@ private fun SusunBatikStatusPill(
                     .padding(horizontal = 16.dp, vertical = 8.dp)
                     .testTag("susun_batik_status_pill")
             ) {
-                Text(
+                FitText(
                     text = text,
                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
                     color = SusunBatikPalette.WarmCream,

@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isScreenTooTightForText
+import com.example.ui.components.FitText
 import com.example.ui.components.KidPose
 import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
@@ -176,7 +178,7 @@ fun ScenarioScreen(
                         modifier = Modifier.fillMaxWidth(),
                         verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        Text(
+                        FitText(
                             text = lesson.title,
                             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
@@ -225,7 +227,7 @@ fun ScenarioScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            Text(
+                            FitText(
                                 text = lesson.title,
                                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
@@ -486,22 +488,36 @@ private fun ScenarioInteractionPane(
                         .fillMaxWidth()
                         .testTag("scenario_choice_$idx")
                 ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
+                    val number: @Composable () -> Unit = {
                         ClayGlassPill(
                             text = "Pilihan ${idx + 1}",
                             fillColor = pillFill,
                             lipColor = pillLip,
                             textColor = ClayCocoa
                         )
+                    }
+                    val label: @Composable (Modifier) -> Unit = { labelModifier ->
                         Text(
                             text = choice.label,
                             style = MaterialTheme.typography.bodyLarge,
                             color = ClayCocoa,
-                            modifier = Modifier.weight(1f)
+                            modifier = labelModifier
                         )
+                    }
+                    // With large text the choice's words go under its number, to get the width.
+                    if (isScreenTooTightForText(500.dp)) {
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            number()
+                            label(Modifier.fillMaxWidth())
+                        }
+                    } else {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            number()
+                            label(Modifier.weight(1f))
+                        }
                     }
                 }
             }
