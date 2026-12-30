@@ -110,6 +110,16 @@ fun AutoUpdateCard(
         }
     }
 
+    val trailingBelow = isScreenTooTightForText(420.dp)
+    val trailing: @Composable () -> Unit = {
+        ClayGlassPill(
+            text = if (autoUpdateEnabled) "Otomatis" else "Manual",
+            fillColor = if (autoUpdateEnabled) ClayMintTint else ClayCreamCanvas,
+            lipColor = if (autoUpdateEnabled) ClayMintTintLip else ClayCardLip,
+            textColor = ClayCocoa
+        )
+    }
+
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -160,14 +170,10 @@ fun AutoUpdateCard(
                             style = MaterialTheme.typography.labelSmall,
                             color = InkMuted
                         )
+                        if (trailingBelow) trailing()
                     }
                 }
-                ClayGlassPill(
-                    text = if (autoUpdateEnabled) "Otomatis" else "Manual",
-                    fillColor = if (autoUpdateEnabled) ClayMintTint else ClayCreamCanvas,
-                    lipColor = if (autoUpdateEnabled) ClayMintTintLip else ClayCardLip,
-                    textColor = ClayCocoa
-                )
+                if (!trailingBelow) trailing()
             }
 
             UpdateStatusBanner(

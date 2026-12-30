@@ -1,5 +1,8 @@
 package com.example.ui.screens
 
+import com.example.ui.components.CappedFontScale
+import com.example.ui.components.isScreenTooTightForText
+import com.example.ui.components.FitText
 import androidx.compose.foundation.border
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
@@ -76,7 +79,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import com.example.R
@@ -132,6 +134,9 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
+/** Narrower than this (at normal text size) a section header has no room for its badge. */
+private val ACCORDION_BADGE_BESIDE = 420.dp
+
 @Composable
 internal fun ParentAccordionSection(
     title: String,
@@ -151,6 +156,19 @@ internal fun ParentAccordionSection(
     // Inside the card's edge and round corners, so the header never paints over them.
     val headerShape = if (expanded) RoundedCornerShape(topStart = 21.dp, topEnd = 21.dp) else RoundedCornerShape(21.dp)
     val headerBg = if (expanded) ClayCreamCanvas.copy(alpha = 0.72f) else Color.Transparent
+
+    val badge: @Composable () -> Unit = {
+        if (!badgeText.isNullOrBlank()) {
+            ClayGlassPill(
+                text = badgeText,
+                fillColor = badgeBg,
+                lipColor = badgeLip,
+                textColor = ClayCocoa
+            )
+        }
+    }
+    // At normal size the badge always sits beside the words.
+    val badgeBelow = isScreenTooTightForText(ACCORDION_BADGE_BESIDE)
 
     ClayGlassCard(
         fillColor = ClayGlassWhite,
@@ -199,33 +217,25 @@ internal fun ParentAccordionSection(
                     modifier = Modifier.weight(1f),
                     verticalArrangement = Arrangement.spacedBy(2.dp)
                 ) {
-                    Text(
+                    FitText(
                         text = title,
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa,
                         maxLines = 2,
-                        overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.semantics { heading() }
                     )
                     if (!subtitle.isNullOrBlank()) {
-                        Text(
+                        FitText(
                             text = subtitle,
                             style = MaterialTheme.typography.bodySmall,
                             color = InkMuted,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis
+                            maxLines = 2
                         )
                     }
+                    if (badgeBelow) badge()
                 }
 
-                if (!badgeText.isNullOrBlank()) {
-                    ClayGlassPill(
-                        text = badgeText,
-                        fillColor = badgeBg,
-                        lipColor = badgeLip,
-                        textColor = ClayCocoa
-                    )
-                }
+                if (!badgeBelow) badge()
 
                 Box(
                     modifier = Modifier
@@ -398,12 +408,11 @@ private fun MetricCell(
             maxLines = 1,
             softWrap = false
         )
-        Text(
+        FitText(
             text = label,
             style = MaterialTheme.typography.labelMedium,
             color = InkMuted,
-            maxLines = 2,
-            overflow = TextOverflow.Ellipsis
+            maxLines = 2
         )
     }
 }
@@ -698,12 +707,11 @@ internal fun SchoolTypeSpotlightCard(
                                 horizontalArrangement = Arrangement.SpaceBetween,
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
-                                Text(
+                                FitText(
                                     text = option.label,
                                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa,
                                     maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis,
                                     modifier = Modifier.weight(1f)
                                 )
                                 if (selected) {
@@ -715,12 +723,11 @@ internal fun SchoolTypeSpotlightCard(
                                     )
                                 }
                             }
-                            Text(
+                            FitText(
                                 text = option.subtitle,
                                 style = MaterialTheme.typography.labelSmall,
                                 color = if (selected) ClayCocoa.copy(alpha = 0.85f) else InkMuted,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis
+                                maxLines = 2
                             )
                         }
                     }
@@ -894,12 +901,11 @@ internal fun ExtraSubjectsSpotlightCard(
                                             style = MaterialTheme.typography.labelSmall,
                                             color = InkMuted
                                         )
-                                        Text(
+                                        FitText(
                                             text = item.topic.title,
                                             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
                                             color = ClayCocoa,
-                                            maxLines = 2,
-                                            overflow = TextOverflow.Ellipsis
+                                            maxLines = 2
                                         )
                                     }
                                     ClayGlassPill(
@@ -1606,11 +1612,13 @@ internal fun SusunBatikSettingsCard(
                                 tint = ClayCocoa,
                                 modifier = Modifier.size(20.dp)
                             )
-                            Text(
-                                text = "$limit permainan",
-                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                                color = ClayCocoa
-                            )
+                            CappedFontScale {
+                                FitText(
+                                    text = "$limit permainan",
+                                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                    color = ClayCocoa
+                                )
+                            }
                         }
                     }
                 }
@@ -1957,12 +1965,11 @@ internal fun CpProgressAccordionSection(
                                     horizontalArrangement = Arrangement.SpaceBetween,
                                     verticalAlignment = Alignment.CenterVertically
                                 ) {
-                                    Text(
+                                    FitText(
                                         text = subject.displayLabelFor(activeFase),
                                         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
                                         color = ClayCocoa,
                                         maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis,
                                         modifier = Modifier.weight(1f)
                                     )
                                     Text(
@@ -2035,12 +2042,11 @@ internal fun CpProgressAccordionSection(
                                             fillColor = ClaySkyBlue,
                                             height = 8.dp
                                         )
-                                        Text(
+                                        FitText(
                                             text = summary.cpText,
                                             style = MaterialTheme.typography.bodySmall,
                                             color = InkMuted,
-                                            maxLines = 2,
-                                            overflow = TextOverflow.Ellipsis
+                                            maxLines = 2
                                         )
                                     }
                                 }
@@ -2111,6 +2117,16 @@ internal fun CloudSyncAccountCard(
     modifier: Modifier = Modifier
 ) {
     if (!isSignedIn) {
+        val trailingBelow = isScreenTooTightForText(420.dp)
+        val trailing: @Composable () -> Unit = {
+            ClayGlassPill(
+                text = "Lokal",
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                textColor = ClayCocoa
+            )
+        }
+
         ClayGlassCard(
             fillColor = ClayGlassWhite,
             lipColor = ClayCardLip,
@@ -2146,25 +2162,20 @@ internal fun CloudSyncAccountCard(
                         )
                     }
                     Column(modifier = Modifier.weight(1f)) {
-                        Text(
+                        FitText(
                             text = "Mode Tanpa Akun",
                             style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
+                            maxLines = 1
                         )
                         Text(
                             text = "Data tersimpan di perangkat ini",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkMuted
                         )
+                        if (trailingBelow) trailing()
                     }
-                    ClayGlassPill(
-                        text = "Lokal",
-                        fillColor = ClaySunnyTint,
-                        lipColor = ClaySunnyTintLip,
-                        textColor = ClayCocoa
-                    )
+                    if (!trailingBelow) trailing()
                 }
 
                 if (!compact) {
@@ -2243,19 +2254,17 @@ internal fun CloudSyncAccountCard(
                     )
                 }
                 Column(modifier = Modifier.weight(1f)) {
-                    Text(
+                    FitText(
                         text = displayName.ifBlank { "Akun Google Orang Tua" },
                         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        maxLines = 1
                     )
-                    Text(
+                    FitText(
                         text = email.ifBlank { "Tersambung ke akun Google" },
                         style = MaterialTheme.typography.labelSmall,
                         color = InkMuted,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        maxLines = 1
                     )
                 }
                 ClayGlassPill(

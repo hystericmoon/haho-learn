@@ -1,5 +1,6 @@
 package com.example.ui.screens
 
+import com.example.ui.components.FitText
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
@@ -72,7 +73,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.R
@@ -409,7 +409,7 @@ private fun Greeting(state: HomeUiState, titleStyle: TextStyle) {
     val done = state.dailyMissionCompletedToday
     val streak = if (state.dailyStreakDays > 0) " ${state.dailyStreakDays}\u00A0hari beruntun!" else ""
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Text(
+        FitText(
             text = if (done) "Misi Selesai!" else "Assalamu'alaikum, ${state.activeChildName}!",
             style = titleStyle.copy(fontWeight = FontWeight.ExtraBold),
             color = ClayCocoa
@@ -565,13 +565,12 @@ private fun SecondaryButton(
                 textAlign = TextAlign.Center
             )
             // Topic names can be long; the screen reader still gets all of it.
-            Text(
+            FitText(
                 text = detail,
                 style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
                 color = InkMuted,
                 textAlign = TextAlign.Center,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis
+                maxLines = 2
             )
         }
     }

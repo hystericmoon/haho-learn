@@ -27,7 +27,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -55,7 +54,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.ui.theme.ClayCardLip
@@ -429,13 +427,12 @@ fun ClayGlassButton(
                 )
                 Spacer(Modifier.width(8.dp))
             }
-            Text(
+            FitText(
                 text = text,
                 style = textStyle.copy(fontWeight = FontWeight.ExtraBold),
                 color = effectiveText,
                 textAlign = TextAlign.Center,
                 maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
                 modifier = if (trailingIcon != null) Modifier.weight(1f, fill = false) else Modifier
             )
             if (trailingIcon != null) {
@@ -500,7 +497,11 @@ fun ClayGlassPill(
             .clayGlassSurface(
                 fillColor = fillColor,
                 lipColor = lipColor,
-                cornerRadius = if (maxLines == 1) 999.dp else 16.dp,
+                cornerRadius = when {
+                    isLargeText() -> 22.dp
+                    maxLines == 1 -> 999.dp
+                    else -> 16.dp
+                },
                 lipHeight = 2.dp,
                 showGlossStripe = true,
                 rimColor = ClayGlassRim
@@ -521,12 +522,11 @@ fun ClayGlassPill(
                     modifier = Modifier.size(16.dp)
                 )
             }
-            Text(
+            FitText(
                 text = text,
                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = textColor,
-                maxLines = maxLines,
-                overflow = TextOverflow.Ellipsis
+                maxLines = maxLines
             )
         }
     }

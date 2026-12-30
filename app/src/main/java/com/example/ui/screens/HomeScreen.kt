@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.FitText
+import com.example.ui.components.isScreenTooTightForText
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
@@ -687,6 +689,8 @@ private fun SubjectBoard(
     }
 }
 
+private val TOPIC_STARS_BESIDE = 420.dp
+
 @Composable
 private fun TopicClayRowCard(
     stepNumber: Int,
@@ -708,6 +712,33 @@ private fun TopicClayRowCard(
         isDone && mastery != null && mastery.masteryPercent > 0 -> (mastery.masteryPercent / 100f).coerceIn(0f, 1f)
         isDone -> stars / 3f
         else -> 0f
+    }
+
+    // With large text on a narrow screen the stars go under the title, so the title gets the room.
+    val starsBelow = isScreenTooTightForText(TOPIC_STARS_BESIDE)
+    val starRow: @Composable () -> Unit = {
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(2.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            for (i in 1..3) {
+                if (i <= stars) {
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_ic_star),
+                        contentDescription = null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(22.dp)
+                    )
+                } else {
+                    Icon(
+                        imageVector = Icons.Rounded.StarOutline,
+                        contentDescription = null,
+                        tint = ClayEmptyStar,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+            }
+        }
     }
 
     ClayGlassCard(
@@ -784,7 +815,7 @@ private fun TopicClayRowCard(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(6.dp)
             ) {
-                Text(
+                FitText(
                     text = entry.topic.title,
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa
@@ -810,31 +841,10 @@ private fun TopicClayRowCard(
                         maxLines = 1
                     )
                 }
+                if (starsBelow) starRow()
             }
 
-            // 3 shiny clay stars
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(2.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                for (i in 1..3) {
-                    if (i <= stars) {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_ic_star),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(22.dp)
-                        )
-                    } else {
-                        Icon(
-                            imageVector = Icons.Rounded.StarOutline,
-                            contentDescription = null,
-                            tint = ClayEmptyStar,
-                            modifier = Modifier.size(20.dp)
-                        )
-                    }
-                }
-            }
+            if (!starsBelow) starRow()
         }
     }
 }

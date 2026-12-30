@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.isLargeText
+import com.example.ui.components.isTooTightForText
 import androidx.compose.ui.platform.LocalConfiguration
 import com.example.ui.components.KidPose
 import com.example.ui.components.HahoFriend
@@ -173,7 +175,7 @@ fun PracticeScreen(
         val layout = hahoLayout(maxWidth, maxHeight)
         val screenHeight = maxHeight
         val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
-        val isCompactHeader = maxWidth < 600.dp
+        val isCompactHeader = maxWidth < 600.dp || isTooTightForText(maxWidth, 600.dp)
         val isWide = maxWidth >= SPLIT_MIN_WIDTH
         val useSplit = hahoUseSplit(layout, maxWidth)
         val padH = if (isWide) 20.dp else 14.dp
@@ -912,7 +914,9 @@ private fun McqOptionsGrid(
 ) {
     val letters = listOf("A", "B", "C", "D")
     if (layout == HahoLayout.COMPACT) {
-        val useCompactGrid = compactLandscape && options.size == 4 && options.all { it.length <= 26 }
+        // Large text: only short numbers fit two to a row.
+        val longest = if (isLargeText()) 5 else 26
+        val useCompactGrid = compactLandscape && options.size == 4 && options.all { it.length <= longest }
         if (useCompactGrid) {
             Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 for (r in 0 until 2) {

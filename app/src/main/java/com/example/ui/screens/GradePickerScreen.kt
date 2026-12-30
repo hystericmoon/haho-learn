@@ -1,5 +1,6 @@
 package com.example.ui.screens
 
+import com.example.ui.components.FitText
 import com.example.ui.components.KidPose
 import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
@@ -351,7 +352,7 @@ private fun GradeGrid(
                                 icon = if (compact) null else Icons.Rounded.School,
                                 iconTint = if (isSelected) ClaySunnyYellow else ClayCocoa
                             )
-                            Text(
+                            FitText(
                                 text = "Kelas ${option.kelas}",
                                 style = (when {
                                     large -> MaterialTheme.typography.headlineLarge
@@ -362,7 +363,7 @@ private fun GradeGrid(
                                 ),
                                 color = ClayCocoa
                             )
-                            Text(
+                            FitText(
                                 text = option.subtitle,
                                 style = when {
                                     large -> MaterialTheme.typography.bodyLarge

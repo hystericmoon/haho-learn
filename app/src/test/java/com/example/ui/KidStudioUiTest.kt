@@ -176,7 +176,7 @@ class KidStudioUiTest {
         val node = composeRule
             .onNode(
                 SemanticsMatcher.keyIsDefined(SemanticsActions.GetTextLayoutResult)
-                    .and(hasAnyAncestor(hasTestTag(tag))),
+                    .and(hasTestTag(tag).or(hasAnyAncestor(hasTestTag(tag)))),
                 useUnmergedTree = true
             )
             .fetchSemanticsNode()
