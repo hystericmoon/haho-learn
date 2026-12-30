@@ -4,6 +4,7 @@ import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
 import {SVGLoader} from 'three/addons/loaders/SVGLoader.js';
 import {toCreasedNormals, mergeGeometries, mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 import glyphs from './glyphs.js';
+import wordmark from './wordmark.js';
 
 export const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const COL = {cream:'#fff3dc',sun:'#ffd23c',coral:'#f0644f',aqua:'#5cc7c9',mint:'#79d9b0',blue:'#5f7be0',tang:'#ff8a42',pink:'#ff9fa6',lime:'#d5dd4e',sand:'#f7dca6',wood:'#d79a5e',navy:'#13365a',leaf:'#53b36b',white:'#ffffff'};
@@ -121,6 +122,16 @@ export function letter(c, size, m, fat = 1) { // centred on x and y
   }
   const o = new T.Mesh(glyphGeo[key], CLAY); o.castShadow = o.receiveShadow = true; return o;
 }
+// The nine letters of the logo. The bevel goes inwards, so each edge is the locked outline itself. Origin: middle of the letter, half way up a tall one.
+const U = .0148;
+export const logoLetters = colour => wordmark.map(([, x, w, d]) => {
+  const shapes = loader.parse(`<svg xmlns="http://www.w3.org/2000/svg"><path d="${d}"/></svg>`).paths.flatMap(p => SVGLoader.createShapes(p));
+  const g = new T.ExtrudeGeometry(shapes, {depth: 16, bevelThickness: 10, bevelSize: 9.5, bevelOffset: -9.5, bevelSegments: 7, curveSegments: 1});
+  g.deleteAttribute('uv'); const n = toCreasedNormals(g, .8), P = n.attributes.position, N = n.attributes.normal;
+  for (let i = 0; i < P.count; i++) { const z = P.getZ(i); if (z > 25.9 || z < -9.9) N.setXYZ(i, 0, 0, z > 0 ? 1 : -1); } // flat front and back, so the light rolls only over the edge
+  n.translate(-w / 2, -70, -8); n.scale(U, U, U); // real size here, because the clay bumps are measured in scene units
+  return {x: x * U, w: w * U, m: mesh(mergeVertices(uvBox(n), 1e-4), colour)};
+});
 export const glyphW = c => glyphs[c].w / 65;
 export function star(r, m) {
   const s = new T.Shape(), n = 10;

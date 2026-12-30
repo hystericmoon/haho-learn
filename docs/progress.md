@@ -7,7 +7,7 @@ Last updated: 2026-12-30
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
    - Try it on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
    - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
-   - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
+   - Later: redo the remaining clay pictures in the new 3D style.
 1. *(Physical device)* Update to **`v1.35 (build 39)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
@@ -20,6 +20,9 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: **Website: new icon, logo and app screen** (`website/`, on `claude/website-icon-logo`; live once merged):
+  - The nine toy letters are now the locked lettering in #2070DC (`src/wordmark.js`, made from `docs/hari-ini/letters.json`): one row on wide screens, two on tall ones. They still spin when pressed.
+  - New `icon.png`, plus a square `icon-touch.png` because iOS rounds the corners itself (`docs/hari-ini/icon.py` writes both). The tablet on the last island shows the new Hari Ini. Opening pictures and the link preview made again. Download size corrected to 38 MB.
 - 2026-12-30: Released **`v1.35 (build 39)`** to **`main` (stable)** with the owner's yes; the Beta channel points at the same version. Everything from `v1.35-beta.38`, plus:
   - **App icon in 3D:** Haho's head and shoulders on blue (`ic_launcher_boy_fg`, `ic_launcher_bg.xml`, new one-colour icon). The logo with Haho beside it has the 3D Haho too; its letters did not change.
   - **Haho's head is 16 % smaller** everywhere (owner's choice): all pieces rendered again (514 KB), crops and peci lifts fitted to it. See `HEAD` in `docs/hari-ini/kid.py`.
