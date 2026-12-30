@@ -3,13 +3,12 @@
 Last updated: 2026-12-30
 
 ## Next up
-0. **Haho, the only friend** (branch `claude/character-customizer`, draft PR 19, not merged, not released). Still to do there:
+0. **Haho, the only friend** (stable since `v1.35 / build 39`). Still to do:
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
-   - **On Beta since 2026-12-30: `v1.35-beta.38`** (branch `beta`; stable stays `v1.33 / build 36`), with the new Hari Ini and the fully 3D Haho. Owner tries it on a real tablet and phone, then says yes or no to merging. The version bump is only on `beta`, so merging PR 19 alone publishes nothing; the next stable needs build 39 or higher, or Beta testers will not get it.
-   - To check on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
+   - Try it on the oldest tablet: is the moving sea smooth, and do the "Ganti Seragam" tabs open quickly? Not tried on a real device yet.
    - Known limits: the sea starts moving by itself and rests after 30 seconds; it obeys the device's "remove animations", but the app has no switch of its own. With the device's text at 200 %, some bottom bar and profile labels are cut (older code).
    - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
-1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
+1. *(Physical device)* Update to **`v1.35 (build 39)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
 
@@ -21,6 +20,10 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: Released **`v1.35 (build 39)`** to **`main` (stable)** with the owner's yes; the Beta channel points at the same version. Everything from `v1.35-beta.38`, plus:
+  - **App icon in 3D:** Haho's head and shoulders on blue (`ic_launcher_boy_fg`, `ic_launcher_bg.xml`, new one-colour icon). The logo with Haho beside it has the 3D Haho too; its letters did not change.
+  - **Haho's head is 16 % smaller** everywhere (owner's choice): all pieces rendered again (514 KB), crops and peci lifts fitted to it. See `HEAD` in `docs/hari-ini/kid.py`.
+  - Full suite on this version: 384 tests, 0 failures, 17 skipped (optional runs). Not tried on a real tablet.
 - 2026-12-30: Published **`v1.35-beta.38`** to the Beta channel with the owner's yes. Full suite on that version: 384 tests, 0 failures, 18 skipped (optional screenshot runs). Signature matches `v1.33`.
 - 2026-12-30: **Fully 3D Haho and a new Hari Ini** on `claude/character-customizer` (version unchanged here, not merged; on Beta as `v1.35-beta.38`):
   - **Haho in 3D** (`HahoKidFigure.kt`): put together from 129 small pre-rendered pieces in `assets/haho/` (563 KB for every outfit, scarf, item and pose). Colours are tinted in code. Face fully blank, no fingers. "Ganti Seragam" tiles are painted one per frame, so old tablets stay quick.

@@ -86,6 +86,7 @@ def BB(z):return np.interp(z,[.5,.66,1.0,1.3,1.68,1.8],[.60,.60,.585,.55,.48,.45
 def bsurf(ph,z,o=0):
     return np.stack(np.broadcast_arrays((BA(z)+o)*sp(np.sin(ph),2/BN),-(BB(z)+o)*sp(np.cos(ph),2/BN),z),-1)
 def phx(x,z):return np.arcsin(np.clip(np.abs(x)/BA(z),0,1)**(BN/2))*np.sign(x)
+HEAD=.84 # head, scarf and peci against the flat drawing, measured from the neck
 POSES={
  'berdiri':{},'angkat':dict(L='up'),
  'syukur':dict(L='up',scarf=5),
@@ -95,7 +96,7 @@ POSES={
  'marah':dict(L=(-1.24,1.30,-.86,.92,-.1,-.42),R=(1.24,1.30,.86,.92,-.1,-.42),drop=5,nod=5,peciY=8),
  'kaget':dict(L=(-.84,1.22,-1.06,1.40,-.2,-.35),R=(.84,1.22,1.06,1.40,-.2,-.35),drop=-4,peciY=-34,peciT=8,nod=-3),
  'pikir':dict(R=(1.22,1.00,.62,1.62,-.95,-1.16),tilt=-6,peciT=5)}
-def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',pose='angkat',yaw=0,parts=None,signs=None):
+def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',pose='angkat',yaw=0,signs=None,head=HEAD):
     """returns the root empty, feet at the origin"""
     c=dict(zip(KEYS,CL[outfit].split()));q=POSES[pose]
     if scarfc!='cocok':c['scarf'],c['scarf2']=SC[scarfc].split()
@@ -169,7 +170,7 @@ def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',po
         P=np.array(P);P[:,:,:2]*=1.002;grid('cone',P,np.zeros(P.shape[:2]+(2,)),wd,g);z=np.linspace(.94,1.03,8);tube('lead',[(0,0,a) for a in z],np.linspace(.0385,.012,8)+.004,ld,g,seg=30,cap=True)
     arm(-1,q.get('L'));arm(1,q.get('R'))
     # head group
-    hg=empty('head',up,(0,0,1.90-q.get('drop',0)/100),(math.radians(q.get('nod',0)),math.radians(q.get('tilt',0)),0));hd=empty('hd',hg,(0,0,-1.90))
+    hg=empty('head',up,(0,0,1.90-q.get('drop',0)/100),(math.radians(q.get('nod',0)),math.radians(q.get('tilt',0)),0));hg.scale=(head,)*3;hd=empty('hd',hg,(0,0,-1.90))
     th=np.linspace(0,np.pi,50)
     def sball(nm,cz,rz,a,b,m,ez,n,cy=0):
         z=cz-rz*sp(np.cos(th),ez);s=np.maximum(np.sin(th),1e-3)**ez;return loft(nm,z,a*s,b*s,m,hd,n,cy=cy)
@@ -199,7 +200,7 @@ def build(outfit='sekolah',scarfc='cocok',pattern='tegak',item='pensil_merah',po
     t=np.linspace(-np.pi,np.pi,241);B=[]
     for zz,o in((-.045,-.02),(-.055,.02),(-.035,.045),(.05,.05),(.10,.045),(.118,.02),(.115,-.02)):B.append(np.stack([(1.045+o)*sp(np.sin(t),2/2.6),-(1.045*.965+o)*sp(np.cos(t),2/2.6),np.full(241,zz)],-1))
     grid('band',np.array(B),np.stack([np.stack([t*1.05,np.full(241,v)],-1) for v in(-.07,-.05,-.03,.05,.1,.12,.14)]),pb,pg,sub=1)
-    if signs:sign(pose,root,fab('sign',signs,clay=1,rough=.5,sheen=.1,spec=.45))
+    if signs:sg=empty('signs',root,(0,0,1.9*(1-(head+1)/2)-(.25 if pose=='sedih' else 0)));sg.scale=((head+1)/2,)*3;sign(pose,sg,fab('sign',signs,clay=1,rough=.5,sheen=.1,spec=.45))
     return root
 
 def plate(outline,x,z,m,parent,t=.05,bv=.03):

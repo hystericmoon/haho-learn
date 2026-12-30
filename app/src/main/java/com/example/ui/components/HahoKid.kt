@@ -92,13 +92,13 @@ internal class KidScene(val parts: List<KidPart>, val box: Rect)
 /** Every pose stands on the same spot. Only the sad pose needs a taller box, for its cloud. */
 internal const val KID_FULL_WIDTH = 430f
 internal fun kidFullBox(pose: KidPose) =
-    Rect(-KID_FULL_WIDTH / 2, if (pose == KidPose.SAD) -536f else -442f, KID_FULL_WIDTH / 2, 14f)
+    Rect(-KID_FULL_WIDTH / 2, if (pose == KidPose.SAD) -484f else -424f, KID_FULL_WIDTH / 2, 14f)
 
 internal fun kidScene(look: HahoKidLook, crop: KidCrop): KidScene = when (crop) {
     KidCrop.FULL -> KidScene(kidParts(look), kidFullBox(look.pose))
     // Close-ups stand still, so a tilted or covered head never spoils a picker tile.
-    KidCrop.HEAD -> KidScene(kidParts(look.copy(pose = KidPose.REST)), Rect(-124f, -382f, 124f, -144f))
-    KidCrop.SCARF -> KidScene(kidParts(look.copy(pose = KidPose.REST)), Rect(-100f, -262f, 100f, -62f))
+    KidCrop.HEAD -> KidScene(kidParts(look.copy(pose = KidPose.REST)), Rect(-104f, -351f, 104f, -151f))
+    KidCrop.SCARF -> KidScene(kidParts(look.copy(pose = KidPose.REST)), Rect(-84f, -250f, 84f, -82f))
     // Only the raised arm. The flag flies to the left, so its box sits further left.
     KidCrop.HAND -> {
         val left = if (look.item == KidItem.FLAG) -219f else -192f

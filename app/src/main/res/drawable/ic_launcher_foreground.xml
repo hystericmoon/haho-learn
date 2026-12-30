@@ -4,12 +4,12 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- One-colour icon for Android 13+ themed icons: peci, ears, hair and scarf. The face stays an empty gap. -->
+    <!-- One-colour icon for Android 13+ themed icons: peci, ears, hair, scarf and shoulders. The face stays an empty gap. -->
     <group
-        android:scaleX="0.2688"
-        android:scaleY="0.2688"
+        android:scaleX="0.216"
+        android:scaleY="0.216"
         android:translateX="54"
-        android:translateY="126.48">
+        android:translateY="108.4">
         <path
             android:fillColor="#FF000000"
             android:pathData="M-104 -280C-106 -332 -92 -366 -62 -368H62C92 -366 106 -332 104 -280C70 -270 -70 -270 -104 -280Z" />
@@ -22,5 +22,20 @@
         <path
             android:fillColor="#FF000000"
             android:pathData="M-66 -240H66A20 20 0 0 1 66 -200H-66A20 20 0 0 1 -66 -240ZM-62 -194H62A15 15 0 0 1 62 -164H-62A15 15 0 0 1 -62 -194Z" />
+    </group>
+    <group
+        android:scaleX="0.257"
+        android:scaleY="0.257"
+        android:translateX="54"
+        android:translateY="116.2">
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M-54 -160H14V-40H-112C-110 -110 -88 -146 -54 -160Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M20 -160H56V-66H20Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M62 -156C90 -142 110 -106 112 -40H62Z" />
     </group>
 </vector>

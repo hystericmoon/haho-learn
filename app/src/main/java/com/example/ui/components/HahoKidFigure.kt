@@ -37,7 +37,8 @@ private fun Matrix.turned(degrees: Float, pivotY: Float, dx: Float = 0f, dy: Flo
 }
 
 private const val NECK = -186f
-private const val PECI = -276f
+/** Where the peci turns. It sits on a head of 0.84 (HEAD in kid.py), so its lifts are that much smaller too. */
+private const val PECI = -262f
 
 /**
  * Head, scarf and peci. [set] is how they were rendered: n straight, d looking down, m marching.
@@ -94,7 +95,7 @@ internal fun kidParts(look: HahoKidLook): List<KidPart> = buildList {
         KidPose.RAISE, KidPose.PROUD -> {
             body("arm_up", "arm_right")
             add(KidPart("item_${look.item.id}", at()))
-            head(look, scarfUp = if (look.pose == KidPose.PROUD) 5f else 0f)
+            head(look, scarfUp = if (look.pose == KidPose.PROUD) 4.2f else 0f)
         }
         KidPose.MARCH -> {
             piece("legs_march")
@@ -107,11 +108,11 @@ internal fun kidParts(look: HahoKidLook): List<KidPart> = buildList {
             piece("legs_jump")
             piece("torso", up)
             piece("arms_cheer")
-            head(look, base = up, tilt = -4f, scarfUp = 10f, lift = 8f, peciTurn = -6f)
+            head(look, base = up, tilt = -4f, scarfUp = 8.4f, lift = 6.7f, peciTurn = -6f)
         }
-        KidPose.SAD -> { body("arms_sad"); head(look, set = "d", tilt = 7f, drop = 8f, lift = -4f, peciTurn = 3f) }
-        KidPose.ANGRY -> { body("arms_hips"); head(look, set = "d", drop = 5f, lift = -7f) }
-        KidPose.WOW -> { body("arms_wow"); head(look, head = "k", drop = -4f, lift = 52f, peciTurn = 8f) }
+        KidPose.SAD -> { body("arms_sad"); head(look, set = "d", tilt = 7f, drop = 8f, lift = -3.4f, peciTurn = 3f) }
+        KidPose.ANGRY -> { body("arms_hips"); head(look, set = "d", drop = 5f, lift = -5.9f) }
+        KidPose.WOW -> { body("arms_wow"); head(look, head = "k", drop = -4f, lift = 43.7f, peciTurn = 8f) }
         KidPose.THINK -> {
             body("arm_left")
             head(look, tilt = -6f, peciTurn = 5f)

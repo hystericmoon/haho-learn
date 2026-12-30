@@ -115,7 +115,7 @@ private val TallSea = SeaPicture(
     )
 )
 
-private const val KID_HEAD_TOP = 386f
+private const val KID_HEAD_TOP = 354f
 private const val HOP_HEIGHT = 48f
 private const val HOP_MILLIS = 900
 /** The sea rests after this long without a touch, which also saves the battery. */
