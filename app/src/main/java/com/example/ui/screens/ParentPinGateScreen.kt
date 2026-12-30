@@ -1,5 +1,9 @@
 package com.example.ui.screens
 
+import com.example.ui.components.CappedFontScale
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.foundation.layout.RowScope
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -113,6 +117,7 @@ fun ParentPinGateScreen(
         val isWide = maxWidth >= 680.dp
         // Short phones (360x640): compact lock halo and keys so all four keypad rows fit without scrolling.
         val shortScreen = maxHeight < 680.dp
+        val maxCardHeight = maxHeight
 
         ClayGlassCard(
             fillColor = ClayGlassWhite,
@@ -139,7 +144,12 @@ fun ParentPinGateScreen(
                             else onExit()
                         },
                         onOpenForgotChallenge = onOpenForgotChallenge,
-                        modifier = Modifier.weight(0.48f)
+                        // A phone on its side: the smaller lock leaves room for "Lupa PIN?".
+                        illustrationSize = if (maxCardHeight < SideBySideShort) 48.dp else 76.dp,
+                        compact = maxCardHeight < SideBySideShort,
+                        modifier = Modifier
+                            .weight(0.48f)
+                            .verticalScroll(rememberScrollState())
                     )
                     PinNumericPadPane(
                         state = state,
@@ -190,6 +200,9 @@ fun ParentPinGateScreen(
         }
     }
 }
+
+/** Below this height the two panes use the compact words and lock. */
+private val SideBySideShort = 400.dp
 
 @Composable
 private fun PinGateInfoPane(
@@ -354,62 +367,53 @@ private fun PinNumericPadPane(
         listOf("4", "5", "6"),
         listOf("7", "8", "9")
     )
+    val forgot = state.pinMode == ParentPinMode.FORGOT_CHALLENGE
 
-    Column(
-        modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(rowSpacing)
-    ) {
-        rows.forEach { row ->
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                row.forEach { digit ->
-                    ClayGlassCard(
-                        fillColor = SurfaceWhite,
-                        lipColor = ClayCardLip,
-                        cornerRadius = 18.dp,
-                        lipHeight = 4.dp,
-                        contentPadding = PaddingValues(vertical = keyVerticalPadding),
-                        onClick = { onAppendDigit(digit) },
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = HahoTokens.TouchTargetMin)
-                            .testTag("pin_key_$digit")
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .heightIn(min = 24.dp),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Text(
-                                text = digit,
-                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa,
-                                textAlign = TextAlign.Center
-                            )
-                        }
-                    }
-                }
-            }
+    BoxWithConstraints(modifier = modifier) {
+        // What the four rows would like to be, and what there is room for. A short, wide screen
+        // (phone on its side) has less: then the rows share it, the gaps give way first, and
+        // below the smallest key size the pad scrolls, so no key ever loses its label.
+        val lineHeight = with(LocalDensity.current) {
+            MaterialTheme.typography.headlineSmall.lineHeight.toDp()
         }
+        val naturalKey = maxOf(24.dp, lineHeight) + keyVerticalPadding * 2 + PinKeyLip
+        val below = if (forgot) PinSubmitHeight + rowSpacing * 2 else 0.dp
+        val room = maxHeight - below
+        val squeezed = constraints.hasBoundedHeight && naturalKey * 4 + rowSpacing * 3 > room
+        val gap = if (squeezed) {
+            ((room - HahoTokens.TouchTargetMin * 4) / 3).coerceIn(PinSmallestGap, rowSpacing)
+        } else {
+            rowSpacing
+        }
+        val keyHeight = if (squeezed) {
+            maxOf(HahoTokens.TouchTargetMin, (room - gap * 3) / 4)
+        } else {
+            Dp.Unspecified
+        }
+        val scrolls = squeezed && keyHeight * 4 + gap * 3 > room
 
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
+        val key: @Composable RowScope.(
+            tag: String,
+            fill: Color,
+            lip: Color,
+            onClick: () -> Unit,
+            label: @Composable () -> Unit
+        ) -> Unit = { tag, fill, lip, onClick, label ->
             ClayGlassCard(
-                fillColor = ClayCoralTint,
-                lipColor = ClayCoralTintLip,
+                fillColor = fill,
+                lipColor = lip,
                 cornerRadius = 18.dp,
-                lipHeight = 4.dp,
-                contentPadding = PaddingValues(vertical = keyVerticalPadding),
-                onClick = onClear,
+                lipHeight = PinKeyLip,
+                contentPadding = PaddingValues(vertical = if (squeezed) 0.dp else keyVerticalPadding),
+                contentAlignment = Alignment.Center,
+                onClick = onClick,
                 modifier = Modifier
                     .weight(1f)
-                    .heightIn(min = HahoTokens.TouchTargetMin)
-                    .testTag("pin_key_clear")
+                    .then(
+                        if (squeezed) Modifier.height(keyHeight)
+                        else Modifier.heightIn(min = HahoTokens.TouchTargetMin)
+                    )
+                    .testTag(tag)
             ) {
                 Box(
                     modifier = Modifier
@@ -417,6 +421,42 @@ private fun PinNumericPadPane(
                         .heightIn(min = 24.dp),
                     contentAlignment = Alignment.Center
                 ) {
+                    // A squeezed key has a fixed height, so its label stops growing to fit it.
+                    if (squeezed) CappedFontScale { label() } else label()
+                }
+            }
+        }
+        val digitLabel: @Composable (String) -> Unit = { digit ->
+            Text(
+                text = digit,
+                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                color = ClayCocoa,
+                textAlign = TextAlign.Center
+            )
+        }
+
+        Column(
+            modifier = if (scrolls) Modifier.verticalScroll(rememberScrollState()) else Modifier,
+            verticalArrangement = Arrangement.spacedBy(gap)
+        ) {
+            rows.forEach { row ->
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    row.forEach { digit ->
+                        key("pin_key_$digit", SurfaceWhite, ClayCardLip, { onAppendDigit(digit) }) {
+                            digitLabel(digit)
+                        }
+                    }
+                }
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                key("pin_key_clear", ClayCoralTint, ClayCoralTintLip, onClear) {
                     Text(
                         text = "Ulang",
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
@@ -424,51 +464,10 @@ private fun PinNumericPadPane(
                         textAlign = TextAlign.Center
                     )
                 }
-            }
-            ClayGlassCard(
-                fillColor = SurfaceWhite,
-                lipColor = ClayCardLip,
-                cornerRadius = 18.dp,
-                lipHeight = 4.dp,
-                contentPadding = PaddingValues(vertical = keyVerticalPadding),
-                onClick = { onAppendDigit("0") },
-                modifier = Modifier
-                    .weight(1f)
-                    .heightIn(min = HahoTokens.TouchTargetMin)
-                    .testTag("pin_key_0")
-            ) {
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 24.dp),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Text(
-                        text = "0",
-                        style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        textAlign = TextAlign.Center
-                    )
+                key("pin_key_0", SurfaceWhite, ClayCardLip, { onAppendDigit("0") }) {
+                    digitLabel("0")
                 }
-            }
-            ClayGlassCard(
-                fillColor = ClaySunnyTint,
-                lipColor = ClaySunnyTintLip,
-                cornerRadius = 18.dp,
-                lipHeight = 4.dp,
-                contentPadding = PaddingValues(vertical = keyVerticalPadding),
-                onClick = onBackspace,
-                modifier = Modifier
-                    .weight(1f)
-                    .heightIn(min = HahoTokens.TouchTargetMin)
-                    .testTag("pin_key_backspace")
-            ) {
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 24.dp),
-                    contentAlignment = Alignment.Center
-                ) {
+                key("pin_key_backspace", ClaySunnyTint, ClaySunnyTintLip, onBackspace) {
                     Icon(
                         imageVector = Icons.AutoMirrored.Rounded.Backspace,
                         contentDescription = stringResource(R.string.cd_backspace),
@@ -476,21 +475,27 @@ private fun PinNumericPadPane(
                     )
                 }
             }
-        }
 
-        if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) {
-            Spacer(Modifier.height(2.dp))
-            ClayGlassButton(
-                text = "Atur Ulang PIN",
-                onClick = onSubmitRecoveryAnswer,
-                enabled = state.pinInput.isNotEmpty(),
-                fillColor = ClayMintGreen,
-                lipColor = ClayMintLip,
-                textColor = ClayCocoa,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("recovery_submit_button")
-            )
+            if (forgot) {
+                Spacer(Modifier.height(2.dp))
+                ClayGlassButton(
+                    text = "Atur Ulang PIN",
+                    onClick = onSubmitRecoveryAnswer,
+                    enabled = state.pinInput.isNotEmpty(),
+                    fillColor = ClayMintGreen,
+                    lipColor = ClayMintLip,
+                    textColor = ClayCocoa,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("recovery_submit_button")
+                )
+            }
         }
     }
 }
+
+private val PinKeyLip = 4.dp
+private val PinSmallestGap = 4.dp
+
+/** The reset button under the keys, with its spacer. */
+private val PinSubmitHeight = 58.dp
