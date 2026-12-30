@@ -22,7 +22,7 @@ data class TtsVoiceOption(
 )
 
 /**
- * Speaks lists of [VoiceUnit]s from downloaded/bundled Komo clips (voice "Kore").
+ * Speaks lists of [VoiceUnit]s from downloaded/bundled clips (voice "Kore").
  * Plays a spoken segment only when every clip in that segment is available so sentences
  * never drop words in the middle or mix voices.
  */
@@ -49,7 +49,7 @@ class IndonesianTtsSpeaker internal constructor(
         statusListener = listener
     }
 
-    fun getActiveVoiceLabel(): String = "Suara Komo (bawaan aplikasi)"
+    fun getActiveVoiceLabel(): String = "Suara Haho (bawaan aplikasi)"
 
     fun speak(parts: List<VoiceUnit>, onFinished: ((didPlay: Boolean) -> Unit)? = null) {
         stop()
@@ -164,8 +164,14 @@ class IndonesianTtsSpeaker internal constructor(
         return true
     }
 
+    /**
+     * The preview sentence can be newer than the voice pack on the tablet. Then say the praise that
+     * every pack has, so the button is never silent.
+     */
     fun previewVoice() {
-        speak(SpeechUnits.preview())
+        val preview = SpeechUnits.preview()
+        val ready = preview.all { clips.hasClip(it.key) }
+        speak(if (ready) preview else SpeechUnits.single(SpeechUnits.PRAISE, SpeechUnits.ID))
     }
 
     fun stop() {
