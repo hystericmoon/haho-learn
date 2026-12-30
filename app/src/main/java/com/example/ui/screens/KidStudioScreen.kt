@@ -157,17 +157,15 @@ private fun groupsFor(tab: StudioTab, look: HahoKidLook): List<StudioGroup> = wh
 }
 
 /**
- * "Dandani Teman": a child dresses the Haho boy. Every pick is applied and saved at once, so leaving
+ * "Ganti Seragam": a child dresses the Haho boy. Every pick is applied and saved at once, so leaving
  * never needs an "are you sure", and each tile says its name for children who cannot read yet.
  */
 @Composable
 fun KidStudioScreen(
     look: HahoKidLook,
-    isActiveBuddy: Boolean,
     childName: String,
     onLookChange: (HahoKidLook) -> Unit,
     onSpeak: (String) -> Unit,
-    onWear: () -> Unit,
     onExit: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -245,10 +243,10 @@ fun KidStudioScreen(
                     )
                 }
             }
-            val wearButton: @Composable () -> Unit = {
+            val doneButton: @Composable () -> Unit = {
                 ClayGlassButton(
-                    text = if (isActiveBuddy) "Selesai" else "Pakai Teman Ini",
-                    onClick = onWear,
+                    text = "Selesai",
+                    onClick = onExit,
                     fillColor = ClayCocoa,
                     lipColor = ClayCocoaLip,
                     textColor = SurfaceWhite,
@@ -258,7 +256,7 @@ fun KidStudioScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 12.dp, vertical = if (phoneLandscape) 4.dp else 8.dp)
-                        .testTag("kid_studio_wear")
+                        .testTag("kid_studio_done")
                 )
             }
 
@@ -275,7 +273,7 @@ fun KidStudioScreen(
                         Column(modifier = Modifier.weight(1f - STAGE_SHARE_LANDSCAPE).fillMaxHeight()) {
                             tabs()
                             options(Modifier.weight(1f).fillMaxWidth())
-                            wearButton()
+                            doneButton()
                         }
                     }
                 } else {
@@ -287,7 +285,7 @@ fun KidStudioScreen(
                     )
                     tabs()
                     options(Modifier.weight(1f).fillMaxWidth())
-                    wearButton()
+                    doneButton()
                 }
             }
         }
@@ -314,7 +312,7 @@ private fun StudioHeader(canUndo: Boolean, compact: Boolean, onUndo: () -> Unit,
             modifier = Modifier.testTag("kid_studio_back")
         )
         Text(
-            text = "Dandani Teman",
+            text = "Ganti Seragam",
             style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
             color = ClayCocoa,
             textAlign = TextAlign.Center,
@@ -347,7 +345,7 @@ private fun StudioStage(look: HahoKidLook, onShuffle: () -> Unit, modifier: Modi
             }
         }
     }
-    val description = "Teman Haho, baju ${look.outfit.label}, syal ${look.scarfColor.label}, " +
+    val description = "Haho, baju ${look.outfit.label}, syal ${look.scarfColor.label}, " +
         "gaya ${look.pose.label}"
 
     Box(modifier = modifier) {

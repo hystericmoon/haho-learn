@@ -347,7 +347,7 @@ fun VoicePackFirstPrompt() {
     }
     BigChoiceDialog(
         title = "Untuk orang tua: suara pelajaran",
-        message = "Agar Komo bisa membacakan soal, unduh suara pelajaran dulu (sekitar ${VoicePackPlanner.megabytes(missing.bytes)} MB). Pelajaran tetap bisa dipakai tanpa suara. Nanti bisa diunduh juga di Area Orang Tua.",
+        message = "Agar Haho bisa membacakan soal, unduh suara pelajaran dulu (sekitar ${VoicePackPlanner.megabytes(missing.bytes)} MB). Pelajaran tetap bisa dipakai tanpa suara. Nanti bisa diunduh juga di Area Orang Tua.",
         yesText = "Unduh suara",
         noText = "Nanti saja",
         onYes = { if (manager.isMetered()) askMobileData = true else { manager.download(); finish() } },

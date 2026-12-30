@@ -175,7 +175,7 @@ class SchoolbagHomeUiTest {
                             onStartSpacedReview = {},
                             onOpenPhonicsStudio = {},
                             onSwitchChild = {},
-                            onCreateChild = { _, _, _, _, _ -> },
+                            onCreateChild = { _, _, _, _ -> },
                             onDeleteChild = {}
                         )
                     }
@@ -264,7 +264,7 @@ class SchoolbagHomeUiTest {
                             onStartSpacedReview = {},
                             onOpenPhonicsStudio = {},
                             onSwitchChild = {},
-                            onCreateChild = { _, _, _, _, _ -> },
+                            onCreateChild = { _, _, _, _ -> },
                             onDeleteChild = {}
                         )
                     }

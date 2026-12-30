@@ -139,7 +139,7 @@ class HomeUpdateBannerTest(private val device: String, private val qualifiers: S
                         onChangeGrade = {}, onOpenParentArea = {}, onSelectSubject = {}, onSelectElement = {},
                         onToggleShowAllFase = {}, onStartTopic = { _, _, _ -> }, onStartAdventureStop = {},
                         onSpeakAdventureStory = {}, onStartSpacedReview = {}, onOpenPhonicsStudio = {},
-                        onSwitchChild = {}, onCreateChild = { _, _, _, _, _ -> }, onDeleteChild = {},
+                        onSwitchChild = {}, onCreateChild = { _, _, _, _ -> }, onDeleteChild = {},
                         onSelectHomeRoom = { _, _, _ -> }
                     )
                 }

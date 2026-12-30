@@ -139,16 +139,12 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoPose
-import com.example.ui.components.PaperBuddy
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import com.example.ui.components.kidStageColor
 import com.example.ui.components.KidCrop
 import com.example.ui.components.HahoKidLook
 import com.example.ui.components.HahoKid
 import com.example.ui.components.HahoKidShip
-import com.example.ui.components.BuddyImage
-import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.components.isReducedMotionEnabled
@@ -356,25 +352,16 @@ internal fun SchoolbagTopBar(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    if (state.activePaperBuddy == PaperBuddy.HAHO_KID) {
-                        // On his stage colour: a white peci would vanish on the white pill.
-                        HahoKid(
-                            look = state.activeKidLook,
-                            crop = KidCrop.HEAD,
-                            modifier = Modifier
-                                .size(34.dp)
-                                .clip(CircleShape)
-                                .background(kidStageColor(state.activeKidLook.stage))
-                                .padding(4.dp)
-                        )
-                    } else {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_ic_boat),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(30.dp)
-                        )
-                    }
+                    // On his stage colour: a white peci would vanish on the white pill.
+                    HahoKid(
+                        look = state.activeKidLook,
+                        crop = KidCrop.HEAD,
+                        modifier = Modifier
+                            .size(34.dp)
+                            .clip(CircleShape)
+                            .background(kidStageColor(state.activeKidLook.stage))
+                            .padding(4.dp)
+                    )
                     Text(
                         text = if (compactWidth) {
                             "${state.activeChildName} · K${state.selectedKelas}"
@@ -724,7 +711,7 @@ private fun ClayNavTab(
 
 /**
  * ROOM 1: "Hari Ini" — Option 3 True Edge-to-Edge Full-Screen 3D Clay World
- * with ONE shared ambient animation clock (ocean shimmer, drifting clouds, bobbing ship/buddy)
+ * with ONE shared ambient animation clock (ocean shimmer, drifting clouds, bobbing ship)
  * + HorizontalPager swipe + floating 2-pill world switcher (Tab S2 safe, zero blur).
  */
 @Composable
@@ -1452,7 +1439,7 @@ private fun OceanMissionWorldPage(
             dampingRatio = Spring.DampingRatioMediumBouncy,
             stiffness = Spring.StiffnessMedium
         ),
-        label = "ocean_buddy_hop_y"
+        label = "ocean_hero_hop_y"
     )
     val hopScale by animateFloatAsState(
         targetValue = if (hopping && !reducedMotion) 1.09f else 1f,
@@ -1460,7 +1447,7 @@ private fun OceanMissionWorldPage(
             dampingRatio = Spring.DampingRatioMediumBouncy,
             stiffness = Spring.StiffnessMedium
         ),
-        label = "ocean_buddy_hop_scale"
+        label = "ocean_hero_hop_scale"
     )
 
     val pageVisibility = (1f - pageProgress * 0.72f).coerceIn(0f, 1f)
@@ -1488,26 +1475,11 @@ private fun OceanMissionWorldPage(
                 haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                 hopTick++
             }
-        if (state.activePaperBuddy == PaperBuddy.ORIGAMI_BOAT) {
-            Image(
-                painter = painterResource(id = R.drawable.clay_hero_ship),
-                contentDescription = state.activePaperBuddy.label,
-                contentScale = ContentScale.Fit,
-                modifier = heroModifier
-            )
-        } else if (state.activePaperBuddy == PaperBuddy.HAHO_KID) {
-            HahoKidShip(
-                look = state.activeKidLook,
-                contentDesc = "${state.activePaperBuddy.label} di kapal",
-                modifier = heroModifier
-            )
-        } else {
-            BuddyImage(
-                buddy = state.activePaperBuddy,
-                look = state.activeKidLook,
-                modifier = heroModifier
-            )
-        }
+        HahoKidShip(
+            look = state.activeKidLook,
+            contentDesc = "Haho di kapal",
+            modifier = heroModifier
+        )
 
         // Layer 4: Foreground headline in open sky + chunky CTA above floating dock
         Column(
@@ -3564,7 +3536,7 @@ internal fun MyStuffRoom(
     }
 }
 
-/** The way into "Dandani Teman" from "Karyaku": the whole compact card is one button. */
+/** The way into "Ganti Seragam" from "Karyaku": the whole compact card is one button. */
 @Composable
 private fun KidStudioCard(
     look: HahoKidLook,
@@ -3600,12 +3572,12 @@ private fun KidStudioCard(
                 verticalArrangement = Arrangement.spacedBy(2.dp)
             ) {
                 Text(
-                    text = "Dandani Teman Haho",
+                    text = "Ganti Seragam",
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa
                 )
                 Text(
-                    text = "Ganti baju, syal, dan gayanya!",
+                    text = "Pilih baju, syal, dan gayanya!",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkMuted
                 )

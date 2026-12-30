@@ -71,6 +71,13 @@ class HahoLogoTest {
     }
 
     @Test
+    fun noBoyInTheLogoWhereHahoAlreadyStands() {
+        show(PHONE, content = { Box(Modifier.width(320.dp)) { HahoLogo(100.dp, allowBoy = false) } }) {
+            composeRule.onNodeWithTag("haho_logo_name").assertIsDisplayed()
+        }
+    }
+
+    @Test
     fun loginAndGradePickerShowTheLogo() {
         mapOf("360" to "+w360dp-h640dp-port-xhdpi", "891" to "+w891dp-h411dp-land-xhdpi", "1024" to "+w1024dp-h696dp-land-xhdpi")
             .forEach { (name, size) ->

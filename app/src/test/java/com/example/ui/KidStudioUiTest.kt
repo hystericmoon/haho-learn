@@ -35,7 +35,6 @@ import com.example.ui.components.KidPose
 import com.example.ui.components.KidScarfColor
 import com.example.ui.components.KidScarfPattern
 import com.example.ui.components.KidStage
-import com.example.ui.components.PaperBuddy
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.KidStudioScreen
 import com.example.ui.theme.HahoLearnTheme
@@ -64,7 +63,7 @@ class KidStudioUiTest {
 
     private var look by mutableStateOf(HahoKidLook())
     private val spoken = mutableListOf<String>()
-    private var worn = 0
+    private var exits = 0
 
     private fun idle() {
         shadowOf(Looper.getMainLooper()).idle()
@@ -75,7 +74,6 @@ class KidStudioUiTest {
         qualifiers: String = "+w411dp-h891dp-port-xhdpi",
         fontScale: Float = 1f,
         start: HahoKidLook = HahoKidLook(),
-        isActive: Boolean = false,
         block: (ActivityScenario<ComponentActivity>) -> Unit
     ) {
         RuntimeEnvironment.setQualifiers(qualifiers)
@@ -88,12 +86,10 @@ class KidStudioUiTest {
                     HahoLearnTheme {
                         KidStudioScreen(
                             look = look,
-                            isActiveBuddy = isActive,
                             childName = "Hamid",
                             onLookChange = { look = it },
                             onSpeak = { spoken += it },
-                            onWear = { worn++ },
-                            onExit = {}
+                            onExit = { exits++ }
                         )
                     }
                 }
@@ -122,7 +118,7 @@ class KidStudioUiTest {
         assertEquals(KidOutfit.BATIK, look.outfit)
         assertEquals("Batik", spoken.last())
         composeRule.onNodeWithTag("kid_tile_baju_batik").assertIsSelected()
-        composeRule.onNodeWithContentDescription("Teman Haho, baju Batik, syal Cocok Baju, gaya Angkat Tangan")
+        composeRule.onNodeWithContentDescription("Haho, baju Batik, syal Cocok Baju, gaya Angkat Tangan")
             .assertIsDisplayed()
         composeRule.onNodeWithTag("kid_studio_undo").assertIsEnabled()
         tap("kid_studio_undo")
@@ -172,17 +168,10 @@ class KidStudioUiTest {
     }
 
     @Test
-    fun buttonSaysUseThisBuddyWhenNotActive() = withStudio(isActive = false) {
-        composeRule.onNodeWithText("Pakai Teman Ini").assertIsDisplayed().performClick()
-        idle()
-        assertEquals(1, worn)
-    }
-
-    @Test
-    fun buttonSaysDoneWhenAlreadyActive() = withStudio(isActive = true) {
+    fun doneButtonGoesBack() = withStudio {
         composeRule.onNodeWithText("Selesai").assertIsDisplayed().performClick()
         idle()
-        assertEquals(1, worn)
+        assertEquals(1, exits)
     }
 
     /** No tile or tab label may be ellipsized, clipped or broken in the middle of a word. */
@@ -223,7 +212,7 @@ class KidStudioUiTest {
     private fun checkEveryTab(name: String, qualifiers: String, fontScale: Float, extraShots: Boolean) =
         withStudio(qualifiers = qualifiers, fontScale = fontScale) { scenario ->
             dump(scenario, "studio-$name-baju")
-            composeRule.onNodeWithTag("kid_studio_wear").assertIsDisplayed()
+            composeRule.onNodeWithTag("kid_studio_done").assertIsDisplayed()
             composeRule.onNodeWithTag("kid_studio_shuffle").assertIsDisplayed()
             composeRule.onNodeWithTag("kid_pose_pill").assertIsDisplayed()
             tiles.forEach { (tab, groups) ->
@@ -246,8 +235,7 @@ class KidStudioUiTest {
     @Test
     fun darkStageKeepsThePickVisible() = withStudio(
         start = HahoKidLook(outfit = KidOutfit.BATIK, pose = KidPose.SAD, stage = KidStage.NIGHT),
-        qualifiers = "+w1024dp-h696dp-land-xhdpi",
-        isActive = true
+        qualifiers = "+w1024dp-h696dp-land-xhdpi"
     ) { scenario ->
         tap("kid_tab_latar")
         composeRule.onNodeWithTag("kid_tile_latar_malam").assertIsSelected()
@@ -276,7 +264,6 @@ class KidStudioUiTest {
         selectedKelas = 1,
         activeFase = "A",
         totalStars = 5,
-        activePaperBuddy = PaperBuddy.HAHO_KID,
         childProfiles = listOf(ChildProfileEntity(id = 1L, name = "Hamid", selectedKelas = 1))
     )
 
@@ -301,7 +288,7 @@ class KidStudioUiTest {
                             onStartSpacedReview = {},
                             onOpenPhonicsStudio = {},
                             onSwitchChild = {},
-                            onCreateChild = { _, _, _, _, _ -> },
+                            onCreateChild = { _, _, _, _ -> },
                             onDeleteChild = {},
                             onOpenKidStudio = onStudio
                         )
@@ -318,7 +305,7 @@ class KidStudioUiTest {
     private fun checkWaysIn(name: String, qualifiers: String) {
         var opened = 0
         withHome(qualifiers, { opened++ }) { scenario ->
-            composeRule.onNodeWithContentDescription("Teman Haho di kapal").assertIsDisplayed()
+            composeRule.onNodeWithContentDescription("Haho di kapal").assertIsDisplayed()
             dump(scenario, "home-$name")
             tap("schoolbag_nav_mystuff")
             composeRule.onNodeWithTag("open_kid_studio_card").assertIsDisplayed()
@@ -328,9 +315,8 @@ class KidStudioUiTest {
             assertEquals(1, opened)
 
             tap("profile_switcher_pill")
-            PaperBuddy.entries.forEach {
-                composeRule.onNodeWithTag("pick_active_buddy_${it.id}").performScrollTo().assertIsDisplayed()
-            }
+            composeRule.onNodeWithTag("active_child_haho_card").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("open_kid_studio_from_profile").assertHeightIsAtLeast(64.dp)
             dumpDialog("dialog-$name")
             composeRule.onNodeWithTag("open_kid_studio_from_profile").performScrollTo().performClick()
             idle()

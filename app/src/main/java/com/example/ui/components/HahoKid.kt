@@ -1,5 +1,6 @@
 package com.example.ui.components
 
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -23,6 +24,18 @@ fun kidStageColor(stage: KidStage): Color = when (stage) {
     KidStage.BLUE -> Color(0xFF1F63C6)
     KidStage.PURPLE -> Color(0xFF5B3FA8)
     KidStage.NIGHT -> Color(0xFF17375E)
+}
+
+/** The active child's Haho, provided once at the top of the app. Default look where there is no child yet. */
+val LocalHahoLook = compositionLocalOf { HahoKidLook() }
+
+/**
+ * Haho in the child's own clothes, doing what the moment asks for. Keep a word next to him: a pose
+ * alone does not say how he feels.
+ */
+@Composable
+fun HahoFriend(pose: KidPose, modifier: Modifier = Modifier, contentDesc: String? = null) {
+    HahoKid(look = LocalHahoLook.current.copy(pose = pose), modifier = modifier, contentDesc = contentDesc)
 }
 
 /** The boy, drawn in code. No background of his own. [contentDesc] null means decorative. */

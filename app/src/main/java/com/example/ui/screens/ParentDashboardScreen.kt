@@ -74,7 +74,6 @@ import com.example.ui.components.AutoUpdateCard
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
-import com.example.ui.components.PaperBuddy
 import com.example.ui.components.VoicePackCard
 import com.example.ui.components.VoiceSettingsCard
 import com.example.ui.components.clayGlassSurface
@@ -110,9 +109,8 @@ fun ParentDashboardScreen(
     onChangePin: () -> Unit,
     onChangeGrade: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
+    onCreateChild: (String, Int, String, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
-    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
     onOpenKidStudio: (() -> Unit)? = null,
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit = {},
@@ -196,13 +194,12 @@ fun ParentDashboardScreen(
         ChildProfileDialog(
             profiles = homeState.childProfiles,
             activeChildId = homeState.activeChildId,
-            activePaperBuddy = homeState.activePaperBuddy,
             onDismiss = { showProfileDialog = false },
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild,
-            onSelectPaperBuddy = onSelectPaperBuddy,
             activeKidLook = homeState.activeKidLook,
+            kidLooks = homeState.kidLooks,
             onOpenKidStudio = onOpenKidStudio
         )
     }

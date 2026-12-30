@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -10,7 +12,6 @@ import android.speech.SpeechRecognizer
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -56,17 +57,14 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
-import com.example.R
 import com.example.data.PhonicsMode
 import com.example.ui.PhonicsUiState
 import com.example.ui.components.ClayGlassButton
@@ -265,12 +263,7 @@ fun PhonicsScreen(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_bola),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(96.dp)
-                        )
+                        HahoFriend(pose = KidPose.HAPPY, modifier = Modifier.size(104.dp))
                         Text(
                             text = "Masyaallah, Lafalmu Makin Jelas!",
                             style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),

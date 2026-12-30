@@ -26,11 +26,12 @@ private const val NameRatio = 600f / 379f
  * otherwise the name alone.
  *
  * @param nameHeight height of the logo when the name stands alone.
+ * @param allowBoy false where a Haho already stands nearby, so he is not shown twice.
  */
 @Composable
-fun HahoLogo(nameHeight: Dp, modifier: Modifier = Modifier) {
+fun HahoLogo(nameHeight: Dp, modifier: Modifier = Modifier, allowBoy: Boolean = true) {
     BoxWithConstraints(modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-        val withBoy = maxWidth >= BoyWideFrom
+        val withBoy = allowBoy && maxWidth >= BoyWideFrom
         Image(
             painter = painterResource(if (withBoy) R.drawable.logo_haho_boy else R.drawable.logo_haho_name),
             contentDescription = "Haho Learn",

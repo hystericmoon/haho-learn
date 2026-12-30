@@ -85,7 +85,6 @@ import com.example.data.update.ApkDownloadState
 import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.components.HahoKidLook
-import com.example.ui.components.PaperBuddy
 import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.CancellationException
@@ -187,8 +186,9 @@ data class HomeUiState(
     val activeChildId: Long = 1L,
     val activeChildName: String = "Anak 1",
     val activeChildAvatarColor: String = "mint",
-    val activePaperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
     val activeKidLook: HahoKidLook = HahoKidLook(),
+    /** Every child's own Haho, by child id. */
+    val kidLooks: Map<Long, HahoKidLook> = emptyMap(),
     val childProfiles: List<ChildProfileEntity> = emptyList(),
     val selectedKelas: Int = 0,
     val activeFase: String = "A",
@@ -603,7 +603,7 @@ class HahoViewModel(
                 val damdaman = activeChild?.let { damdamanStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val kelereng = activeChild?.let { kelerengStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val bolaBekel = activeChild?.let { bolaBekelStateFor(it.cloudKey) } ?: MiniGamePlayState()
-                val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
+                val kidLooks = snap.children.associate { it.id to kidLookFor(it.cloudKey) }
                 val kidLook = activeChild?.let { kidLookFor(it.cloudKey) } ?: HahoKidLook()
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey, scrapbookScene) } ?: emptyList()
@@ -632,8 +632,8 @@ class HahoViewModel(
                         activeChildId = activeChildId,
                         activeChildName = activeChild?.name ?: "Anak 1",
                         activeChildAvatarColor = activeChild?.avatarColor ?: "mint",
-                        activePaperBuddy = activeBuddy,
                         activeKidLook = kidLook,
+                        kidLooks = kidLooks,
                         childProfiles = snap.children,
                         selectedKelas = kelas,
                         activeFase = fase,
@@ -1087,8 +1087,7 @@ class HahoViewModel(
         name: String,
         kelas: Int,
         avatarColor: String,
-        schoolType: String = SchoolType.UMUM.id,
-        paperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT
+        schoolType: String = SchoolType.UMUM.id
     ) {
         speaker.stop()
         loadedKey = null
@@ -1099,9 +1098,6 @@ class HahoViewModel(
                 avatarColor = avatarColor,
                 schoolType = schoolType
             )
-            repository.getChildProfileOnce(newId)?.let { created ->
-                audioPrefs.edit().putString("paper_buddy_${created.cloudKey}", paperBuddy.id).apply()
-            }
             pushChildAndHouseholdInBackground(newId)
         }
     }
@@ -1129,37 +1125,21 @@ class HahoViewModel(
         }
     }
 
-    private fun paperBuddyFor(cloudKey: Long): PaperBuddy =
-        PaperBuddy.fromId(audioPrefs.getString("paper_buddy_$cloudKey", PaperBuddy.ORIGAMI_BOAT.id))
-
-    fun setActivePaperBuddy(buddy: PaperBuddy) {
-        val state = _homeState.value
-        val activeChild = state.childProfiles.firstOrNull { it.id == state.activeChildId } ?: return
-        audioPrefs.edit().putString("paper_buddy_${activeChild.cloudKey}", buddy.id).apply()
-        _homeState.update { it.copy(activePaperBuddy = buddy) }
-    }
-
     private fun kidLookFor(cloudKey: Long): HahoKidLook =
         HahoKidLook.decode(audioPrefs.getString("haho_look_$cloudKey", null))
 
-    /** "Dandani Teman": every pick is saved at once, per child, on this device only. */
+    /** "Ganti Seragam": every pick is saved at once, per child, on this device only. */
     fun setKidLook(look: HahoKidLook) {
         val state = _homeState.value
         val activeChild = state.childProfiles.firstOrNull { it.id == state.activeChildId } ?: return
         audioPrefs.edit().putString("haho_look_${activeChild.cloudKey}", look.encode()).apply()
-        _homeState.update { it.copy(activeKidLook = look) }
+        _homeState.update { it.copy(activeKidLook = look, kidLooks = it.kidLooks + (activeChild.id to look)) }
     }
 
     fun openKidStudio() {
         speaker.stop()
         returnToParentAfterActivity = _homeState.value.screen == AppScreen.PARENT_DASHBOARD
         _homeState.update { it.copy(screen = AppScreen.KID_STUDIO) }
-    }
-
-    /** The boy becomes the learning buddy, then the studio closes. */
-    fun wearKid() {
-        setActivePaperBuddy(PaperBuddy.HAHO_KID)
-        exitActivity()
     }
 
     private fun isBainaYadaikEnabledFor(cloudKey: Long): Boolean =
@@ -1583,6 +1563,7 @@ class HahoViewModel(
                         .remove("bola_bekel_on_$cloudKey")
                         .remove("susun_batik_limit_$cloudKey")
                         .remove("haho_look_$cloudKey")
+                        .remove("paper_buddy_$cloudKey") // written by older versions
                         .apply()
                 }
             }

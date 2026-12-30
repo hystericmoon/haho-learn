@@ -553,7 +553,7 @@ fun HahoStickerBadge(
 /**
  * Energetic Chartreuse Lime (#DDE062) / Blush Peach (#F5C5A8) Feedback Banner.
  * Enters from scale 0.96f + slide in 220ms ease-out; exits faster (150ms).
- * Pairs 100%-inanimate Perahu Kertas Komo + icon + clear Bahasa Indonesia + sharp Jet Black pill CTA.
+ * Pairs Haho + icon + clear Bahasa Indonesia + sharp Jet Black pill CTA.
  */
 @Composable
 fun HahoFeedbackSheet(
@@ -608,11 +608,10 @@ fun HahoFeedbackSheet(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
-                        KomoMascot(
-                            pose = if (isCorrect) KomoPose.CHEERING else KomoPose.TRY_AGAIN,
-                            size = 64.dp,
-                            animate = false,
-                            contentDesc = if (isCorrect) "Perahu Komo bersinar" else "Perahu Komo menyemangati"
+                        HahoFriend(
+                            pose = if (isCorrect) KidPose.HAPPY else KidPose.REST,
+                            modifier = Modifier.size(80.dp),
+                            contentDesc = if (isCorrect) "Haho ikut senang" else "Haho menyemangati"
                         )
 
                         Column(
@@ -665,11 +664,10 @@ fun HahoFeedbackSheet(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(12.dp)
                         ) {
-                            KomoMascot(
-                                pose = if (isCorrect) KomoPose.CHEERING else KomoPose.TRY_AGAIN,
-                                size = if (large) 62.dp else 50.dp,
-                                animate = false,
-                                contentDesc = if (isCorrect) "Perahu Komo bersinar" else "Perahu Komo menyemangati"
+                            HahoFriend(
+                                pose = if (isCorrect) KidPose.HAPPY else KidPose.REST,
+                                modifier = Modifier.size(if (large) 72.dp else 60.dp),
+                                contentDesc = if (isCorrect) "Haho ikut senang" else "Haho menyemangati"
                             )
                             Column(
                                 modifier = Modifier.weight(1f),

@@ -1,7 +1,7 @@
 package com.example.ui.components
 
 /**
- * What the Haho boy wears, holds and does. Every part is free to pick in "Dandani Teman".
+ * What the Haho boy wears, holds and does. Every part is free to pick in "Ganti Seragam".
  * Hard rule: his face stays fully blank (no eyes, nose, mouth or glasses) and his hands have no fingers.
  * The ids are saved on tablets: never rename one, only add.
  */

@@ -61,7 +61,6 @@ import com.example.ui.screens.CoPlayScreen
 import com.example.ui.screens.CreateReflectScreen
 import com.example.ui.screens.FlashcardScreen
 import com.example.ui.screens.GradePickerScreen
-import com.example.ui.components.PaperBuddy
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.KidStudioScreen
 import com.example.ui.screens.MengajiScreen
@@ -345,7 +344,8 @@ internal fun HahoAppContent(
     }
 
     androidx.compose.runtime.CompositionLocalProvider(
-        com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing
+        com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing,
+        com.example.ui.components.LocalHahoLook provides homeState.activeKidLook
     ) {
     Box(modifier = Modifier.fillMaxSize()) {
         when (homeState.screen) {
@@ -413,7 +413,6 @@ internal fun HahoAppContent(
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
-                    onSelectPaperBuddy = viewModel::setActivePaperBuddy,
                     onOpenKidStudio = viewModel::openKidStudio,
                     onSelectHomeRoom = viewModel::selectHomeRoom
                 )
@@ -678,11 +677,9 @@ internal fun HahoAppContent(
             AppScreen.KID_STUDIO -> {
                 KidStudioScreen(
                     look = homeState.activeKidLook,
-                    isActiveBuddy = homeState.activePaperBuddy == PaperBuddy.HAHO_KID,
                     childName = homeState.activeChildName,
                     onLookChange = viewModel::setKidLook,
                     onSpeak = viewModel::speakUiText,
-                    onWear = viewModel::wearKid,
                     onExit = viewModel::exitActivity
                 )
             }
@@ -711,7 +708,6 @@ internal fun HahoAppContent(
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
-                    onSelectPaperBuddy = viewModel::setActivePaperBuddy,
                     onOpenKidStudio = viewModel::openKidStudio,
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
                     onToggleArabic = viewModel::setArabicEnabled,
@@ -820,7 +816,6 @@ internal fun HahoAppContent(
 
         PopUpBookOpeningOverlay(
             visible = showBookOpening,
-            activeBuddy = homeState.activePaperBuddy,
             onFinished = { showBookOpening = false }
         )
     }

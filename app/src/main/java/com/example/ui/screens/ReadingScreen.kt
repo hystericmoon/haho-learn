@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import com.example.ui.components.KidPose
+import com.example.ui.components.HahoFriend
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -78,7 +80,7 @@ import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
-import com.example.ui.components.KomoHintDialog
+import com.example.ui.components.HahoHintDialog
 import com.example.ui.components.ScriptText
 import com.example.ui.components.StorySceneBanner
 import com.example.ui.components.answerOptionState
@@ -428,8 +430,8 @@ fun ReadingScreen(
         }
 
         if (state.showHint && question.hint.isNotBlank()) {
-            KomoHintDialog(
-                title = "Petunjuk Komo",
+            HahoHintDialog(
+                title = "Petunjuk Haho",
                 hint = question.hint,
                 onDismiss = onToggleHint
             )
@@ -767,10 +769,9 @@ private fun ReadingCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.clay_buddy_bola),
-                    contentDescription = "Sahabat Bola merayakan keberhasilan membaca",
-                    contentScale = ContentScale.Fit,
+                HahoFriend(
+                    pose = KidPose.HAPPY,
+                    contentDesc = "Haho merayakan keberhasilan membaca",
                     modifier = Modifier.size(116.dp)
                 )
                 Text(

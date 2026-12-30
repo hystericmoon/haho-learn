@@ -11,7 +11,6 @@ import com.example.data.update.AppUpdateManager
 import com.example.ui.components.HahoKidLook
 import com.example.ui.components.KidOutfit
 import com.example.ui.components.KidScarfColor
-import com.example.ui.components.PaperBuddy
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -80,29 +79,56 @@ class KidLookViewModelTest {
 
     @Test
     fun dressingSavesAtOnceAndSurvivesARestart() {
-        assertEquals(PaperBuddy.ORIGAMI_BOAT, vm.homeState.value.activePaperBuddy)
         vm.openKidStudio()
         assertEquals(AppScreen.KID_STUDIO, vm.homeState.value.screen)
         vm.setKidLook(batik)
-        assertEquals("dressing alone does not swap the buddy", PaperBuddy.ORIGAMI_BOAT, vm.homeState.value.activePaperBuddy)
-        vm.wearKid()
+        vm.exitActivity()
         waitFor("home again") { vm.homeState.value.screen == AppScreen.HOME }
 
         val again = newViewModel()
         waitFor("saved look") { again.homeState.value.activeKidLook == batik }
-        assertEquals(PaperBuddy.HAHO_KID, again.homeState.value.activePaperBuddy)
     }
 
     @Test
     fun anotherChildHasTheirOwnLook() {
         val first = vm.homeState.value.activeChildId
         vm.setKidLook(batik)
-        vm.createChildProfile("Aisyah", 2, "mint", paperBuddy = PaperBuddy.HAHO_KID)
+        vm.createChildProfile("Aisyah", 2, "mint")
         waitFor("two children") { vm.homeState.value.childProfiles.size == 2 }
         vm.switchChildProfile(vm.homeState.value.childProfiles.first { it.name == "Aisyah" }.id)
         waitFor("second child") { vm.homeState.value.activeChildName == "Aisyah" }
         waitFor("default look") { vm.homeState.value.activeKidLook == HahoKidLook() }
         vm.switchChildProfile(first)
         waitFor("first look back") { vm.homeState.value.activeKidLook == batik }
+    }
+
+    @Test
+    fun anOldTabletsBuddyChoiceIsIgnoredAndRowsKeepTheirOwnLooks() {
+        val first = vm.homeState.value.activeChildId
+        val cloudKey = vm.homeState.value.childProfiles.first { it.id == first }.cloudKey
+        audio.edit().putString("paper_buddy_$cloudKey", "rocket").commit()
+        vm.setKidLook(batik)
+
+        // A restart with the old choice still on disk: it loads, and Haho is there as dressed.
+        val again = newViewModel()
+        waitFor("home") { again.homeState.value.screen == AppScreen.HOME }
+        waitFor("saved look") { again.homeState.value.activeKidLook == batik }
+        assertEquals("rocket", audio.getString("paper_buddy_$cloudKey", null))
+
+        again.createChildProfile("Aisyah", 2, "mint")
+        waitFor("two children") { again.homeState.value.childProfiles.size == 2 }
+        val second = again.homeState.value.childProfiles.first { it.name == "Aisyah" }
+        again.switchChildProfile(second.id)
+        waitFor("second child") { again.homeState.value.activeChildName == "Aisyah" }
+        waitFor("a look per child") {
+            again.homeState.value.kidLooks == mapOf(first to batik, second.id to HahoKidLook())
+        }
+        val garden = HahoKidLook(outfit = KidOutfit.GARDEN)
+        again.setKidLook(garden)
+        assertEquals(mapOf(first to batik, second.id to garden), again.homeState.value.kidLooks)
+        assertEquals(null, audio.getString("paper_buddy_${second.cloudKey}", null))
+
+        again.deleteChildProfile(first)
+        waitFor("old keys cleared") { audio.getString("paper_buddy_$cloudKey", null) == null }
     }
 }

@@ -1,6 +1,5 @@
 package com.example.ui.components
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -35,15 +34,12 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import kotlinx.coroutines.launch
-import com.example.R
 import com.example.data.model.StudyCard
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -302,12 +298,7 @@ private fun LearnFirstCompactCard(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.clay_buddy_komo),
-                        contentDescription = null,
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(34.dp)
-                    )
+                    HahoFriend(pose = KidPose.THINK, modifier = Modifier.size(48.dp))
                     Text(
                         text = card.example,
                         style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
@@ -340,11 +331,11 @@ fun LearnFirstIntroView(
 }
 
 /**
- * Clean Clay + Glass popup dialog for "Petunjuk Komo" so tapping the lightbulb never shifts
+ * Clean Clay + Glass popup dialog for "Petunjuk Haho" so tapping the lightbulb never shifts
  * the question or answer buttons around.
  */
 @Composable
-fun KomoHintDialog(
+fun HahoHintDialog(
     title: String,
     hint: String,
     onDismiss: () -> Unit,
@@ -380,12 +371,7 @@ fun KomoHintDialog(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_komo),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(56.dp)
-                        )
+                        HahoFriend(pose = KidPose.THINK, modifier = Modifier.size(72.dp))
                         Text(
                             text = title,
                             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
