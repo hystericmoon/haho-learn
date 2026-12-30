@@ -11,10 +11,11 @@ import com.example.R
 import com.example.ui.components.decodePicture
 import com.example.ui.components.decodeScreenPicture
 import com.example.ui.components.isLowRam
+import java.util.concurrent.ConcurrentHashMap
+import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import kotlin.math.min
 
 /**
  * Decodes Layangan WebP sprites at bounded display sizes off the main thread,
@@ -26,11 +27,12 @@ internal class LayanganArtCache(
     val cloudBitmap: Bitmap?,
     val spoolBitmap: Bitmap?,
     val hoopBitmap: Bitmap?,
-    val pinwheelBitmap: Bitmap?,
-    private val kiteSprites: Map<Pair<LayanganShape, LayanganMotif>, Bitmap>
+    val pinwheelBitmap: Bitmap?
 ) {
-    fun kiteFor(shape: LayanganShape, motif: LayanganMotif): Bitmap? =
-        kiteSprites[shape to motif]
+    private val kiteSprites = ConcurrentHashMap<Pair<LayanganShape, LayanganMotif>, Bitmap>()
+
+    fun kiteFor(shape: LayanganShape, motif: LayanganMotif): Bitmap =
+        kiteSprites.getOrPut(shape to motif) { bakeKiteBitmap(shape, motif, SPRITE_KITE_PX) }
 
     companion object {
         private const val SPRITE_KITE_PX = 256
@@ -47,7 +49,7 @@ internal class LayanganArtCache(
                 sky == LayanganSky.PANTAI -> R.drawable.lyg_bg_pantai_land
                 else -> R.drawable.lyg_bg_senja_land
             }
-            val bg = res.decodeScreenPicture(bgRes, isPortrait, lowRam = context.isLowRam())
+            val bg = res.decodeScreenPicture(bgRes, isPortrait, Bitmap.Config.RGB_565, context.isLowRam())
             // The board sizes its things from the screen's short side.
             val unit = min(res.displayMetrics.widthPixels, res.displayMetrics.heightPixels)
             fun sprite(id: Int, share: Float, height: Float = 1f): Bitmap? =
@@ -57,13 +59,7 @@ internal class LayanganArtCache(
             val hoop = sprite(R.drawable.lyg_ring_pita, 0.26f)
             val pinwheel = sprite(R.drawable.lyg_pinwheel, 0.15f)
 
-            val sprites = mutableMapOf<Pair<LayanganShape, LayanganMotif>, Bitmap>()
-            for (shape in LayanganShape.entries) {
-                for (motif in LayanganMotif.entries) {
-                    sprites[shape to motif] = bakeKiteBitmap(shape, motif, SPRITE_KITE_PX)
-                }
-            }
-            LayanganArtCache(bg, cloud, spool, hoop, pinwheel, sprites)
+            LayanganArtCache(bg, cloud, spool, hoop, pinwheel)
         }
 
         /** Quick synchronous sprite bake for Collection previews or fallback. */

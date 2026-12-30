@@ -6,7 +6,7 @@ Last updated: 2026-12-30
 > **Unfinished work is on the branch `claude/everything-3d`, not on `main`.** It holds the large-text fixes (also alone in PR 25), the new 3D pictures and the sharp picture loader. Nothing of it is merged or released.
 
 **A. Finish "every picture in the new 3D style, very sharp"** (owner's request)
-   1. Loader: `ui/components/Picture.kt` loads each picture at the size it is shown. It was stopped halfway: check every raster goes through it, finish the tests, and check memory for an old tablet with 1 GB RAM. Brief: `docs/gambar-3d/brief/LOADER.md`.
+   1. ~~Loader: `ui/components/Picture.kt`~~ — **done on `claude/everything-3d` (2026-12-30).** Every raster picture routes through `Picture.kt`, 1 GB RAM protections and cache trims are in place, `PictureSharpnessTest` added, full unit tests pass (409 run, 0 failed, 21 skipped), `periksa_bahasa.py` clean. Not yet tried on a real 1 GB physical tablet.
    2. Look at each game (Bola Bekel, Congklak, Dam-daman, Layangan, Kelereng, Engklek, Susun Batik) and the story screen with the new pictures, on phone and tablet. The pictures were only checked by themselves: holes, lines and pieces may not line up with what the code draws.
    3. Story screen: the camel is gone, a 3D tumbleweed rolls instead (`StorySceneCanvas.kt`). Not seen on a screen yet.
    4. Make the 7 backgrounds still missing: list and command in `docs/gambar-3d/README.md`.
@@ -31,10 +31,11 @@ Older items:
 Use this in Antigravity or AI Studio:
 
 ```
-Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Switch to the branch claude/everything-3d: the unfinished work is there. Continue with "Next up" part A, step 1. Do not push to main, raise the version or publish without my yes. Keep replies short and plain, and show me pictures of the real screens.
+Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Switch to the branch claude/everything-3d: the unfinished work is there. Continue with "Next up" part A, step 2. Do not push to main, raise the version or publish without my yes. Keep replies short and plain, and show me pictures of the real screens.
 ```
 
 ## History
+- 2026-12-30: **Picture loader finished and hardened for 1 GB RAM** on `claude/everything-3d` (not merged, version unchanged): routed the last two raster callers (`StorySceneCanvas.kt` tumbleweed and `SusunBatikArtCache.kt` cloth decode) through `Picture.kt`, broadened `isLowRam()` (also catches `<= 1.5 GB` total RAM and `<= 128 MB` heap), added `PictureCache.trim()` + oversized-bitmap guard + odd-width retry guard, wired memory trim into `HahoKidFigure.kt`, switched opaque game backgrounds (`BolaBekel`, `Damdaman`, `Kelereng`, `Layangan`, `HahoKidShip` sea) to `RGB_565` and single-orientation caching, made `Layangan` kite sprites lazy, lowered `SusunBatik` low-RAM cloth cache to 6 MB, fixed the 2 stale test expectations (`SusunBatikPlayTest` 512/1024 → 640/1280, `PictureTest` 288 → 144), and added `PictureTest` guards + `PictureSharpnessTest` (lists the 9 backgrounds planned for Task 3). Verified: `409` tests run, `0` failed, `21` skipped; `periksa_bahasa.py` clean (`0` findings); `:app:assembleDebug` PASS.
 - 2026-12-30: **Everything in 3D, in progress** on `claude/everything-3d` (not merged, version unchanged): 24 stickers, 25 icons, 6 story backgrounds, the home picture and nearly all game pictures made again in the new style at higher resolution. No faces in any of them. The camel is replaced by a tumbleweed. Large-text fixes and the half-finished sharp loader are merged in. Full suite: 404 run, 2 failed (both in the unfinished loader, see `docs/ANTIGRAVITY.md`), 21 skipped.
 - 2026-12-30: Released **`v1.36 (build 40)`** to **`main` (stable)** with the owner's yes: the yellow logo inside the app, nothing else changed. Full suite on this version: 384 tests, 0 failures, 18 skipped (optional runs). Not tried on a real tablet.
 - 2026-12-30: The yellow logo and the low-window name went live on learn.hahostudio.id. The still pictures (first paint, and devices without 3D) had kept the old layout, so on a phone held sideways the name sat behind the buttons there. New `start-low` and `flat-low` pictures for windows up to 620 px high, made by `npm run posters`.

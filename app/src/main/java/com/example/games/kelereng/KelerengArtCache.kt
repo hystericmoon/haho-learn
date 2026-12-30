@@ -99,24 +99,18 @@ internal class KelerengCourtGeometry(
  */
 internal class KelerengArtCache(private val resources: Resources, private val lowRam: Boolean = false) {
 
-    private var cachedBgLand: ImageBitmap? = null
-    private var cachedBgPort: ImageBitmap? = null
+    private var background: Pair<Boolean, ImageBitmap>? = null
     private var bakedKey: String = ""
     private var bakedCourt: ImageBitmap? = null
     private val sprites = SpriteCache(resources)
 
     fun background(isLandscape: Boolean): ImageBitmap? {
-        if (isLandscape) {
-            if (cachedBgLand == null) {
-                cachedBgLand = resources.decodeScreenPicture(R.drawable.klr_bg_land, isPortrait = false, lowRam = lowRam)?.asImageBitmap()
-            }
-            return cachedBgLand
-        } else {
-            if (cachedBgPort == null) {
-                cachedBgPort = resources.decodeScreenPicture(R.drawable.klr_bg_port, isPortrait = true, lowRam = lowRam)?.asImageBitmap()
-            }
-            return cachedBgPort
-        }
+        background?.takeIf { it.first == isLandscape }?.let { return it.second }
+        background = null
+        val res = if (isLandscape) R.drawable.klr_bg_land else R.drawable.klr_bg_port
+        return resources.decodeScreenPicture(res, isPortrait = !isLandscape, config = Bitmap.Config.RGB_565, lowRam = lowRam)
+            ?.asImageBitmap()
+            ?.also { background = isLandscape to it }
     }
 
     /** [px]: the largest the marble is drawn. */
@@ -243,8 +237,7 @@ internal class KelerengArtCache(private val resources: Resources, private val lo
     }
 
     fun release() {
-        cachedBgLand = null
-        cachedBgPort = null
+        background = null
         bakedCourt = null
         bakedKey = ""
         sprites.clear()

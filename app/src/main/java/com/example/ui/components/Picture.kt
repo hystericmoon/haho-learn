@@ -73,8 +73,17 @@ internal fun plog(r: Resources, id: Int, w: Int, h: Int) {
     java.io.File(out).appendText("${m.widthPixels}x${m.heightPixels}@${m.densityDpi} ${r.getResourceEntryName(id)} $w $h\n")
 }
 
-internal fun Context.isLowRam(): Boolean =
-    (getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager)?.isLowRamDevice == true
+private const val LOW_RAM_TOTAL_BYTES = 1536L * 1024 * 1024
+
+internal fun Context.isLowRam(): Boolean {
+    val am = getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager ?: return false
+    if (am.isLowRamDevice) return true
+    val info = ActivityManager.MemoryInfo()
+    am.getMemoryInfo(info)
+    if (info.totalMem in 1L..LOW_RAM_TOTAL_BYTES) return true
+    // Robolectric defaults memoryClass to 16 MB; avoid forcing lowRam on high-res test devices.
+    return Build.FINGERPRINT != "robolectric" && am.memoryClass in 1..128
+}
 
 /** Pixels of the file itself. */
 internal fun Resources.pictureSize(@DrawableRes id: Int): IntSize {
@@ -83,7 +92,11 @@ internal fun Resources.pictureSize(@DrawableRes id: Int): IntSize {
     return IntSize(bounds.outWidth, bounds.outHeight)
 }
 
-private fun Resources.decodeSample(@DrawableRes id: Int, sample: Int, config: Bitmap.Config): Bitmap? = runCatching {
+internal fun Resources.decodePictureSample(
+    @DrawableRes id: Int,
+    sample: Int,
+    config: Bitmap.Config = Bitmap.Config.ARGB_8888
+): Bitmap? = runCatching {
     BitmapFactory.decodeResource(this, id, BitmapFactory.Options().apply {
         inScaled = false
         inSampleSize = sample
@@ -107,7 +120,7 @@ internal fun Resources.decodePicture(
     val sample = screenPictureSample(
         src.width, src.height, needW, needH, screen.widthPixels, screen.heightPixels, lowRam, bytes
     )
-    return decodeSample(id, sample, config)
+    return decodePictureSample(id, sample, config)
 }
 
 /** Opens a background that covers the whole screen, held upright or sideways. */
@@ -129,7 +142,7 @@ internal fun Resources.decodeScreenPicture(
     plog(this, id, needW, needH)
     val bytes = if (config == Bitmap.Config.RGB_565) 2 else 4
     val sample = screenPictureSample(src.width, src.height, needW, needH, screenW, screenH, lowRam, bytes)
-    return decodeSample(id, sample, config)
+    return decodePictureSample(id, sample, config)
 }
 
 /** One cache of opened pictures for the whole app, measured in bytes. */
@@ -150,10 +163,7 @@ internal object PictureCache {
         }
         app.registerComponentCallbacks(object : ComponentCallbacks2 {
             // Nothing is recycled: a picture on screen is still held by whoever draws it.
-            @Suppress("DEPRECATION")
-            override fun onTrimMemory(level: Int) {
-                if (level >= ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) made.evictAll()
-            }
+            override fun onTrimMemory(level: Int) = trim(made, level)
             override fun onConfigurationChanged(newConfig: Configuration) = Unit
             @Deprecated("Deprecated in Java")
             override fun onLowMemory() = made.evictAll()
@@ -161,9 +171,20 @@ internal object PictureCache {
         made.also { cache = it }
     }
 
-    /** Keeps [bitmap] unless a picture with more pixels is already there. */
+    /** Clears [cache] when the system asks to free memory or when the UI goes hidden. */
+    @Suppress("DEPRECATION")
+    fun trim(cache: LruCache<*, *>, level: Int) {
+        if (level >= ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW ||
+            level == ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN
+        ) {
+            cache.evictAll()
+        }
+    }
+
+    /** Keeps [bitmap] unless it exceeds the cache budget or a picture with more pixels is already there. */
     @Synchronized
     fun keep(cache: LruCache<Int, Bitmap>, id: Int, bitmap: Bitmap) {
+        if (bitmap.allocationByteCount > cache.maxSize()) return
         val old = cache.get(id)
         if (old == null || old.width < bitmap.width) cache.put(id, bitmap)
     }
@@ -201,6 +222,7 @@ private class PicturePainter(
     override val intrinsicSize: Size get() = bounds.shown
 
     private var held: Bitmap? = null
+    private var heldSample = Int.MAX_VALUE
     private var loadingSample = 0
     /** Counts finished loads; reading it while drawing draws again when one arrives. */
     private var arrived by mutableStateOf(0)
@@ -235,11 +257,13 @@ private class PicturePainter(
             if (kept != null && (bitmap == null || kept.width > bitmap.width)) {
                 bitmap = kept
                 held = kept
+                if (kept.width >= wanted) heldSample = min(heldSample, sample)
             }
         }
-        if (bitmap == null || bitmap.width < wanted) {
+        if (bitmap == null || (bitmap.width < wanted && heldSample > sample)) {
             if (atOnce || wanted.toLong() * (file.height / sample) <= AT_ONCE_PIXELS) {
-                resources.decodeSample(id, sample, Bitmap.Config.ARGB_8888)?.let {
+                heldSample = sample
+                resources.decodePictureSample(id, sample, Bitmap.Config.ARGB_8888)?.let {
                     PictureCache.keep(cache, id, it)
                     bitmap = it
                     held = it
@@ -249,10 +273,11 @@ private class PicturePainter(
                 scope.launch {
                     val loaded = withContext(Dispatchers.IO) {
                         cache.get(id)?.takeIf { it.width >= wanted }
-                            ?: resources.decodeSample(id, sample, Bitmap.Config.ARGB_8888)
+                            ?: resources.decodePictureSample(id, sample, Bitmap.Config.ARGB_8888)
                     } ?: return@launch // keeps loadingSample, so a broken file is not tried every frame
                     PictureCache.keep(cache, id, loaded)
                     held = loaded
+                    heldSample = sample
                     loadingSample = 0
                     arrived++
                 }

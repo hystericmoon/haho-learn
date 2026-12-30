@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
@@ -30,17 +31,21 @@ import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.decodePicture
+import com.example.ui.components.isLowRam
 import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayGlassWhite
@@ -99,7 +104,18 @@ fun StorySceneCard(
 
     val isDesert = theme == "desert_night" || theme == "oasis_well"
     val isNight = theme == "desert_night" || theme == "lantern_study"
-    val tumbleweed = ImageBitmap.imageResource(R.drawable.clay_tumbleweed)
+    val context = LocalContext.current
+    val tumbleweedPx = with(LocalDensity.current) { (15f * density * 2f).roundToInt().coerceAtLeast(1) }
+    val tumbleweed = remember(isDesert, tumbleweedPx) {
+        if (isDesert) {
+            context.resources.decodePicture(
+                R.drawable.clay_tumbleweed,
+                tumbleweedPx,
+                tumbleweedPx,
+                lowRam = context.isLowRam()
+            )?.asImageBitmap()
+        } else null
+    }
 
     Box(
         modifier = modifier
@@ -165,7 +181,7 @@ fun StorySceneCard(
                 }
 
                 // 2. A dry tumbleweed rolling over the sand with small hops
-                if (isDesert) {
+                if (isDesert && tumbleweed != null) {
                     val night = theme == "desert_night"
                     val radius = (if (night) 15f else 14f) * density
                     val travel = (phase * 1.18f - 0.09f) * w

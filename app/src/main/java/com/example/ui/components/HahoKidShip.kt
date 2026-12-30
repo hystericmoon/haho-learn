@@ -1,5 +1,6 @@
 package com.example.ui.components
 
+import android.graphics.Bitmap
 import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
@@ -198,7 +199,7 @@ fun HahoKidShip(
             SeaFrame(picture, fit, Size(w, h), besideCard, slack = with(density) { 8.dp.toPx() }, sheetCorner = with(density) { 40.dp.toPx() })
         }
         SideEffect { placement.frame.value = frame }
-        val sea = rememberLayer(picture.sea, fit)
+        val sea = rememberLayer(picture.sea, fit, opaque = true)
         val clouds = picture.clouds.map { rememberLayer(it, fit) }
         val ship = rememberLayer(picture.ship, fit)
         val rim = rememberLayer(picture.rim, fit)
@@ -319,14 +320,14 @@ private fun DrawScope.drawLayer(image: ImageBitmap, layer: SeaLayer) {
 
 /** Opens a layer as large as it is drawn. */
 @Composable
-private fun rememberLayer(layer: SeaLayer, fit: Float): ImageBitmap {
+private fun rememberLayer(layer: SeaLayer, fit: Float, opaque: Boolean = false): ImageBitmap {
     val context = LocalContext.current
     val id = layer.image
     val needW = (layer.width * fit).roundToInt()
     val needH = (layer.height * fit).roundToInt()
-    return remember(id, needW, needH) {
-        plog(context.resources, id, needW, needH)
-        requireNotNull(context.resources.decodePicture(id, needW, needH, lowRam = context.isLowRam())).asImageBitmap()
+    return remember(id, needW, needH, opaque) {
+        val config = if (opaque) Bitmap.Config.RGB_565 else Bitmap.Config.ARGB_8888
+        requireNotNull(context.resources.decodePicture(id, needW, needH, config = config, lowRam = context.isLowRam())).asImageBitmap()
     }
 }
 

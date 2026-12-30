@@ -1,7 +1,8 @@
 package com.example.ui.components
 
-import android.app.ActivityManager
+import android.content.ComponentCallbacks2
 import android.content.Context
+import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
@@ -172,10 +173,18 @@ internal object KidPieces {
         }
         val sample = pictureSample(file.width, file.height, needW.roundToInt(), needH.roundToInt())
         val kept = opened ?: run {
-            val low = (context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager)?.isLowRamDevice == true
+            val low = context.isLowRam()
             object : LruCache<String, Bitmap>(if (low) 2 shl 20 else 12 shl 20) {
                 override fun sizeOf(key: String, value: Bitmap) = value.byteCount
-            }.also { opened = it }
+            }.also { lru ->
+                context.applicationContext.registerComponentCallbacks(object : ComponentCallbacks2 {
+                    override fun onTrimMemory(level: Int) = PictureCache.trim(lru, level)
+                    override fun onConfigurationChanged(newConfig: Configuration) = Unit
+                    @Deprecated("Deprecated in Java")
+                    override fun onLowMemory() = lru.evictAll()
+                })
+                opened = lru
+            }
         }
         val key = "$name/$sample"
         return kept[key] ?: context.assets.open("$DIR$name.webp").use {

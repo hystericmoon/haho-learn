@@ -4,7 +4,6 @@ import android.app.ActivityManager
 import android.content.Context
 import android.content.res.Resources
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas as AndroidCanvas
 import android.graphics.Color as AndroidColor
 import android.graphics.LinearGradient
@@ -25,7 +24,9 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.unit.IntSize
 import com.example.R
 import com.example.ui.components.decodePicture
+import com.example.ui.components.decodePictureSample
 import com.example.ui.components.decodeScreenPicture
+import com.example.ui.components.isLowRam
 import com.example.ui.components.pictureSample
 import com.example.ui.components.pictureSize
 import kotlinx.coroutines.Dispatchers
@@ -495,13 +496,7 @@ internal class SusunBatikArtCache(
         @DrawableRes resId: Int,
         sampleSize: Int,
         config: Bitmap.Config = Bitmap.Config.ARGB_8888
-    ): Bitmap? {
-        val opts = BitmapFactory.Options().apply {
-            inSampleSize = sampleSize
-            inPreferredConfig = config
-        }
-        return BitmapFactory.decodeResource(resources, resId, opts)
-    }
+    ): Bitmap? = resources.decodePictureSample(resId, sampleSize, config)
 
     companion object {
         const val STRIP_CLOTH_DP = 720
@@ -509,11 +504,11 @@ internal class SusunBatikArtCache(
         const val INSPECT_CLOTH_DP = 520
         const val CARD_CLOTH_DP = 360
         const val DEFAULT_CLOTH_CACHE_BYTES = 24 * 1024 * 1024
-        const val LOW_RAM_CLOTH_CACHE_BYTES = 12 * 1024 * 1024
+        const val LOW_RAM_CLOTH_CACHE_BYTES = 6 * 1024 * 1024
 
         fun clothCacheBytesFor(context: Context): Int {
             val am = context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
-            val lowRam = am != null && (am.isLowRamDevice || am.memoryClass <= 128)
+            val lowRam = context.isLowRam() || (am != null && am.memoryClass <= 128)
             return if (lowRam) LOW_RAM_CLOTH_CACHE_BYTES else DEFAULT_CLOTH_CACHE_BYTES
         }
 
